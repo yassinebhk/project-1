@@ -2121,5 +2121,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-11-28T18:44:32.513009+00:00"
+  },
+  {
+    "slug": "padel_tactic_defense_20261128_190152",
+    "title": "Patient Defense — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-11-28T19:03:32.950950+00:00"
   }
 ]
