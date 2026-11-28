@@ -1,13 +1,5 @@
 [
   {
-    "slug": "padel_tactic_smash_20261112_031118",
-    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-12T03:12:34.240195+00:00"
-  },
-  {
     "slug": "failed-career-pivot-zenos-guide",
     "title": "Failed Career Pivot After Thirty: Zeno's Radical Reset",
     "status": "skip_rate_limit",
@@ -2121,5 +2113,14 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-11-28T21:50:14.310500+00:00"
+  },
+  {
+    "slug": "top-3-hallazgos-kanal-bruselas",
+    "title": "TOP 3 Joyas del Kanal · 40.000 m2 · #1",
+    "status": "ok",
+    "media_id": "18347469166257177",
+    "url": "https://instagram.com/reel/18347469166257177",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-11-28T23:28:44.153115+00:00"
   }
 ]
