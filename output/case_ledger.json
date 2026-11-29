@@ -391,7 +391,7 @@
       ]
     },
     "naseiro": {
-      "count": 8,
+      "count": 9,
       "history": [
         {
           "ts": "2026-09-08T10:31:12.572180+00:00",
@@ -424,6 +424,10 @@
         {
           "ts": "2026-11-15T13:53:36.110172+00:00",
           "topic": "[CRIMEN] Caso Naseiro (1990): Rosendo Naseiro y las escuchas que destaparon la financiación ilegal del PP con millones de pesetas en comisiones."
+        },
+        {
+          "ts": "2026-11-29T17:12:08.753157+00:00",
+          "topic": "[CRIMEN] Caso Naseiro (1990): las escuchas telefónicas que destaparon la financiación ilegal del Partido Popular y cómo el Tribunal Supremo anuló las grabaciones clave dejando el caso sin condenas pen"
         }
       ]
     },

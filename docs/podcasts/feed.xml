@@ -9,7 +9,7 @@
     <description><![CDATA[Los grandes fraudes, timos y escándalos españoles con sentencia firme, explicados en 8-12 minutos. Un caso por episodio. Fuentes: BOE, Audiencia Nacional, Tribunal Supremo. Nada inventado. También en YouTube: youtube.com/@waitwhy_ybb]]></description>
     <language>es</language>
     <copyright>© 2026 WaitWhy</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 20:55:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:21:54 +0000</lastBuildDate>
     <atom:link href="https://cdn.jsdelivr.net/gh/yassinebhk/project-1@main/docs/podcasts/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>WaitWhy</itunes:author>
     <itunes:summary><![CDATA[Los grandes fraudes, timos y escándalos españoles con sentencia firme, explicados en 8-12 minutos. Un caso por episodio. Fuentes: BOE, Audiencia Nacional, Tribunal Supremo. Nada inventado. También en YouTube: youtube.com/@waitwhy_ybb]]></itunes:summary>
@@ -21,6 +21,20 @@
     <itunes:category text="True Crime"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>3.000 millones en B: El caso que la justicia enterró</title>
+      <description><![CDATA[3.000 millones de pesetas en comisiones negras, un maletín olvidado en una comisaría de Valencia y un archivo judicial que desató la mayor tormenta política de la Transición. Esto es lo que nadie te cuenta sobre el Caso Naseiro, el escándalo de 1990 que pilló con las manos en la masa a la cúpula financiera del Partido Popular, solo para ver cómo el Tribunal Supremo borraba las pruebas clave de un plumazo. En este vídeo de investigación te revelaremos, capítulo a capítulo, cómo se gestó la caja B, quiénes fueron los cerebros económicos que manejaban los hilos desde la sombra, el contenido exacto de las escuchas telefónicas que el juez Manglano ordenó grabar y por qué la alta magistratura decretó la nulidad que dejó el caso sin un solo día de cárcel. Un viaje sin filtros por los sótanos del poder financiero y judicial español.
+
+📜 Fuente: Tribunal Supremo (Sala Segunda de lo Penal) · STS 1992 · 04/06/1992
+
+📺 YouTube: https://youtu.be/8TIsmm30nsI]]></description>
+      <pubDate>Sun, 29 Nov 2026 17:13:59 +0000</pubDate>
+      <enclosure url="https://cdn.jsdelivr.net/gh/yassinebhk/project-1@main/docs/podcasts/caso-naseiro-1990-financiacion-ilegal-pp.mp3" length="5241644" type="audio/mpeg"/>
+      <guid isPermaLink="false">caso-naseiro-1990-financiacion-ilegal-pp</guid>
+      <itunes:duration>00:05:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>40 MILLONES Robados: La Estafa Impune de Gran Tibidabo en España</title>
       <description><![CDATA[40 millones de euros y los ahorros de más de 10.000 familias de a pie desaparecieron sin dejar rastro en una de las operaciones bursátiles más descaradas de España. Durante años nos vendieron que Javier de la Rosa era un genio de las finanzas, el hombre capaz de transformar la economía catalana y codearse con la élite política del país. Pero tras la fachada de opulencia, despachos de lujo y aplausos institucionales se escondía una gigantesca trampa piramidal y un desfalco masivo. En este video revelaremos cómo se diseñó el engaño de Gran Tibidabo, el sofisticado entramado de empresas fantasma utilizado para vaciar la compañía, la traición a los pequeños inversores que confiaron la pensión de toda su vida y el escandaloso desenlace en los tribunales. Quédate hasta el final para descubrir la cifra exacta que la justicia logró recuperar de s
