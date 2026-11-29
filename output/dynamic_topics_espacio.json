@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T01:28:10.477533+00:00",
+  "generated_at": "2026-11-29T00:46:03.990977+00:00",
   "topics": [
     {
       "key": "diamantes_en_neptuno",
@@ -567,6 +567,62 @@
       "hook": "Científicos construyeron un detector del tamaño de un kilómetro cúbico congelado bajo el Polo Sur.",
       "angle": "El observatorio IceCube utiliza sensores enterrados en el hielo antártico para detectar partículas de neutrinos de ultra-alta energía provenientes de núcleos activos galácticos (blázars).",
       "visual": "Antarctic research station under aurora, glowing blue sensors embedded deep inside blue glacial ice, neutrino Cherenkov radiation flash, distant blazar jet"
+    },
+    {
+      "key": "corona_solar_misterio",
+      "titulo": "¿Por qué la atmósfera del Sol es 300 veces más caliente que su superficie?",
+      "hook": "La superficie del Sol arde a seis mil grados, pero su atmósfera exterior alcanza millones sin explicación aparente.",
+      "angle": "Explicación del calentamiento coronal y datos recientes de la sonda Parker Solar Probe.",
+      "visual": "solar corona plasma loops nasa footage"
+    },
+    {
+      "key": "heliosfera_burbuja",
+      "titulo": "La gigantesca burbuja magnética que protege a todo el sistema solar",
+      "hook": "Más allá de Plutón existe una frontera invisible que frena la radiación mortal del espacio interestelar.",
+      "angle": "Estructura y función de la heliosfera según las mediciones de las naves Voyager.",
+      "visual": "heliosphere magnetic bubble interstellar boundary"
+    },
+    {
+      "key": "cinturon_kuiper_gigante",
+      "titulo": "El borde helado del sistema solar que guarda los secretos de su origen",
+      "hook": "Millones de mundos congelados orbitan en la oscuridad a miles de millones de kilómetros de la Tierra.",
+      "angle": "Composición y origen de los objetos del cinturón de Kuiper y su estado prístino.",
+      "visual": "kuiper belt frozen comets deep space"
+    },
+    {
+      "key": "anomalia_magnetica_atlantico",
+      "titulo": "La falla invisible en el campo magnético de la Tierra sobre el Atlántico",
+      "hook": "Existe una región en la Tierra donde el escudo protector de nuestro planeta se debilita peligrosamente.",
+      "angle": "Anomalía del Atlántico Sur, su origen en el núcleo terrestre y efectos en satélites.",
+      "visual": "earth magnetic field lines space view"
+    },
+    {
+      "key": "estrellas_hipervelocidad",
+      "titulo": "Balas estelares que cruzan la galaxia a dos millones de kilómetros por hora",
+      "hook": "Algunas estrellas fueron expulsadas de sus sistemas y ahora viajan como proyectiles por el vacío.",
+      "angle": "Mecanismo de eyección por agujeros negros supermasivos y estrellas hiperveloces.",
+      "visual": "hypervelocity star fast motion galaxy background"
+    },
+    {
+      "key": "crateres_impacto_marte",
+      "titulo": "El registro de impactos gigantescos oculto bajo el polvo de Marte",
+      "hook": "Los cráteres marcianos guardan cicatrices de colisiones capaces de evaporar océanos enteros en el pasado.",
+      "angle": "Geología de impacto en Marte y datos de orbitadores de la ESA sobre cráteres antiguos.",
+      "visual": "mars crater aerial view red dust landscape"
+    },
+    {
+      "key": "vientos_exoplanetarios_hierro",
+      "titulo": "El infierno atmosférico donde los vientos arrastran metal fundido",
+      "hook": "En mundos lejanos fuera de nuestro sistema solar, la lluvia no es de agua, sino de hierro líquido.",
+      "angle": "Meteorología extrema en exoplanetas ultra calientes confirmada por telescopios espaciales.",
+      "visual": "hot Jupiter exoplanet glowing atmosphere iron rain"
+    },
+    {
+      "key": "filamentos_cosmicos_esqueleto",
+      "titulo": "Los filamentos gigantescos que forman el esqueleto invisible del universo",
+      "hook": "El universo está conectado por una red colosal de materia oscura y gas que une galaxias lejanas.",
+      "angle": "Estructura a gran escala del cosmos y redes cósmicas detectadas por cartografiados.",
+      "visual": "cosmic web filaments dark matter large scale structure"
     }
   ]
 }
