@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T00:51:24.685705+00:00",
+  "generated_at": "2026-11-29T00:27:10.043492+00:00",
   "topics": [
     {
       "key": "el_tesoro_de_oak_island",
@@ -441,6 +441,90 @@
       "hook": "En un museo de Perú se guardan miles de piedras grabadas con imágenes de trasplantes de corazón y hombres combatiendo con dinosaurios.",
       "angle": "Documentar el origen de las piedras de Ica, explicando cómo fueron talladas por campesinos locales en el siglo XX para el mercado turístico, convirtiéndose en un famoso caso de fraude arqueológico.",
       "visual": "carved stones symbols ancient artifacts museum display peru"
+    },
+    {
+      "key": "manuscrito_rostand",
+      "titulo": "El documento medieval que menciona bestias imposibles",
+      "hook": "En 1420, un monje alemán dibujó en este manuscrito criaturas que la ciencia actual jamás ha logrado clasificar.",
+      "angle": "Analizar los registros botánicos y zoológicos anómalos contenidos en el códice medieval de la abadía de Lambach, examinados por historiadores.",
+      "visual": "manuscrito antiguo, ilustraciones medievales, lupa sobre pergamino, biblioteca oscura"
+    },
+    {
+      "key": "expedicion_barents",
+      "titulo": "El invierno ártico que congeló vivo al barco de Barents",
+      "hook": "Sobrevivieron meses atrapados en el hielo polar construyendo una casa de madera mientras la noche eterna los devoraba.",
+      "angle": "El diario documentado de Gerrit de Veer sobre el asedio del hielo en Nueva Zembla en 1596 y la famosa 'casa del hielo'.",
+      "visual": "hielo polar, barco atrapado, cabaña de madera en la nieve, antorcha encendida"
+    },
+    {
+      "key": "campanas_silenciosas",
+      "titulo": "El misterio de las campanas medievales que suenan solas",
+      "hook": "Durante siglos, los cronistas registraron tañidos fantasmales en esta torre abandonada sin que nadie tocara las cuerdas.",
+      "angle": "Investigación histórica de los registros monásticos sobre fenómenos acústicos inexplicables en abadías europeas del siglo XIV.",
+      "visual": "campanario antiguo, niebla nocturna, cuerdas colgantes, arquitectura gótica"
+    },
+    {
+      "key": "tumbas_tarim",
+      "titulo": "Las momias de Tarim: rostros caucásicos en desierto chino",
+      "hook": "Desenterraron cuerpos con túnicas tartanes escocesas perfectamente conservados en el lugar más árido de Asia central.",
+      "angle": "Estudio documentado de las momias de la cuenca del Tarim y sus textiles de estilo europeo datados de la Edad de Bronce.",
+      "visual": "desierto de arena, momia antigua preservada, tela tartán, arqueólogos trabajando"
+    },
+    {
+      "key": "faro_fastnet",
+      "titulo": "La ola gigante que arrancó la puerta de este faro atlántico",
+      "hook": "Una fuerza descomunal golpeó el faro a 40 metros de altura y arrancó de cuajo la puerta blindada desde el interior.",
+      "angle": "El informe oficial de ingeniería marítima sobre el impacto de una ola anómala en el faro de Fastnet en el siglo XIX.",
+      "visual": "faro en medio del océano, olas gigantescas, tormenta marina, puerta metálica golpeada"
+    },
+    {
+      "key": "monolito_gannat",
+      "titulo": "El enigma geológico de los bloques tallados de Gannat",
+      "hook": "Nadie puede explicar cómo movieron estos bloques de granito de 300 toneladas en plena Galia prerromana.",
+      "angle": "Documentación arqueológica sobre los megalitos franceses de la región de Allier y las hipótesis de transporte antiguo.",
+      "visual": "bloques de piedra gigantes, bosque francés antiguo, herramientas prehistóricas, luz cenital"
+    },
+    {
+      "key": "fuga_cahokia",
+      "titulo": "El abandono masivo de Cahokia: la metrópoli sin habitantes",
+      "hook": "La ciudad más grande de Norteamérica fue vaciada por completo en pocas décadas sin dejar rastro de violencia.",
+      "angle": "Evidencia arqueológica sobre el colapso demográfico y migratorio de la gran ciudad de los constructores de montículos.",
+      "visual": "montículos de tierra americanos, atardecer sobre pradera, ciudad antigua vacía, ruinas de madera"
+    },
+    {
+      "key": "tesoro_sutton_hoo",
+      "titulo": "El barco funerario anglosajón que guardaba oro franco",
+      "hook": "Encontraron la silueta perfecta de un navío de guerra bajo la colina repleta de artefactos bizantinos y francos.",
+      "angle": "El hallazgo documentado de 1939 en Sutton Hoo y el origen internacional de los ajuares funerarios del rey Raedwald.",
+      "visual": "excavación arqueológica, casco de oro antiguo, silueta de barco en la tierra, herramientas de pincel"
+    },
+    {
+      "key": "canales_cahors",
+      "titulo": "La red de túneles excavados bajo la roca caliza de Cahors",
+      "hook": "Kilómetros de galerías subterráneas perfectas perforadas en la Edad Media sin planos ni registros de construcción.",
+      "angle": "Registros históricos y cartografía moderna de los enigmáticos pasadizos medievales bajo la ciudad francesa de Cahors.",
+      "visual": "túnel subterráneo oscuro, paredes de roca tallada, antorcha parpadeante, goteo de agua"
+    },
+    {
+      "key": "isla_jan_mayen",
+      "titulo": "El misterio de los diarios de los siete marineros holandeses",
+      "hook": "Pasaron el invierno ártico en una isla volcánica desierta; sus cuerpos fueron hallados congelados junto a crónicas escalofriantes.",
+      "angle": "El relato histórico documentado de los balleneros holandeses abandonados en Jan Mayen en 1633.",
+      "visual": "isla volcánica nevada, diario antiguo abierto, pluma escribiendo, océano ártico"
+    },
+    {
+      "key": "puente_adams",
+      "titulo": "El cordón de rocas sumergidas entre India y Sri Lanka",
+      "hook": "Una cadena de bancos de arena y rocas calizas conecta dos países bajo el mar desafiando la geología tradicional.",
+      "angle": "Estudios batimétricos documentados sobre el Puente de Rama o de Adán y su origen natural o antropogénico según la ciencia.",
+      "visual": "mapa batimétrico submarino, formaciones de rocas en línea, océano índico, vista satelital"
+    },
+    {
+      "key": "manuscrito_georgetown",
+      "titulo": "El mapa cartográfico que dibuja islas que ya no existen",
+      "hook": "Este portulano del siglo XVI cartografía con precisión archipiélagos enteros que hoy están bajo cientos de metros de agua.",
+      "angle": "Análisis histórico de mapas renacentistas que muestran accidentes geográficos costeros alterados por cambios geológicos rápidos.",
+      "visual": "mapa antiguo desplegado, compás de navegación, pergamino desgastado, luz de vela"
     }
   ]
 }
