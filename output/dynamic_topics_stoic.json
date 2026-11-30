@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T13:32:12.695529+00:00",
+  "generated_at": "2026-11-30T00:21:00.171674+00:00",
   "topics": [
     {
       "key": "inbox_zero_anxiety",
@@ -540,6 +540,87 @@
       "hook": "You realize your best friend from college has not answered your text in six months, leaving an unsaid void.",
       "titulo": "Friends Growing Apart? Epictetus on Natural Separation",
       "visual": "weathered statue in autumn mist, soft candlelight, dark overcast horizon, rain on marble floor"
+    },
+    {
+      "key": "grocery_price_shock",
+      "stoic": "Seneca",
+      "principle": "voluntary hardship",
+      "stressor": "experiencing severe grocery bill shock at the checkout counter",
+      "hook": "Staring at a receipt that costs double what it did last month for half the basket.",
+      "titulo": "Surviving Grocery Price Shock Like Seneca",
+      "visual": "minimalist brutalist room, single hanging bulb, empty ceramic bowl, deep shadows"
+    },
+    {
+      "key": "late_night_email_dread",
+      "stoic": "Marcus Aurelius",
+      "principle": "mental citadel",
+      "stressor": "seeing a red notification dot from your boss on a Sunday evening",
+      "hook": "Feeling your stomach drop when an unexpected work ping lights up your phone at 9 PM.",
+      "titulo": "Sunday Evening Work Dread: A Marcus Aurelius Guide",
+      "visual": "smartphone glowing on dark desk, rain streaked window, marble bust silhouette, midnight blue"
+    },
+    {
+      "key": "apartment_lease_rejection",
+      "stoic": "Zeno",
+      "principle": "amor fati",
+      "stressor": "getting rejected from your dream apartment after a bidding war",
+      "hook": "Reading the landlord's rejection email after spending weeks visualizing your life in that space.",
+      "titulo": "Apartment Hunt Rejection? Zeno's Guide to Radical Acceptance",
+      "visual": "empty concrete hallway, harsh overhead light, peeling wallpaper, solitary stone pillar"
+    },
+    {
+      "key": "forgotten_presentation_flash",
+      "stoic": "Epictetus",
+      "principle": "focus on present actions",
+      "stressor": "suddenly remembering a major error in a presentation you already delivered",
+      "hook": "Waking up in a cold sweat realizing you misstated a core metric in front of the board.",
+      "titulo": "Reliving Past Work Mistakes? The Epictetus Cure",
+      "visual": "digital clock glowing 3:14 AM, dark bedroom, heavy wool blanket, subtle amber light"
+    },
+    {
+      "key": "empty_inbox_job_hunt",
+      "stoic": "Seneca",
+      "principle": "mastery of time",
+      "stressor": "months of silence after applying to hundreds of job openings",
+      "hook": "Refreshing an empty job portal for the fiftieth time today with zero interview invites.",
+      "titulo": "Months of Job Hunt Silence? The Seneca Reset",
+      "visual": "glowing laptop screen in dark room, black coffee cup, cracked marble surface, moody grey"
+    },
+    {
+      "key": "broken_commute_transit",
+      "stoic": "Marcus Aurelius",
+      "principle": "obstacle is the way",
+      "stressor": "being trapped in a paralyzed subway system during rush hour",
+      "hook": "Standing shoulder-to-shoulder in a dark tunnel while the train refuses to move for an hour.",
+      "titulo": "Commute Chaos Ruining Your Morning? Marcus Aurelius Answers",
+      "visual": "dark subway tunnel, distant amber warning light, condensation on metal walls, gritty texture"
+    },
+    {
+      "key": "broken_equipment_crisis",
+      "stoic": "Zeno",
+      "principle": "detachment from possessions",
+      "stressor": "your primary workstation laptop crashing permanently before a deadline",
+      "hook": "Watching your screen go permanently black ten minutes before your final deliverable is due.",
+      "titulo": "Hardware Failure Crisis: Zeno on Sudden Disruption",
+      "visual": "dead computer screen reflecting faint candle flame, dark metallic desk, heavy shadows"
+    },
+    {
+      "key": "workspace_noise_pollution",
+      "stoic": "Marcus Aurelius",
+      "principle": "inner sanctuary",
+      "stressor": "trying to focus on deep work in a loud open-plan office",
+      "hook": "Listening to three different loud conversations bounce off the glass walls around your desk.",
+      "titulo": "Open Office Noise Driving You Crazy? Marcus Aurelius on Focus",
+      "visual": "foggy office window, blurred city lights outside, dark wooden desk, silent stillness"
+    },
+    {
+      "key": "broken_routine_illness",
+      "stoic": "Seneca",
+      "principle": "voluntary adaptation",
+      "stressor": "being forced into bedrest by a sudden flu right before a major milestone",
+      "hook": "Staring at the ceiling with a fever while your meticulously planned schedule collapses.",
+      "titulo": "Forced Into Sudden Rest? Seneca's Guide to Slowing Down",
+      "visual": "dark bedroom, single ray of sunlight through heavy curtains, ceramic water pitcher, quiet"
     }
   ]
 }
