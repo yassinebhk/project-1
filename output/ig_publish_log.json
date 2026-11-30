@@ -1,67 +1,5 @@
 [
   {
-    "slug": "trabajos-sin-carrera-sueldo-alto",
-    "title": "TOP 5 trabajos sin carrera · +50k · #1",
-    "status": "ok",
-    "media_id": "18119591228048412",
-    "url": "https://instagram.com/reel/18119591228048412",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-13T11:02:14.003893+00:00"
-  },
-  {
-    "slug": "5-confesiones-que-resolvieron-casos-impunes",
-    "title": "5 confesiones que cerraron casos impunes · 100 años · #1",
-    "status": "ok",
-    "media_id": "17954148246051559",
-    "url": "https://instagram.com/reel/17954148246051559",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-13T11:18:11.901041+00:00"
-  },
-  {
-    "slug": "padel_tactic_positioning_20261113_112020",
-    "title": "Move as a Pair — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "18085507787342062",
-    "url": "https://instagram.com/reel/18085507787342062",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-13T11:22:29.439080+00:00"
-  },
-  {
-    "slug": "sesgo-de-confirmacion-wason-1960",
-    "title": "Por qué tu mente busca lo que ya crees · Wason 1960 · #59",
-    "status": "ok",
-    "media_id": "18252891223311576",
-    "url": "https://instagram.com/reel/18252891223311576",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-13T11:33:06.071210+00:00"
-  },
-  {
-    "slug": "padel_tactic_bandeja_20261113_152646",
-    "title": "The Bandeja — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "espaciado: último reel hace 235min < 240min mínimo (5/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-13T15:28:07.760437+00:00"
-  },
-  {
-    "slug": "ayuda-catastrofe-autonomos-30-subvencion",
-    "title": "3 claves de la ayuda por catástrofe natural · 30% subvención · #1",
-    "status": "ok",
-    "media_id": "18642923269001874",
-    "url": "https://instagram.com/reel/18642923269001874",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-13T17:24:44.400526+00:00"
-  },
-  {
-    "slug": "padel_tactic_defense_20261113_171127",
-    "title": "Patient Defense — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "18182445313447808",
-    "url": "https://instagram.com/reel/18182445313447808",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-13T17:25:24.087078+00:00"
-  },
-  {
     "slug": "padel_tactic_bandeja_20261113_185616",
     "title": "The Bandeja — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2176,5 +2114,13 @@
     "url": "https://instagram.com/reel/18079726715767771",
     "ig_bucket": "f8d1626a",
     "ts": "2026-11-30T00:34:58.606734+00:00"
+  },
+  {
+    "slug": "padel_tactic_positioning_20261130_031312",
+    "title": "Move as a Pair — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-11-30T03:14:49.587976+00:00"
   }
 ]
