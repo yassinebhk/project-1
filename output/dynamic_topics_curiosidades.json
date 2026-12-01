@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:33:41.167082+00:00",
+  "generated_at": "2026-12-01T11:09:25.012525+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -700,6 +700,83 @@
       "hook": "Cada bocanada de aire te da tanta energía que una cerilla encendida explota como dinamita.",
       "angle": "Explicar los niveles históricos de oxígeno del periodo Carbonífero y su efecto en la combustibilidad.",
       "visual": "hyper-oxygenated forest, intense fiery combustion, giant prehistoric insects, glowing green atmosphere"
+    },
+    {
+      "key": "olas_megatsunami_estelar",
+      "titulo": "¿Qué pasaría si un cometa de hielo puro chocara contra un océano terrestre?",
+      "hook": "Un impacto de un bloque de hielo espacial de diez kilómetros no destruiría el planeta, pero desataría un colapso atmosférico instantáneo.",
+      "angle": "Cálculo físico de la energía cinética liberada, la evaporación masiva de agua marina y la formación de una capa de vapor invernadero temporal.",
+      "visual": "impacto gigante océano ola gigante vaporización atmosférica"
+    },
+    {
+      "key": "sonido_bajo_agua_rapido",
+      "titulo": "¿Qué pasaría si el sonido submarino se propagara a la velocidad de la luz?",
+      "hook": "En los océanos de la Tierra, las ballenas se comunican a través del sonido, pero si este viajara instantáneamente, escucharías el fondo del mar a la vez que ocurre.",
+      "angle": "Diferencia acústica entre la densidad del agua y el aire, el módulo de incompresibilidad y cómo la velocidad del sonido depende del medio.",
+      "visual": "ballena azul océano profundo ondas sonoras submarinas"
+    },
+    {
+      "key": "nucleo_cometa_hierro",
+      "titulo": "¿Qué pasaría si un asteroide metálico pasara rozando la órbita lunar?",
+      "hook": "Un bloque masivo de hierro puro flotando cerca de la Luna alteraría las mareas terrestres de formas totalmente inesperadas.",
+      "angle": "Interacción gravitatoria basada en la ley de gravitación universal de Newton y la alteración de los nodos orbitales lunares.",
+      "visual": "asteroide metálico brillante órbita lunar marea alta"
+    },
+    {
+      "key": "atm_co2_congelado",
+      "titulo": "¿Qué pasaría si el dióxido de carbono de la atmósfera se congelara en los polos?",
+      "hook": "Si el planeta experimentara una caída térmica extrema, el gas que respiran las plantas caería del cielo en forma de nieve seca.",
+      "angle": "Punto de sublimación del dióxido de carbono a presión atmosférica estándar y su comportamiento termodinámico en entornos polares.",
+      "visual": "nieve seca polar cristales co2 tormenta blanca"
+    },
+    {
+      "key": "fuego_baja_presion",
+      "titulo": "¿Qué pasaría si encendieras una cerilla a cuatro mil metros de altura?",
+      "hook": "A medida que subes una montaña, el fuego cambia de forma debido a la escasez de moléculas de oxígeno disponibles.",
+      "angle": "Dinámica de fluidos, convección térmica reducida y la química de la combustión incompleta en presiones barométricas bajas.",
+      "visual": "llama cerilla alargada montaña alta viento frío"
+    },
+    {
+      "key": "rayos_cosmicos_nocturnos",
+      "titulo": "¿Qué pasaría si el cielo nocturno mostrara destellos de rayos cósmicos?",
+      "hook": "Tus ojos tienen la capacidad biológica de detectar partículas subatómicas de alta energía cruzando la atmósfera en total oscuridad.",
+      "angle": "Efecto Cherenkov en el humor vítreo del ojo humano cuando un muón cósmico atraviesa la retina.",
+      "visual": "ojo humano destello azulado noche estrellada cosmos"
+    },
+    {
+      "key": "presion_hidrostatica_fosa",
+      "titulo": "¿Qué pasaría si un submarino moderno descendiera al punto más hondo del océano?",
+      "hook": "En la fosa de las Marianas, la presión del agua es tan brutal que aplastaría el acero como si fuera papel de aluminio.",
+      "angle": "Cálculo de la presión hidrostática por cada diez metros de profundidad y el límite elástico de las aleaciones de titanio.",
+      "visual": "fosa marina oscuridad abisal presión aplastante metal"
+    },
+    {
+      "key": "gravedad_cero_friccion",
+      "titulo": "¿Qué pasaría si pudieras caminar sobre una superficie sin fricción atómica?",
+      "hook": "Si las fuerzas de Van der Waals desaparecieran entre tus zapatos y el suelo, nunca podrías volver a dar un paso.",
+      "angle": "Fuerzas intermoleculares, coeficiente de fricción estática cero y leyes básicas de la inercia lineal.",
+      "visual": "suelo brillante patinar infinito espacio abstracto"
+    },
+    {
+      "key": "plantas_luz_infrarroja",
+      "titulo": "¿Qué pasaría si las plantas absorbieran luz infrarroja en lugar de verde?",
+      "hook": "Si la vegetación evolucionara para capturar el calor invisible del Sol, los bosques del mundo se verían de un tono negro absoluto.",
+      "angle": "Espectro electromagnético, fotosíntesis anoxigénica y pigmentos de clorofila adaptados a enanas rojas.",
+      "visual": "bosque oscuro infrarrojo calor hojas negras"
+    },
+    {
+      "key": "tormenta_magnetica_polos",
+      "titulo": "¿Qué pasaría si una eyección solar golpeara los polos magnéticos de inmediato?",
+      "hook": "Cuando el viento solar choca con la magnetosfera, el cielo se ilumina con auroras tan potentes que apagarían las ciudades.",
+      "angle": "Interacción de partículas cargadas con el campo magnético terrestre y la ionización de las capas altas de la atmósfera.",
+      "visual": "aurora boreal gigante tormenta solar verde cielo nocturno"
+    },
+    {
+      "key": "velocidad_escape_atmosfera",
+      "titulo": "¿Qué pasaría si la atmósfera terrestre perdiera su velocidad de retención?",
+      "hook": "Las moléculas de gas más ligeras del aire se escapan constantemente al espacio exterior debido a la energía térmica.",
+      "angle": "Velocidad de escape térmica de Maxwell-Boltzmann y la pérdida lenta de hidrógeno y helio terrestre.",
+      "visual": "atmósfera brillante borde espacial tierra horizonte"
     }
   ]
 }
