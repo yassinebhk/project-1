@@ -2122,5 +2122,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-01T10:57:33.417404+00:00"
+  },
+  {
+    "slug": "cascadas-de-informacion-bikhchandani",
+    "title": "Cascadas de información: por qué imitas opiniones · #68",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-01T11:05:08.333901+00:00"
   }
 ]
