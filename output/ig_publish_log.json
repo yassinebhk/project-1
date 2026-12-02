@@ -1,14 +1,5 @@
 [
   {
-    "slug": "5-casos-espanoles-resueltos-forense",
-    "title": "5 crímenes resueltos por la ciencia · 5 sentencias firmes · #1",
-    "status": "ok",
-    "media_id": "18025646336941332",
-    "url": "https://instagram.com/reel/18025646336941332",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-16T00:43:05.939613+00:00"
-  },
-  {
     "slug": "padel_tactic_smash_20261116_004536",
     "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2120,5 +2111,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-02T17:39:09.049169+00:00"
+  },
+  {
+    "slug": "padel_tactic_serve_20261202_192933",
+    "title": "The Smart Serve — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-02T19:31:17.158442+00:00"
   }
 ]
