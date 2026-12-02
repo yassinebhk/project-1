@@ -2122,5 +2122,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-02T10:44:25.142967+00:00"
+  },
+  {
+    "slug": "padel_tactic_bandeja_20261202_122425",
+    "title": "The Bandeja — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-02T12:25:57.558711+00:00"
   }
 ]
