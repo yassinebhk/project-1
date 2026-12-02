@@ -2130,5 +2130,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-02T12:25:57.558711+00:00"
+  },
+  {
+    "slug": "epictetus-highway-traffic-stoic-mind",
+    "title": "The Epictetus Guide to Unmoving Highway Traffic",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-02T12:30:36.064967+00:00"
   }
 ]
