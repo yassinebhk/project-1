@@ -391,7 +391,7 @@
       ]
     },
     "naseiro": {
-      "count": 9,
+      "count": 10,
       "history": [
         {
           "ts": "2026-09-08T10:31:12.572180+00:00",
@@ -428,6 +428,10 @@
         {
           "ts": "2026-11-29T17:12:08.753157+00:00",
           "topic": "[CRIMEN] Caso Naseiro (1990): las escuchas telefónicas que destaparon la financiación ilegal del Partido Popular y cómo el Tribunal Supremo anuló las grabaciones clave dejando el caso sin condenas pen"
+        },
+        {
+          "ts": "2026-12-02T10:19:42.879130+00:00",
+          "topic": "Caso Naseiro (1990): las escuchas telefónicas que destaparon la primera trama de financiación ilegal del PP y comisiones urbanísticas en España."
         }
       ]
     },

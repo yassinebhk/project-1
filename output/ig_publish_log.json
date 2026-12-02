@@ -1,21 +1,5 @@
 [
   {
-    "slug": "padel_tactic_smash_20261115_152439",
-    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-15T15:26:12.798398+00:00"
-  },
-  {
-    "slug": "padel_tactic_serve_20261115_161958",
-    "title": "The Smart Serve — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (8/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-15T16:32:38.314254+00:00"
-  },
-  {
     "slug": "caso-astapa-estepona-corrupcion",
     "title": "Caso Astapa — 30M€ ROBADOS en Estepona · #1",
     "status": "skip_rate_limit",
@@ -2130,5 +2114,13 @@
     "url": "https://instagram.com/reel/18157502347534995",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-02T07:13:40.415500+00:00"
+  },
+  {
+    "slug": "caso-naseiro-financiacion-ilegal-pp",
+    "title": "Caso Naseiro — escuchas que el sistema enterró · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-02T10:44:25.142967+00:00"
   }
 ]
