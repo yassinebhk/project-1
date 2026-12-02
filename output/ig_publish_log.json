@@ -1,38 +1,5 @@
 [
   {
-    "slug": "hostile-attribution-bias-dodge",
-    "title": "Sesgo de atribución hostil: Dodge · #61",
-    "status": "ok",
-    "media_id": "17979013131145931",
-    "url": "https://instagram.com/reel/17979013131145931",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-15T01:15:34.268885+00:00"
-  },
-  {
-    "slug": "padel_tactic_back_wall_20261115_041033",
-    "title": "Off the Back Wall — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-15T04:12:01.905898+00:00"
-  },
-  {
-    "slug": "padel_tactic_bandeja_20261115_114837",
-    "title": "The Bandeja — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (11/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-15T11:50:15.884933+00:00"
-  },
-  {
-    "slug": "caso-naseiro-financiacion-ilegal-pp",
-    "title": "Caso Naseiro — millones en comisiones y cero cárcel · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (11/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-15T14:03:12.931804+00:00"
-  },
-  {
     "slug": "padel_tactic_smash_20261115_152439",
     "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2145,5 +2112,14 @@
     "url": "https://instagram.com/reel/18108464567642824",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-02T00:41:31.811517+00:00"
+  },
+  {
+    "slug": "claves-capitalizacion-societaria-autonomos",
+    "title": "TOP 3 claves de capitalización societaria · 100% madurez · #1",
+    "status": "ok",
+    "media_id": "18349742428254989",
+    "url": "https://instagram.com/reel/18349742428254989",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-02T07:10:22.257289+00:00"
   }
 ]
