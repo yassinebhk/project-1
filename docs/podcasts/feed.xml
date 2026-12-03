@@ -9,7 +9,7 @@
     <description><![CDATA[Los grandes fraudes, timos y escándalos españoles con sentencia firme, explicados en 8-12 minutos. Un caso por episodio. Fuentes: BOE, Audiencia Nacional, Tribunal Supremo. Nada inventado. También en YouTube: youtube.com/@waitwhy_ybb]]></description>
     <language>es</language>
     <copyright>© 2026 WaitWhy</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 17:21:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:51:51 +0000</lastBuildDate>
     <atom:link href="https://cdn.jsdelivr.net/gh/yassinebhk/project-1@main/docs/podcasts/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>WaitWhy</itunes:author>
     <itunes:summary><![CDATA[Los grandes fraudes, timos y escándalos españoles con sentencia firme, explicados en 8-12 minutos. Un caso por episodio. Fuentes: BOE, Audiencia Nacional, Tribunal Supremo. Nada inventado. También en YouTube: youtube.com/@waitwhy_ybb]]></itunes:summary>
@@ -21,6 +21,20 @@
     <itunes:category text="True Crime"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>1.500 millones robados: Así fue la fuga y caída de Luis Roldán</title>
+      <description><![CDATA[1.500 millones de pesetas, nueve cuentas bancarias en Suiza y una huida internacional que burló a la policía durante casi diez meses. Esto es lo que nadie te cuenta sobre Luis Roldán, el hombre que pasó de ser la mano ejecutora de la ley en la Guardia Civil a convertirse en el prófugo más buscado de España. En este recorrido destaparemos tres claves fundamentales: primero, el mecanismo exacto con el que desvió los fondos reservados destinados a la lucha antiterrorista; segundo, la red de testaferros y sociedades pantallas que blanqueó su dinero en el extranjero; y tercero, la verdad judicial tras su captura en Bangkok y extradición. Prepárate porque vamos a repasar con datos judiciales en la mano cómo la corrupción institucional llegó al corazón mismo del Estado.
+
+📜 Fuente: Tribunal Supremo / Audiencia Nacional · STS 847/1999 · 17/02/1999
+
+📺 YouTube: https://youtu.be/DcbB5rpxa6w]]></description>
+      <pubDate>Thu, 03 Dec 2026 10:41:30 +0000</pubDate>
+      <enclosure url="https://cdn.jsdelivr.net/gh/yassinebhk/project-1@main/docs/podcasts/caso-roldan-fondos-reservados-laos.mp3" length="5632556" type="audio/mpeg"/>
+      <guid isPermaLink="false">caso-roldan-fondos-reservados-laos</guid>
+      <itunes:duration>00:05:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>3.000 millones en B: El caso que la justicia enterró</title>
       <description><![CDATA[3.000 millones de pesetas en comisiones negras, un maletín olvidado en una comisaría de Valencia y un archivo judicial que desató la mayor tormenta política de la Transición. Esto es lo que nadie te cuenta sobre el Caso Naseiro, el escándalo de 1990 que pilló con las manos en la masa a la cúpula financiera del Partido Popular, solo para ver cómo el Tribunal Supremo borraba las pruebas clave de un plumazo. En este vídeo de investigación te revelaremos, capítulo a capítulo, cómo se gestó la caja B, quiénes fueron los cerebros económicos que manejaban los hilos desde la sombra, el contenido exacto de las escuchas telefónicas que el juez Manglano ordenó grabar y por qué la alta magistratura decretó la nulidad que dejó el caso sin un solo día de cárcel. Un viaje sin filtros por los sótanos del poder financiero y judicial español.
