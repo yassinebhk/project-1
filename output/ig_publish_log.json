@@ -1,14 +1,5 @@
 [
   {
-    "slug": "padel_tactic_lob_20261116_040600",
-    "title": "The Deep Lob — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "18470085454186806",
-    "url": "https://instagram.com/reel/18470085454186806",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-16T04:08:16.616924+00:00"
-  },
-  {
     "slug": "padel_tactic_back_wall_20261116_112952",
     "title": "Off the Back Wall — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2117,5 +2108,13 @@
     "reason": "espaciado: último reel hace 91min < 240min mínimo (3/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-03T11:12:32.397369+00:00"
+  },
+  {
+    "slug": "padel_tactic_drop_shot_20261203_112723",
+    "title": "The Drop Shot — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 115min < 240min mínimo (3/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-03T11:36:48.291911+00:00"
   }
 ]
