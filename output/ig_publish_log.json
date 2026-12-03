@@ -1,14 +1,5 @@
 [
   {
-    "slug": "padel_tactic_smash_20261116_004536",
-    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "18164253781540324",
-    "url": "https://instagram.com/reel/18164253781540324",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-16T00:48:05.695691+00:00"
-  },
-  {
     "slug": "seneca-reset-phantom-notification-anxiety",
     "title": "The Seneca Reset For Phantom Notification Anxiety",
     "status": "ok",
@@ -2119,5 +2110,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-02T19:31:17.158442+00:00"
+  },
+  {
+    "slug": "padel_tactic_bandeja_20261203_000459",
+    "title": "The Bandeja — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-03T00:06:40.119729+00:00"
   }
 ]
