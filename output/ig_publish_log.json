@@ -1,14 +1,5 @@
 [
   {
-    "slug": "avances-cientificos-crimenes-reales-1",
-    "title": "5 avances científicos que nacieron de crímenes · 100% · #1",
-    "status": "ok",
-    "media_id": "18122481275094139",
-    "url": "https://instagram.com/reel/18122481275094139",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-16T04:03:55.774349+00:00"
-  },
-  {
     "slug": "padel_tactic_lob_20261116_040600",
     "title": "The Deep Lob — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2118,5 +2109,13 @@
     "url": "https://instagram.com/reel/18103300268640279",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-03T09:42:02.240621+00:00"
+  },
+  {
+    "slug": "padel_tactic_defense_20261203_111053",
+    "title": "Patient Defense — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 91min < 240min mínimo (3/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-03T11:12:32.397369+00:00"
   }
 ]
