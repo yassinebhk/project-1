@@ -1,38 +1,5 @@
 [
   {
-    "slug": "padel_tactic_back_wall_20261117_155328",
-    "title": "Off the Back Wall — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-17T15:54:46.448255+00:00"
-  },
-  {
-    "slug": "padel_tactic_serve_20261117_183452",
-    "title": "The Smart Serve — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-17T18:50:35.133369+00:00"
-  },
-  {
-    "slug": "padel_tactic_lob_20261117_192347",
-    "title": "The Deep Lob — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-17T19:25:27.211040+00:00"
-  },
-  {
-    "slug": "top-3-redes-abandono-menores",
-    "title": "TOP 3 Redes de tráfico de menores · 6 detenidos · #1",
-    "status": "ok",
-    "media_id": "18119725324822146",
-    "url": "https://instagram.com/reel/18119725324822146",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-18T01:22:40.231196+00:00"
-  },
-  {
     "slug": "padel_tactic_positioning_20261118_013837",
     "title": "Move as a Pair — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2143,5 +2110,13 @@
     "url": "https://instagram.com/reel/18145051429617731",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-04T15:29:48.533644+00:00"
+  },
+  {
+    "slug": "padel_tactic_smash_20261204_175732",
+    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 162min < 240min mínimo (4/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-04T18:11:57.907831+00:00"
   }
 ]
