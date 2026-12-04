@@ -2128,5 +2128,13 @@
     "reason": "cap diario alcanzado (8/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-04T00:18:57.871309+00:00"
+  },
+  {
+    "slug": "sesgo-de-omision-jonathan-baron",
+    "title": "Por qué preferimos el daño pasivo · Baron · #68",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-04T00:49:31.373111+00:00"
   }
 ]
