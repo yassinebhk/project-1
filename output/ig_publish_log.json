@@ -2120,5 +2120,13 @@
     "reason": "cap diario alcanzado (8/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-04T00:14:41.085516+00:00"
+  },
+  {
+    "slug": "seneca-sudden-rent-increase-stoic-calm",
+    "title": "When Your Landlord Raises the Rent: Seneca's Calm",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (8/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-04T00:18:57.871309+00:00"
   }
 ]
