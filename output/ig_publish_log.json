@@ -1,13 +1,5 @@
 [
   {
-    "slug": "padel_tactic_smash_20261117_051040",
-    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "espaciado: último reel hace 233min < 240min mínimo (2/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-17T05:11:50.838847+00:00"
-  },
-  {
     "slug": "registro-horas-extra-plataformas-2026",
     "title": "TOP 4 registro de horas en apps · según último BOE · #1",
     "status": "ok",
@@ -2120,5 +2112,13 @@
     "reason": "cap diario alcanzado (9/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-03T21:53:08.474979+00:00"
+  },
+  {
+    "slug": "padel_tactic_serve_20261204_001307",
+    "title": "The Smart Serve — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (8/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-04T00:14:41.085516+00:00"
   }
 ]
