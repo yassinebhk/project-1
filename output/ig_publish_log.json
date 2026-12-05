@@ -2114,5 +2114,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-05T18:13:30.020635+00:00"
+  },
+  {
+    "slug": "top-5-ai-inventory-demand-forecasting",
+    "title": "Top 5 AI tools for inventory demand forecasting · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-05T18:42:11.586782+00:00"
   }
 ]
