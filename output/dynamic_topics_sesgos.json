@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T01:16:50.221093+00:00",
+  "generated_at": "2026-12-05T04:26:27.212195+00:00",
   "topics": [
     {
       "key": "efecto_arrastre",
@@ -336,6 +336,48 @@
       "hook": "¿Por qué tus primeros cinco segundos con alguien deciden lo que pensarás de él para siempre?",
       "angle": "El efecto de primacía en psicología cognitiva demuestra que la primera información recibida domina sobre la posterior.",
       "visual": "puerta abriéndose, apretón de manos, semáforo en verde, libro cerrado"
+    },
+    {
+      "key": "efecto_hindsight",
+      "titulo": "El error mental por el que tu cerebro te miente diciendo 'ya sabía yo que pasaría'",
+      "hook": "El psicólogo Baruch Fischhoff demostró en 1975 que tu cerebro reescribe tu propia memoria tras cada evento.",
+      "angle": "El sesgo retrospectivo o de retrospectiva: cómo falseamos nuestra capacidad predictiva pasada una vez conocemos el resultado real.",
+      "visual": "reloj antiguo, persona pensativa, archivos borrosos, bombilla parpadeante"
+    },
+    {
+      "key": "sesgo_actor_observador",
+      "titulo": "Por qué tus errores son culpa de las circunstancias pero los de otros son por su mala fe",
+      "hook": "Edward Jones y Richard Nisbett demostraron en 1971 que juzgamos nuestras acciones y las ajenas con reglas opuestas.",
+      "angle": "La asimetría actor-observador: cómo la falta de información interna sobre los demás distorsiona nuestra atribución de causalidad moral.",
+      "visual": "dos siluetas, balanza desequilibrada, calle con lluvia, lupa gigante"
+    },
+    {
+      "key": "error_fundamental_atribucion",
+      "titulo": "Por qué culpas a la personalidad del cajero grosero ignorando que tuvo un día horrible",
+      "hook": "El famoso experimento de Lee Ross de 1977 revela nuestra obsesión patológica por culpar al carácter antes que al contexto.",
+      "angle": "El error fundamental de atribución: estudios de comportamiento social sobre cómo ignoramos las variables situacionales.",
+      "visual": "persona estresada en caja, semáforo parpadeando, calle caótica, foco cenital"
+    },
+    {
+      "key": "hipotesis_mundo_justo",
+      "titulo": "La oscura razón científica por la que tu cerebro culpa en secreto a las víctimas de su propia desgracia",
+      "hook": "Melvin Lerner demostró en 1980 que necesitamos creer que el universo es inherentemente justo para poder dormir.",
+      "angle": "La hipótesis del mundo justo: investigación empírica sobre la necesidad psicológica de equilibrio kármico que genera sesgos de culpabilización.",
+      "visual": "balanza de la justicia rota, juzgado vacío, sombra alargada, dados sobre mesa"
+    },
+    {
+      "key": "ilusion_transparencia",
+      "titulo": "Por qué crees que todo el mundo nota tus nervios cuando nadie tiene idea de lo que sientes",
+      "hook": "Thomas Gilovich demostró en 1998 que estamos atrapados en nuestra propia burbuja sensorial sobreestimando cuánto nos ven.",
+      "angle": "La ilusión de transparencia: experimentos midiendo el pánico escénico y la discrepancia entre la emoción interna y la expresión externa.",
+      "visual": "micrófono de escenario, proyector de cine, audiencia oscura, sudor macro"
+    },
+    {
+      "key": "efecto_rusty_nail",
+      "titulo": "Por qué ignoras las señales de peligro obvias hasta que ya es físicamente imposible arreglarlo",
+      "hook": "Los estudios de adaptación cognitiva demuestran que el cerebro prioriza la homeostasis frente a amenazas lentas.",
+      "angle": "Sesgo de normalización y umbral de percepción: por qué el sistema nervioso desestima pequeñas anomalías acumuladas hasta el colapso.",
+      "visual": "termómetro subiendo, hielo derritiéndose, caldera de vapor, grieta en la pared"
     }
   ]
 }
