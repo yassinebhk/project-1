@@ -294,7 +294,7 @@
       ]
     },
     "millet": {
-      "count": 8,
+      "count": 9,
       "history": [
         {
           "ts": "2026-08-28T18:09:28.746467+00:00",
@@ -327,6 +327,10 @@
         {
           "ts": "2026-11-22T16:40:12.036303+00:00",
           "topic": "[CRIMEN] El Palau de la Música y Fèlix Millet: 26 millones de euros saqueados a la cultura catalana con sentencia firme"
+        },
+        {
+          "ts": "2026-12-06T17:29:36.682970+00:00",
+          "topic": "[CRIMEN] El saqueo del Palau de la Música por Fèlix Millet y Jordi Montull: 26 millones de euros desviados a partidos políticos y lujos personales"
         }
       ]
     },
