@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:35:17.299794+00:00",
+  "generated_at": "2026-12-06T10:37:38.053922+00:00",
   "topics": [
     {
       "key": "nubes_peso",
@@ -546,6 +546,62 @@
       "hook": "Aunque no son mamíferos, las palomas secretan una leche altamente nutritiva para sus pichones.",
       "angle": "Tanto el macho como la hembra producen 'leche de buche', una sustancia rica en proteínas y grasas regulada por la hormona prolactina para alimentar a sus crías.",
       "visual": "Paloma alimentando a su pichón en el nido, secreción celular microscópica animada, estructura de la prolactina, primer plano de pico a pico"
+    },
+    {
+      "key": "sueno_unidireccional_delfines",
+      "titulo": "El motivo por el cual los delfines duermen con un solo ojo abierto",
+      "hook": "¿Sabías que los delfines nunca se duermen por completo para no ahogarse en el mar?",
+      "angle": "Dormir con un solo hemisferio cerebral activo a la vez para mantener la respiración consciente y vigilar depredadores.",
+      "visual": "delfin nadando noche oceano ojo abierto"
+    },
+    {
+      "key": "huesos_fusion_bebes",
+      "titulo": "La asombrosa razón por la que nacemos con más huesos que un adulto",
+      "hook": "Tu cuerpo actual tiene casi cien huesos menos que el día en que naciste.",
+      "angle": "Los huesos pequeños y cartilaginosos se fusionan durante el crecimiento para formar estructuras óseas más sólidas.",
+      "visual": "esqueleto humano radiografia evolucion crecimiento"
+    },
+    {
+      "key": "huella_lengua_humana",
+      "titulo": "El secreto de tu cuerpo que es tan único como tus propias huellas dactilares",
+      "hook": "Nadie más en el mundo entero tiene la misma textura e impresiones en esta parte de tu boca.",
+      "angle": "La lengua humana posee un patrón de crestas y formas completamente único e irrepetible en cada individuo.",
+      "visual": "lengua humana primer plano textura unica"
+    },
+    {
+      "key": "nieve_rosa_sandia",
+      "titulo": "El extraño fenómeno de la nieve rosa que huele a fruta fresca",
+      "hook": "En ciertas montañas existe una nieve de un color inusual que huele exactamente a sandía.",
+      "angle": "Presencia de algas de nieve llamadas Chlamydomonas nivalis que contienen pigmentos carotenoides rosados.",
+      "visual": "montana nieve rosa paisaje alpino"
+    },
+    {
+      "key": "buhos_oidos_asimetricos",
+      "titulo": "Por qué las orejas de los búhos están situadas a distinta altura",
+      "hook": "El diseño secreto de la cabeza de un búho le permite cazar en absoluta oscuridad sin usar los ojos.",
+      "angle": "La asimetría en la altura de sus oídos permite triangular la ubicación exacta de los sonidos en el plano vertical.",
+      "visual": "buho cazando noche bosque primer plano"
+    },
+    {
+      "key": "heces_cubo_wombat",
+      "titulo": "El insólito animal del mundo que produce excrementos con forma geométrica perfecta",
+      "hook": "Este marsupial australiano es el único ser vivo capaz de defecar bloques con esquinas perfectas.",
+      "angle": "El intestino del wombat tiene paredes de elasticidad variable que moldean sus heces en forma de cubo para marcar territorio.",
+      "visual": "wombat australiano naturaleza bosque eucalipto"
+    },
+    {
+      "key": "respiracion_piel_rana",
+      "titulo": "La parte de tu cuerpo que comparte una función secreta con los anfibios",
+      "hook": "Aunque no lo notes, una parte específica de ti está absorbiendo oxígeno directamente del aire circundante.",
+      "angle": "La córnea del ojo humano carece de vasos sanguíneos y obtiene el oxígeno necesario directamente del aire exterior.",
+      "visual": "ojo humano macro reflexion luz"
+    },
+    {
+      "key": "insecto_saborea_pies",
+      "titulo": "El curioso insecto que experimenta los sabores utilizando únicamente sus extremidades",
+      "hook": "Imagínate poder saber a qué sabe algo simplemente caminando por encima de la comida.",
+      "angle": "Las moscas tienen receptores gustativos en las patas que les permiten saborear los alimentos al tocarlos.",
+      "visual": "mosca macro patas superficie detalle"
     }
   ]
 }
