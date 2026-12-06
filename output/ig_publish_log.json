@@ -1,21 +1,5 @@
 [
   {
-    "slug": "padel_tactic_defense_20261120_165644",
-    "title": "Patient Defense — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-20T16:58:22.277097+00:00"
-  },
-  {
-    "slug": "padel_tactic_bandeja_20261120_175155",
-    "title": "The Bandeja — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-20T18:04:34.033787+00:00"
-  },
-  {
     "slug": "cuanto-cuesta-fabricar-iphone-china",
     "title": "iPhone de Apple — Cuánto cuesta fabricarlo en China · #1",
     "status": "skip_rate_limit",
@@ -2120,5 +2104,13 @@
     "reason": "cap diario alcanzado (8/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-06T15:13:24.295388+00:00"
+  },
+  {
+    "slug": "padel_tactic_bandeja_20261206_175143",
+    "title": "The Bandeja — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (8/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-06T18:07:42.533090+00:00"
   }
 ]
