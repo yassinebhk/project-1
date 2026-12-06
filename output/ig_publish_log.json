@@ -2123,5 +2123,13 @@
     "reason": "espaciado: último reel hace 132min < 240min mínimo (5/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-06T00:13:43.508185+00:00"
+  },
+  {
+    "slug": "client-ruined-work-marcus-aurelius-reset",
+    "title": "Client Ruined Your Work? The Marcus Aurelius Reset",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 136min < 240min mínimo (4/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-06T00:17:55.160239+00:00"
   }
 ]
