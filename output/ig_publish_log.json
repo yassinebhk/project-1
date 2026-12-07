@@ -2120,5 +2120,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-07T00:08:02.218936+00:00"
+  },
+  {
+    "slug": "zeno-laptop-crash-deadline",
+    "title": "Zeno on Total Laptop Failure Before a Deadline",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-07T00:12:59.293685+00:00"
   }
 ]
