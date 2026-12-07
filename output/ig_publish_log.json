@@ -1,67 +1,5 @@
 [
   {
-    "slug": "musonius-rufus-family-career-disapproval",
-    "title": "When Family Disapproves of Your Career · Musonius Rufus",
-    "status": "ok",
-    "media_id": "18387751240238976",
-    "url": "https://instagram.com/reel/18387751240238976",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T00:49:15.618427+00:00"
-  },
-  {
-    "slug": "sesgo-del-superviviente-abraham-wald",
-    "title": "Por qué blindaron las partes intactas de los aviones · #67",
-    "status": "ok",
-    "media_id": "17892936468623261",
-    "url": "https://instagram.com/reel/17892936468623261",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T01:13:47.530753+00:00"
-  },
-  {
-    "slug": "padel_tactic_drop_shot_20261121_041923",
-    "title": "The Drop Shot — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "espaciado: último reel hace 187min < 240min mínimo (5/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T04:20:59.050896+00:00"
-  },
-  {
-    "slug": "cartel-coches-reclamacion-autonomos",
-    "title": "TOP 3 claves del Cártel de Coches · 15% de devolución · #1",
-    "status": "ok",
-    "media_id": "18112756385265718",
-    "url": "https://instagram.com/reel/18112756385265718",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T10:51:38.029808+00:00"
-  },
-  {
-    "slug": "top-5-autores-generacion-27-1927",
-    "title": "TOP 5 Autores de la Generación del 27 · 1927 · #1",
-    "status": "ok",
-    "media_id": "18031046081872496",
-    "url": "https://instagram.com/reel/18031046081872496",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T12:09:06.036951+00:00"
-  },
-  {
-    "slug": "5-high-paying-jobs-without-degree",
-    "title": "5 trabajos sin carrera que pagan muy bien · €40k-90k · #1",
-    "status": "ok",
-    "media_id": "18088379378523715",
-    "url": "https://instagram.com/reel/18088379378523715",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T13:07:05.514858+00:00"
-  },
-  {
-    "slug": "giros-legales-juicios-isak-andic",
-    "title": "TOP 3 Giros legales en juicios · Audiencia Barcelona 2026 · #1",
-    "status": "ok",
-    "media_id": "18126948862716449",
-    "url": "https://instagram.com/reel/18126948862716449",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T13:18:51.313212+00:00"
-  },
-  {
     "slug": "padel_tactic_lob_20261121_132150",
     "title": "The Deep Lob — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2164,5 +2102,13 @@
     "url": "https://instagram.com/reel/18004061049030959",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-07T03:27:46.960150+00:00"
+  },
+  {
+    "slug": "padel_tactic_lob_20261207_113034",
+    "title": "The Deep Lob — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-07T11:32:06.451550+00:00"
   }
 ]
