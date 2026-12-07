@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:46:03.990977+00:00",
+  "generated_at": "2026-12-07T00:31:59.480216+00:00",
   "topics": [
     {
       "key": "diamantes_en_neptuno",
@@ -623,6 +623,48 @@
       "hook": "El universo está conectado por una red colosal de materia oscura y gas que une galaxias lejanas.",
       "angle": "Estructura a gran escala del cosmos y redes cósmicas detectadas por cartografiados.",
       "visual": "cosmic web filaments dark matter large scale structure"
+    },
+    {
+      "key": "triton_orbita_retrograda",
+      "titulo": "La luna de Neptuno que viaja al revés y está condenada a destruirse",
+      "hook": "Tritón es la única luna grande del sistema solar que orbita en dirección contraria a la rotación de su planeta.",
+      "angle": "Analizar la órbita retrógrada de Tritón y su futuro desgarro gravitacional por las fuerzas de marea de Neptuno.",
+      "visual": "Neptune blue planet, Triton moon, retrograde orbit, cosmic collision"
+    },
+    {
+      "key": "quasar_brillo_extremo",
+      "titulo": "El faro cósmico tan brillante que eclipsaría a todo un billón de estrellas",
+      "hook": "A miles de millones de años luz, un núcleo galáctico activo brilla con la fuerza de trillones de soles.",
+      "angle": "Describir cómo funciona un cuásar alimentado por un agujero negro supermasivo y su acreción de materia según datos del Hubble.",
+      "visual": "Quasars, bright accretion disk, supermassive black hole, distant galaxy"
+    },
+    {
+      "key": "gigante_helado_calor",
+      "titulo": "El planeta helado que emite más energía de la que recibe del Sol",
+      "hook": "A pesar de estar congelado en los confines del sistema solar, este gigante emite un calor interno inexplicable.",
+      "angle": "Examinar el balance energético anómalo de Neptuno y la contracción gravitacional de su núcleo.",
+      "visual": "Neptune ice giant, internal heat glow, deep blue clouds, dark storm"
+    },
+    {
+      "key": "canibalismo_galactico",
+      "titulo": "La galaxia vecina que está siendo lentamente devorada por la nuestra",
+      "hook": "Nuestra Vía Láctea tiene una gigantesca corriente de estrellas que revela sus antiguas víctimas estelares.",
+      "angle": "Explicar las corrientes de marea estelar de galaxias enanas absorbidas por la Vía Láctea respaldado por observaciones de Gaia.",
+      "visual": "Milky Way dwarf galaxy, stellar stream, cosmic cannibalism, galactic merger"
+    },
+    {
+      "key": "huracan_saturno_hexagono",
+      "titulo": "El colosal huracán geométrico que flota imperturbable en el polo de Saturno",
+      "hook": "En el polo norte de Saturno hay una tormenta perfecta con una extraña forma de hexágono exacto.",
+      "angle": "Explicar la dinámica de fluidos y ondas de Rossby que forman el hexágono de Saturno registrado por la misión Cassini.",
+      "visual": "Saturn north pole, hexagonal storm, fluid dynamics, Cassini spacecraft view"
+    },
+    {
+      "key": "estrellas_fugaces_marte",
+      "titulo": "Cómo caen las estrellas fugaces en el cielo nocturno de Marte",
+      "hook": "Las lluvias de meteoros en el planeta rojo producen destellos de un tono verdoso completamente diferente al de la Tierra.",
+      "angle": "Describir el impacto de meteoroides y la composición atmosférica marciana en las estelas meteóricas según datos del rover Curiosity.",
+      "visual": "Mars night sky, green meteor shower, thin atmosphere, Curiosity rover"
     }
   ]
 }
