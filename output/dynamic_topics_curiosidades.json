@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:09:25.012525+00:00",
+  "generated_at": "2026-12-07T00:27:23.661985+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -777,6 +777,76 @@
       "hook": "Las moléculas de gas más ligeras del aire se escapan constantemente al espacio exterior debido a la energía térmica.",
       "angle": "Velocidad de escape térmica de Maxwell-Boltzmann y la pérdida lenta de hidrógeno y helio terrestre.",
       "visual": "atmósfera brillante borde espacial tierra horizonte"
+    },
+    {
+      "key": "nucleo_platino",
+      "titulo": "¿Qué pasaría si el núcleo interno de la Tierra fuera de platino puro?",
+      "hook": "Nuestro planeta valdría cuatrillones, pero la Tierra entera dejaría de existir tal como la conocemos.",
+      "angle": "Análisis de la densidad de los elementos, la presión gravitacional extrema en el centro del planeta y la ausencia de dínamo magnético.",
+      "visual": "núcleo terrestre metálico, brillo de platino fundido, capas de la tierra, espacio exterior"
+    },
+    {
+      "key": "superficie_espejo_lunar",
+      "titulo": "¿Qué pasaría si la superficie de la Luna fuera un espejo perfecto?",
+      "hook": "Las noches en la Tierra dejarían de ser oscuras y se convertirían en un infierno cegador.",
+      "angle": "Reflexión especular versus difusa, albedo lunar y la cantidad de flujo radiativo solar reflejado hacia los continentes terrestres.",
+      "visual": "luna como espejo gigante, cráteres reflejando sol, noche terrestre iluminada, telescopio espacial"
+    },
+    {
+      "key": "gravedad_cero_atmosfera",
+      "titulo": "¿Qué pasaría si la atmósfera entera rotara al doble de velocidad que el suelo?",
+      "hook": "Caminaras a la calle y un huracán perpetuo te arrancaría los zapatos en un segundo.",
+      "angle": "Dinámica de fluidos geofísicos, momento angular atmosférico y fuerzas de Coriolis extremas.",
+      "visual": "huracán masivo desde el espacio, vientos extremos, nubes distorsionadas, atmósfera en movimiento"
+    },
+    {
+      "key": "friccion_suelo_cero",
+      "titulo": "¿Qué pasaría si el coeficiente de fricción del asfalto fuera exactamente cero?",
+      "hook": "El próximo paso que des te haría deslizarte sin control hasta el horizonte.",
+      "angle": "Física clásica de la fricción estática y cinética, leyes de Newton y la imposibilidad de locomoción peatonal.",
+      "visual": "persona resbalando, ciudad estática, calles de hielo invisible, física de fuerzas"
+    },
+    {
+      "key": "radioactivo_natural_potasio",
+      "titulo": "¿Qué pasaría si todo el potasio de nuestros huesos fuera radiactivo intensivo?",
+      "hook": "Tu propio esqueleto emitiría un brillo azulado antes de colapsar por radiación.",
+      "angle": "Isótopos radiactivos naturales como el potasio-40, dosis letales de radiación ionizante y biología celular.",
+      "visual": "esqueleto brillante, rayos gamma, biología molecular, células en división"
+    },
+    {
+      "key": "oceano_aceite_sintetico",
+      "titulo": "¿Qué pasaría si los océanos fueran de aceite mineral en lugar de agua?",
+      "hook": "Ningún barco flotaría y el ciclo del agua de la Tierra se apagaría para siempre.",
+      "angle": "Tensión superficial, viscosidad cinemática, insolubilidad y la ruptura completa del ciclo hidrológico global.",
+      "visual": "océano espeso, barcos hundiéndose, superficie brillante de aceite, puesta de sol densa"
+    },
+    {
+      "key": "sol_luz_infrarroja",
+      "titulo": "¿Qué pasaría si el Sol emitiera únicamente radiación infrarroja invisible?",
+      "hook": "El cielo estaría completamente negro a mediodía aunque el calor te quemaría la piel.",
+      "angle": "Espectro electromagnético, dispersión de Rayleigh y la ausencia de luz visible en la atmósfera terrestre.",
+      "visual": "cielo negro con sol térmico, visión infrarroja, desierto caliente, termografía"
+    },
+    {
+      "key": "presion_hidrostatica_vacio",
+      "titulo": "¿Qué pasaría si el fondo de la fosa de las Marianas perdiera el agua?",
+      "hook": "La corteza terrestre rebotaría hacia arriba con la fuerza de mil bombas atómicas.",
+      "angle": "Geología estructural, descompresión adiabática extrema y elasticidad de la corteza oceánica.",
+      "visual": "fosa de las marianas vacía, grietas en la tierra, placas tectónicas, abismo oscuro"
+    },
+    {
+      "key": "oxigeno_liquido_lluvia",
+      "titulo": "¿Qué pasaría si lloviera oxígeno líquido en los polos durante el invierno?",
+      "hook": "Un charco de este líquido criogénico haría que una roca ardiere como dinamita.",
+      "angle": "Puntos de ebullición criogénicos, propiedades comburentes del oxígeno líquido y termodinámica de cambio de fase.",
+      "visual": "lluvia criogénica, polo norte congelado, oxígeno líquido azul, hielo polar"
+    },
+    {
+      "key": "campo_magnetico_anular",
+      "titulo": "¿Qué pasaría si el campo magnético terrestre formara un toroide perfecto?",
+      "hook": "Las auroras boreales ya no estarían en los polos, sino cruzando el ecuador como un anillo de neón.",
+      "angle": "Magnetohidrodinámica, líneas de campo dipolar terrestre y geometría de las partículas cargadas del viento solar.",
+      "visual": "anillo magnético sobre la tierra, aurora boreal en el ecuador, magnetosfera colorida, espacio"
     }
   ]
 }
