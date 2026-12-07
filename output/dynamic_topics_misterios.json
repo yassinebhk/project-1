@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:27:10.043492+00:00",
+  "generated_at": "2026-12-07T00:15:02.575226+00:00",
   "topics": [
     {
       "key": "el_tesoro_de_oak_island",
@@ -525,6 +525,90 @@
       "hook": "Este portulano del siglo XVI cartografía con precisión archipiélagos enteros que hoy están bajo cientos de metros de agua.",
       "angle": "Análisis histórico de mapas renacentistas que muestran accidentes geográficos costeros alterados por cambios geológicos rápidos.",
       "visual": "mapa antiguo desplegado, compás de navegación, pergamino desgastado, luz de vela"
+    },
+    {
+      "key": "las_ruinas_de_saxon_carcosa",
+      "titulo": "El misterio de la ciudad maya tragada por la selva que nadie visita",
+      "hook": "En 1839, dos exploradores redescubrieron una ciudad maya devorada por la maleza cuyas inscripciones aún desconciertan a la epigrafía moderna.",
+      "angle": "Exploración documentada de Copán y las estelas crípticas detalladas en los diarios originales de John Lloyd Stephens.",
+      "visual": "selva densa, ruinas mayas, estelas de piedra, diario antiguo"
+    },
+    {
+      "key": "los_barcos_del_llobregat",
+      "titulo": "El tesoro arqueológico romano enterrado bajo viñedos españoles",
+      "hook": "Un arado golpeó por accidente ánforas intactas que revelaron un puerto comercial romano olvidado por los mapas imperiales.",
+      "angle": "El hallazgo documentado del complejo portuario de Baetulo y su red de comercio marítimo en el Mediterráneo.",
+      "visual": "viñedos españoles, ánforas romanas, excavación arqueológica, atardecer"
+    },
+    {
+      "key": "la_fortaleza_de_lalibela",
+      "titulo": "Las iglesias monolíticas excavadas hacia abajo en Etiopía",
+      "hook": "Diez templos medievales tallados directamente en roca viva de una sola pieza sin cimientos visibles desafían la ingeniería.",
+      "angle": "Registro histórico y arquitectónico del siglo XII sobre la construcción en roca sólida ordenada por el rey Gebre Meskel Lalibela.",
+      "visual": "iglesia etíope, roca monolítica, cruz excavada, sacerdotes ortodoxos"
+    },
+    {
+      "key": "la_isla_de_sable",
+      "titulo": "El cementerio de barcos atlántico donde la arena se mueve sola",
+      "hook": "Una isla de arena en medio del Atlántico cambia de posición constantemente y ha devorado más de 350 navíos documentados.",
+      "angle": "Registros históricos de la Marina Real Británica sobre los naufragios y la peculiar deriva geológica de Sable Island.",
+      "visual": "isla de arena, naufragio oxidado, olas atlánticas, niebla costera"
+    },
+    {
+      "key": "el_monolito_de_ban_chiang",
+      "titulo": "La civilización neolítica del sudeste asiático que no usaba armas",
+      "hook": "Arqueólogos hallaron un asentamiento prehistórico de 3500 años donde jamás se encontró ni una sola herramienta de guerra.",
+      "angle": "Excavaciones documentadas en Tailandia y el análisis de artefactos de bronce y cerámica sin registros de conflicto armado.",
+      "visual": "alfarería antigua, bronce prehistórico, excavación en Tailandia, huesos arqueológicos"
+    },
+    {
+      "key": "las_cuevas_de_ogche",
+      "titulo": "El refugio subterráneo paleolítico con arte que la ciencia tardó un siglo en aceptar",
+      "hook": "Pinturas rupestres con detalles anatómicamente imposibles para su época fueron rechazadas como falsificaciones hasta que la física habló.",
+      "angle": "El caso documentado de la Cueva de Altamira y la controversia científica internacional del siglo XIX sobre su autenticidad.",
+      "visual": "pintura rupestre, antorcha en cueva, manos en la roca, arqueólogo con linterna"
+    },
+    {
+      "key": "el_faro_de_cordouan",
+      "titulo": "El palacio marítimo francés que lleva 400 años resistiendo al océano",
+      "hook": "Conocido como el Versalles del mar, este faro renacentista fue construido en aguas abiertas contra toda lógica de la época.",
+      "angle": "Documentación histórica de su construcción iniciada en 1584 y su diseño interior con mármol y carpintería de lujo.",
+      "visual": "faro renacentista, mar embravecido, arquitectura de piedra, atardecer marino"
+    },
+    {
+      "key": "la_caravana_perdida_de_cambises",
+      "titulo": "Los 5000 soldados persas tragados por una tormenta en el desierto",
+      "hook": "Un ejército entero enviado a destruir un oráculo egipcio desapareció sin dejar rastro en el mar de arena en el año 524 a.C.",
+      "angle": "El relato histórico de Heródoto y las recientes expediciones geológicas en el desierto occidental de Egipto en busca del destacamento.",
+      "visual": "desierto de Egipto, tormenta de arena, soldados persas antiguos, mapa antiguo"
+    },
+    {
+      "key": "los_grabados_de_valcamonica",
+      "titulo": "El valle alpino con 140000 misteriosos petroglifos prehistóricos",
+      "hook": "Los valles de los Alpes italianos esconden la mayor colección de arte rupestre al aire libre del mundo, grabada durante 8 milenios.",
+      "angle": "Catalogación arqueológica de los grabados de Valcamonica y su evolución desde el Neolítico hasta la Edad del Hierro.",
+      "visual": "valle alpino, rocas grabadas, petroglifos antiguos, montañas nevadas"
+    },
+    {
+      "key": "el_misterio_de_los_hombres_pajaro",
+      "titulo": "El peligroso ritual anual de Pascua documentado por los primeros antropólogos",
+      "hook": "Antes de que la civilización rapanui colapsara, los líderes competían en una prueba mortal saltando a un océano infestado de tiburones.",
+      "angle": "Registros etnográficos del siglo XIX sobre la competencia del Tangata Manu en el islote de Motu Nui.",
+      "visual": "acantilados de Rapa Nui, océano Pacífico, aves marinas, olas rompiendo"
+    },
+    {
+      "key": "la_ciudad_subterranea_de_noanam",
+      "titulo": "La red de túneles prehispánicos excavados bajo la selva colombiana",
+      "hook": "Una compleja red de pasadizos labrados en roca viva fue descubierta por campesinos a 10 metros bajo la vegetación tropical.",
+      "angle": "Documentación arqueológica de los hallazgos subterráneos en la región andino-amazónica de Colombia.",
+      "visual": "túnel subterráneo, raíces de árboles, antorcha, excavación arqueológica"
+    },
+    {
+      "key": "el_naufragio_del_glorioso",
+      "titulo": "La batalla naval atlántica de un solo navío contra diez barcos británicos",
+      "hook": "Un galeón español cargado de oro resistió durante días el ataque coordinado de la flota inglesa en una travesía épica.",
+      "angle": "Registros de la Royal Navy y archivos de Indias sobre el combate del navío San Fructuoso en 1747.",
+      "visual": "galeón español, cañones disparando, mar abierto, batalla naval nocturna"
     }
   ]
 }
