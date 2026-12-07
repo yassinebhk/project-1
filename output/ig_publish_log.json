@@ -1,21 +1,5 @@
 [
   {
-    "slug": "banco-central-europeo-coste-billetes",
-    "title": "Banco Central Europeo — 10 céntimos fabricar 50 euros · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T18:09:45.450199+00:00"
-  },
-  {
-    "slug": "padel_tactic_serve_20261121_192846",
-    "title": "The Smart Serve — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-21T19:30:26.073514+00:00"
-  },
-  {
     "slug": "padel_tactic_smash_20261122_003424",
     "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2117,5 +2101,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-07T19:27:02.224014+00:00"
+  },
+  {
+    "slug": "padel_tactic_defense_20261207_224819",
+    "title": "Patient Defense — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-07T22:57:45.847026+00:00"
   }
 ]
