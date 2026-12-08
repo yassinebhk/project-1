@@ -1,23 +1,5 @@
 [
   {
-    "slug": "trabajos-con-propinas-superiores-al-sueldo",
-    "title": "TOP 5 trabajos donde las propinas superan el sueldo · +200% · #1",
-    "status": "ok",
-    "media_id": "17961866976015429",
-    "url": "https://instagram.com/reel/17961866976015429",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-23T03:34:21.376191+00:00"
-  },
-  {
-    "slug": "5-tecnologias-criminologia",
-    "title": "5 tecnologías que revolucionaron la criminología · 100% · #1",
-    "status": "ok",
-    "media_id": "18094923551229814",
-    "url": "https://instagram.com/reel/18094923551229814",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-23T03:47:03.343710+00:00"
-  },
-  {
     "slug": "padel_tactic_smash_20261123_034948",
     "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2120,5 +2102,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-08T19:34:44.257024+00:00"
+  },
+  {
+    "slug": "padel_tactic_positioning_20261208_212044",
+    "title": "Move as a Pair — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-08T21:31:19.575481+00:00"
   }
 ]
