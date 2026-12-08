@@ -2108,5 +2108,13 @@
     "reason": "espaciado: último reel hace 184min < 240min mínimo (5/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-08T11:11:53.119901+00:00"
+  },
+  {
+    "slug": "padel_tactic_smash_20261208_112640",
+    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 201min < 240min mínimo (5/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-08T11:28:18.198274+00:00"
   }
 ]
