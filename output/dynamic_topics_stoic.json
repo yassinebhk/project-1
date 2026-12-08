@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:21:00.171674+00:00",
+  "generated_at": "2026-12-08T00:08:53.697056+00:00",
   "topics": [
     {
       "key": "inbox_zero_anxiety",
@@ -621,6 +621,96 @@
       "hook": "Staring at the ceiling with a fever while your meticulously planned schedule collapses.",
       "titulo": "Forced Into Sudden Rest? Seneca's Guide to Slowing Down",
       "visual": "dark bedroom, single ray of sunlight through heavy curtains, ceramic water pitcher, quiet"
+    },
+    {
+      "key": "bad_wifi_disruption",
+      "stoic": "Epictetus",
+      "principle": "dichotomy of control",
+      "stressor": "sudden internet outage during an important presentation",
+      "hook": "The screen freezes, the connection drops, and twenty minutes of preparation vanish in a spinning loading wheel.",
+      "titulo": "Sudden Tech Failure? The Epictetus Reset for Digital Chaos",
+      "visual": "dark obsidian statues, heavy rain, shattered glass, glowing amber candle"
+    },
+    {
+      "key": "lost_luggage_chaos",
+      "stoic": "Seneca",
+      "principle": "premeditatio malorum",
+      "stressor": "arriving at a foreign airport to find your luggage is missing",
+      "hook": "The baggage carousel stops spinning, leaving you stranded in a foreign city with only the clothes on your back.",
+      "titulo": "Lost Luggage Panic? Seneca's Guide to Travel Disasters",
+      "visual": "dark cinematic airport, falling rain, lone suitcase, dim neon light"
+    },
+    {
+      "key": "workspace_noise_drain",
+      "stoic": "Marcus Aurelius",
+      "principle": "internal citadel",
+      "stressor": "loud conversations in an open-plan office destroying your focus",
+      "hook": "Colleagues chat loudly three feet away while your deadline ticks down by the second.",
+      "titulo": "Loud Open Offices? Marcus Aurelius on the Internal Citadel",
+      "visual": "dark concrete architecture, harsh shadows, glowing laptop screen, marble bust"
+    },
+    {
+      "key": "sudden_price_hike",
+      "stoic": "Seneca",
+      "principle": "voluntary hardship",
+      "stressor": "utility bills doubling overnight due to sudden market shifts",
+      "hook": "You open the monthly bill to see a number that immediately tightens your chest with worry.",
+      "titulo": "Sudden Utility Price Hikes? Seneca on Financial Resilience",
+      "visual": "dark room, single candle, weathered hands, stone desk"
+    },
+    {
+      "key": "missed_flight_connection",
+      "stoic": "Epictetus",
+      "principle": "objective representation",
+      "stressor": "missing a connecting flight and facing a twelve-hour airport wait",
+      "hook": "The gate door closes right in front of you as the agent shrugs and walks away.",
+      "titulo": "Missed Connections? Epictetus on Radical Acceptance",
+      "visual": "empty terminal, vast glass windows, night storm, solitary figure"
+    },
+    {
+      "key": "ignored_email_anxiety",
+      "stoic": "Zeno",
+      "principle": "yielding to nature",
+      "stressor": "waiting days for a crucial reply from a client or partner",
+      "hook": "You refresh your inbox for the twentieth time today, watching the cursor blink in silence.",
+      "titulo": "The Agony of Unread Emails: Zeno's Guide to Patience",
+      "visual": "dark moody workspace, lone glowing screen, deep shadows, smoke tendrils"
+    },
+    {
+      "key": "broken_appliance_cost",
+      "stoic": "Seneca",
+      "principle": "poverty preparation",
+      "stressor": "your primary kitchen appliance breaking down right before payday",
+      "hook": "Smoke puffs from the motor just as you realize how tight this month's budget already is.",
+      "titulo": "Unexpected Household Breakdowns? Seneca on Sudden Expenses",
+      "visual": "dark kitchen, stark lighting, metallic textures, dust particles"
+    },
+    {
+      "key": "constant_status_pings",
+      "stoic": "Marcus Aurelius",
+      "principle": "withdrawal to the mind",
+      "stressor": "incessant notification chimes pulling you away from deep work",
+      "hook": "Every two minutes a chime pulls your attention away, shattering your train of thought.",
+      "titulo": "Constant Notification Overload? Marcus Aurelius on Focus",
+      "visual": "dark studio, digital static, glowing smartphone, classical marble bust"
+    },
+    {
+      "key": "cancelled_weekend_plans",
+      "stoic": "Epictetus",
+      "principle": "amor fati",
+      "stressor": "friends cancelling long-awaited weekend plans at the last minute",
+      "hook": "A sudden cancellation text leaves your entire weekend wide open and strangely lonely.",
+      "titulo": "Last-Minute Cancellations? Epictetus on Embracing Solitude",
+      "visual": "empty room, dusk lighting, rain streaks on glass, dark wood table"
+    },
+    {
+      "key": "uncooperative_coworker",
+      "stoic": "Musonius Rufus",
+      "principle": "acting in accordance with reason",
+      "stressor": "a coworker refusing to cooperate on a shared team deliverable",
+      "hook": "You take the blame for a missed milestone while your teammate avoids all accountability.",
+      "titulo": "Dealing with Difficult Coworkers: Musonius Rufus on Integrity",
+      "visual": "dark office, dramatic side lighting, concrete pillars, serious marble statue"
     }
   ]
 }
