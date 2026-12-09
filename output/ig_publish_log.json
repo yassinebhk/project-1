@@ -1,23 +1,5 @@
 [
   {
-    "slug": "top-4-home-office-grants-spain-2026",
-    "title": "TOP 4 ayudas oficina en casa · hasta €3.000 · #1",
-    "status": "ok",
-    "media_id": "18027718298714587",
-    "url": "https://instagram.com/reel/18027718298714587",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-24T10:45:03.239084+00:00"
-  },
-  {
-    "slug": "top-7-cambios-complutense-1977",
-    "title": "7 Cambios en la Complutense · 1977 · #1",
-    "status": "ok",
-    "media_id": "18124358080949839",
-    "url": "https://instagram.com/reel/18124358080949839",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-24T11:03:37.060947+00:00"
-  },
-  {
     "slug": "5-high-paying-jobs-without-degree",
     "title": "5 Trabajos SIN Carrera Mejor Pagados · +50.000€ · #1",
     "status": "ok",
@@ -2116,5 +2098,13 @@
     "reason": "cap diario alcanzado (9/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-09T15:12:35.628403+00:00"
+  },
+  {
+    "slug": "top-5-free-ai-tools-no-credit-card",
+    "title": "Top 5 free AI tools without credit card · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-09T18:48:45.846198+00:00"
   }
 ]
