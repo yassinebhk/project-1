@@ -2116,5 +2116,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-09T00:11:54.601918+00:00"
+  },
+  {
+    "slug": "sesgo-de-normalizacion-peligro-inminente",
+    "title": "Sesgo de normalización: por qué ignoras el peligro · #68",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-09T00:28:21.206719+00:00"
   }
 ]
