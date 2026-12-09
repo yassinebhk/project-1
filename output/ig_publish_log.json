@@ -1,23 +1,5 @@
 [
   {
-    "slug": "5-high-paying-jobs-without-degree",
-    "title": "5 Trabajos SIN Carrera Mejor Pagados · +50.000€ · #1",
-    "status": "ok",
-    "media_id": "17917611084556335",
-    "url": "https://instagram.com/reel/17917611084556335",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-24T12:29:55.510940+00:00"
-  },
-  {
-    "slug": "top-5-fallos-cobro-abusivo-112-2026",
-    "title": "5 claves para anular tasas del 112 · 1.200€ · #1",
-    "status": "ok",
-    "media_id": "18118867673103396",
-    "url": "https://instagram.com/reel/18118867673103396",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-24T12:48:41.603348+00:00"
-  },
-  {
     "slug": "padel_tactic_defense_20261124_125238",
     "title": "Patient Defense — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2114,5 +2096,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-09T19:15:14.976952+00:00"
+  },
+  {
+    "slug": "top-5-free-ai-tools-no-card-1",
+    "title": "Top 5 free AI tools with zero credit card · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-09T23:46:31.544522+00:00"
   }
 ]
