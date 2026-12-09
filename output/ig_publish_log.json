@@ -2112,5 +2112,13 @@
     "reason": "cap diario alcanzado (8/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-09T06:02:05.154181+00:00"
+  },
+  {
+    "slug": "marcus-aurelius-endless-virtual-meetings-focus",
+    "title": "Trapped in Endless Zoom Calls? Marcus Aurelius on Focus",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (8/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-09T06:07:22.963846+00:00"
   }
 ]
