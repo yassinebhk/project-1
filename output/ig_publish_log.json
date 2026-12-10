@@ -1,13 +1,5 @@
 [
   {
-    "slug": "iphone-real-manufacturing-cost-margin",
-    "title": "Fabricar un iPhone — 520$ de piezas por 1.200€ · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-24T18:35:37.534354+00:00"
-  },
-  {
     "slug": "top-5-ai-tools-github-pr-reviews",
     "title": "Top 5 AI tools for automated GitHub PR reviews · #1",
     "status": "skip_rate_limit",
@@ -2102,5 +2094,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-10T02:38:26.820929+00:00"
+  },
+  {
+    "slug": "top-5-ai-tools-for-architectural-sketch-renders",
+    "title": "Top 5 AI tools for architectural sketch renders · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-10T05:08:23.216224+00:00"
   }
 ]
