@@ -1,71 +1,5 @@
 [
   {
-    "slug": "padel_tactic_serve_20261125_191211",
-    "title": "The Smart Serve — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-25T19:21:48.244069+00:00"
-  },
-  {
-    "slug": "5-tecnologias-criminologia",
-    "title": "5 tecnologías que revolucionaron la criminología · #1",
-    "status": "ok",
-    "media_id": "18159759388518367",
-    "url": "https://instagram.com/reel/18159759388518367",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-25T19:38:22.434812+00:00"
-  },
-  {
-    "slug": "padel_tactic_serve_20261125_194247",
-    "title": "The Smart Serve — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "18138678868639385",
-    "url": "https://instagram.com/reel/18138678868639385",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-25T19:45:07.318433+00:00"
-  },
-  {
-    "slug": "historia-persecucion-religiosa-espana-siglo-xxi_teaser",
-    "title": "HISTORIA DE LA PERSECUCIÓN RELIGIOSA · 7 min",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-25T21:30:12.594467+00:00"
-  },
-  {
-    "slug": "top-5-ai-tools-for-podcast-show-notes",
-    "title": "Top 5 AI tools for podcast show notes · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-25T23:19:25.795922+00:00"
-  },
-  {
-    "slug": "top-5-free-ai-tools-no-credit-card-1",
-    "title": "Top 5 free AI tools without credit card · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T00:12:03.251873+00:00"
-  },
-  {
-    "slug": "padel_tactic_drop_shot_20261126_004354",
-    "title": "The Drop Shot — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T00:45:34.964212+00:00"
-  },
-  {
-    "slug": "zeno-on-rent-hikes-and-city-instability",
-    "title": "Zeno on Finding Stability When Rent Surges",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T00:53:26.471040+00:00"
-  },
-  {
     "slug": "maldicion-del-conocimiento-camerer-1989",
     "title": "Maldición del conocimiento: por qué los expertos fallan · #68",
     "status": "skip_rate_limit",
@@ -2164,5 +2098,13 @@
     "reason": "espaciado: último reel hace 138min < 240min mínimo (5/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-11T16:13:02.386874+00:00"
+  },
+  {
+    "slug": "padel_tactic_bandeja_20261211_191759",
+    "title": "The Bandeja — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-11T19:19:34.902879+00:00"
   }
 ]
