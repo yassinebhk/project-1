@@ -2106,5 +2106,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-11T19:19:34.902879+00:00"
+  },
+  {
+    "slug": "falsa-singularidad-talentos",
+    "title": "Efecto de falsa singularidad: Creusere y tus talentos · #68",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-11T19:34:34.992151+00:00"
   }
 ]
