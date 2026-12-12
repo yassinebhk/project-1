@@ -2106,5 +2106,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-12T00:08:32.712135+00:00"
+  },
+  {
+    "slug": "zenos-guide-to-waiting-for-replies",
+    "title": "Waiting Days for a Reply? Zeno's Stoic Cure for Inbox Anxiety",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-12T00:13:10.398752+00:00"
   }
 ]
