@@ -2105,5 +2105,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-12T11:17:41.028133+00:00"
+  },
+  {
+    "slug": "efecto-google-memoria-sparrow-2011",
+    "title": "¿Por qué tu cerebro borra lo que guardas en el móvil? · #68",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-12T11:26:51.392689+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:26:27.212195+00:00",
+  "generated_at": "2026-12-12T11:23:12.401609+00:00",
   "topics": [
     {
       "key": "efecto_arrastre",
@@ -378,6 +378,90 @@
       "hook": "Los estudios de adaptación cognitiva demuestran que el cerebro prioriza la homeostasis frente a amenazas lentas.",
       "angle": "Sesgo de normalización y umbral de percepción: por qué el sistema nervioso desestima pequeñas anomalías acumuladas hasta el colapso.",
       "visual": "termómetro subiendo, hielo derritiéndose, caldera de vapor, grieta en la pared"
+    },
+    {
+      "key": "amnesia_digital_sparrow",
+      "titulo": "El experimento que demostró cómo internet cambia tu memoria",
+      "hook": "Si tu cerebro sabe que un dato está guardado en tu móvil, decide borrarlo al instante.",
+      "angle": "Estudio de Betsy Sparrow (2011, Science): la memoria transactiva adaptada a la tecnología hace que el cerebro recuerde dónde encontrar la información en lugar del dato en sí.",
+      "visual": "Servidores informáticos brillantes, red neuronal disolviéndose, persona escribiendo en teclado, mapa de memoria digital"
+    },
+    {
+      "key": "ilusion_profundidad_explicativa",
+      "titulo": "Crees que entiendes cómo funciona el mundo, pero este test prueba lo contrario",
+      "hook": "¿Sabes cómo funciona una cremallera? Tu cerebro jura que sí, hasta que intentas dibujarla.",
+      "angle": "Investigación de Rozenblit y Keil (2002): la ilusión de profundidad explicativa demuestra cómo sobreestimamos nuestro conocimiento de mecanismos cotidianos hasta que intentamos explicarlos paso a paso.",
+      "visual": "Esquema técnico de cremallera, cerebro con engranajes detenidos, boceto a lápiz borroneado, primer plano de mecanismo complejo"
+    },
+    {
+      "key": "efecto_pratfall_aronson",
+      "titulo": "Por qué cometer un pequeño error te hace resultar más atractivo",
+      "hook": "Derramar un café durante una entrevista puede hacer que le caigas mucho mejor al entrevistador.",
+      "angle": "Experimento de Elliot Aronson (1966): personas percibidas como altamente competentes incrementan su simpatía social cuando cometen un error torpe, ya que reduce la distancia percibida.",
+      "visual": "Taza de café volcándose en cámara lenta, sonrisa genuina de entrevista, gráfico de atracción social subiendo, oficina elegante"
+    },
+    {
+      "key": "efecto_ben_franklin_jecker",
+      "titulo": "La paradoja del favor: por qué le gustas más a quien te ayuda",
+      "hook": "Si quieres agradarle a alguien, no le hagas un favor; pídele uno.",
+      "angle": "Estudio de Jecker y Landy (1969): la disonancia cognitiva obliga a la mente a justificar el esfuerzo prestado concluyendo que la persona favorecida debe ser de su agrado.",
+      "visual": "Intercambio de un libro antiguo, engranajes cerebrales encajando, ilustración vintage, apretón de manos cordial"
+    },
+    {
+      "key": "sesgo_restriccion_nordgren",
+      "titulo": "El peligroso error de sobreestimar tu propia fuerza de voluntad",
+      "hook": "Creer que puedes resistir la tentación es la razón exacta por la que terminas cayendo en ella.",
+      "angle": "Investigación de Loran Nordgren (2009): las personas en estados fríos sobreestiman su autocontrol futuro, exponiéndose voluntariamente a entornos con tentaciones insuperables.",
+      "visual": "Postre en mesa solitaria, reloj marcando el tiempo, persona cruzando los brazos, resplandor de luz sobre tentación"
+    },
+    {
+      "key": "efecto_zeigarnik",
+      "titulo": "La razón científica por la que no puedes olvidar una tarea pendiente",
+      "hook": "Tu mente nunca olvida lo que dejaste a medias, aunque intentes ignorarlo.",
+      "angle": "Descubrimiento de Bluma Zeigarnik (1927): el sistema cognitivo mantiene un estado de tensión mental con las tareas no terminadas, que solo se libera al completarlas o planificarlas.",
+      "visual": "Lista de tareas con ítem incompleto brillando, ondas cerebrales agitadas, bloc de notas abierto, reloj de arena"
+    },
+    {
+      "key": "ciego_de_los_sesgos_pronin",
+      "titulo": "El sesgo invisible que te impide ver tus propios errores mentales",
+      "hook": "Puedes detectar los fallos lógicos de todos los demás, excepto los tuyos.",
+      "angle": "Estudio de Emily Pronin (2002): el sesgo del ciego muestra cómo identificamos los prejuicios ajenos pero consideramos nuestras propias decisiones imparciales por falta de acceso introspectivo.",
+      "visual": "Espejo reflector distorsionado, multitud de personas, escáner cerebral transparente, ojo bajo lupa"
+    },
+    {
+      "key": "ley_pequenos_numeros_kahneman",
+      "titulo": "La trampa estadística en la que caen incluso los científicos",
+      "hook": "Tu cerebro cree que tres aciertos seguidos son una tendencia indiscutible.",
+      "angle": "Investigación de Kahneman y Tversky (1971): la ley de los pequeños números explica cómo asumimos erróneamente que muestras pequeñas representan la realidad de poblaciones enteras.",
+      "visual": "Dado rodando sobre mesa verde, gráfico de dispersión con tres puntos, microscopio de laboratorio, fórmula matemática"
+    },
+    {
+      "key": "sesgo_informacion_baron",
+      "titulo": "La paradoja de recopilar datos innecesarios antes de decidir",
+      "hook": "Buscar más información cuando ya tienes los datos clave no ayuda: solo te frena.",
+      "angle": "Experimento de Jonathan Baron (1988): el sesgo de información demuestra la tendencia a recopilar datos adicionales que no tienen capacidad de cambiar la acción final.",
+      "visual": "Montaña de documentos sobre escritorio, bombilla sepultada por archivos, persona revisando papeles, lupa sobre texto"
+    },
+    {
+      "key": "efecto_pigmalion_rosenthal",
+      "titulo": "El experimento escolar que probó el poder de las expectativas ajenas",
+      "hook": "Lo que los demás esperan de ti cambia activamente tus resultados reales.",
+      "angle": "Estudio de Rosenthal y Jacobson (1968): las altas expectativas arbitrarias de los profesores sobre ciertos alumnos provocaron incrementos reales en el rendimiento intelectual medido.",
+      "visual": "Aula de clase retro, profesor observando estudiante, gráfica de rendimiento ascendente, luz cenital sobre pupitre"
+    },
+    {
+      "key": "sesgo_prominencia_taylor",
+      "titulo": "Por qué tu atención persigue lo más llamativo y no lo más importante",
+      "hook": "El elemento más brillante de la sala no es el más importante, pero tu mente lo culpará de todo.",
+      "angle": "Investigación de Taylor y Fiske (1975): el objeto o sujeto visualmente más destacado en una escena es percibido erróneamente como la causa principal de los eventos observados.",
+      "visual": "Foco de luz sobre actor en la penumbra, siluetas en círculo, destello luminoso entre multitud, lente de cámara enfocando"
+    },
+    {
+      "key": "efecto_sobrejustificacion_deci",
+      "titulo": "Por qué pagarle a alguien por lo que ama destruye su motivación",
+      "hook": "Recompensar un pasatiempo con dinero puede matar las ganas de volver a hacerlo.",
+      "angle": "Experimento de Edward Deci (1971): la introducción de premios económicos extrínsecos reduce la motivación intrínseca original al alterar la percepción de autonomía personal.",
+      "visual": "Rompecabezas completado con entusiasmo, billete cayendo sobre las piezas, manos soltando pincel de pintura, cronómetro"
     }
   ]
 }
