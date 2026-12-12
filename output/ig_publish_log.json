@@ -1,57 +1,5 @@
 [
   {
-    "slug": "top-5-ai-tools-b2b-cold-outreach-1",
-    "title": "Top 5 AI tools for B2B cold outreach · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T15:07:57.236722+00:00"
-  },
-  {
-    "slug": "padel_tactic_drop_shot_20261126_154350",
-    "title": "The Drop Shot — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T15:45:21.017855+00:00"
-  },
-  {
-    "slug": "3-subvenciones-renovar-sistemas-termicos",
-    "title": "TOP 3 Subvenciones calefacción · hasta 40% · #1",
-    "status": "ok",
-    "media_id": "18101670026106246",
-    "url": "https://instagram.com/reel/18101670026106246",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T18:23:46.984377+00:00"
-  },
-  {
-    "slug": "capitan-armada-invencible-agosto-1588",
-    "title": "1 Capitán frente a 130 Barcos · agosto 1588 · #1",
-    "status": "ok",
-    "media_id": "18092071160312737",
-    "url": "https://instagram.com/reel/18092071160312737",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T18:29:50.484015+00:00"
-  },
-  {
-    "slug": "top-5-ai-tools-for-cybersecurity-audits",
-    "title": "Top 5 AI tools for cybersecurity audits · #1",
-    "status": "ok",
-    "media_id": "18102286871547640",
-    "url": "https://instagram.com/reel/18102286871547640",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T18:59:24.459351+00:00"
-  },
-  {
-    "slug": "top-1-permiso-formacion-100h",
-    "title": "TOP 1 Permiso Formación · 100h · #1",
-    "status": "ok",
-    "media_id": "17881838445632676",
-    "url": "https://instagram.com/reel/17881838445632676",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T19:07:30.611192+00:00"
-  },
-  {
     "slug": "padel_tactic_serve_20261126_185913",
     "title": "The Smart Serve — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2149,5 +2097,13 @@
     "url": "https://instagram.com/reel/18081893678454601",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-12T12:52:09.080420+00:00"
+  },
+  {
+    "slug": "padel_tactic_defense_20261212_150002",
+    "title": "Patient Defense — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 129min < 240min mínimo (4/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-12T15:01:35.899198+00:00"
   }
 ]
