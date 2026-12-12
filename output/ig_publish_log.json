@@ -1,14 +1,5 @@
 [
   {
-    "slug": "padel_tactic_lob_20261126_121610",
-    "title": "The Deep Lob — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "18146352163524935",
-    "url": "https://instagram.com/reel/18146352163524935",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T12:18:33.495956+00:00"
-  },
-  {
     "slug": "top-5-ai-tools-b2b-cold-outreach-1",
     "title": "Top 5 AI tools for B2B cold outreach · #1",
     "status": "skip_rate_limit",
@@ -2106,5 +2097,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-12T02:35:53.771429+00:00"
+  },
+  {
+    "slug": "padel_tactic_smash_20261212_111607",
+    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-12T11:17:41.028133+00:00"
   }
 ]
