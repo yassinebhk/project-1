@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:27:23.661985+00:00",
+  "generated_at": "2026-12-12T00:26:37.804773+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -847,6 +847,76 @@
       "hook": "Las auroras boreales ya no estarían en los polos, sino cruzando el ecuador como un anillo de neón.",
       "angle": "Magnetohidrodinámica, líneas de campo dipolar terrestre y geometría de las partículas cargadas del viento solar.",
       "visual": "anillo magnético sobre la tierra, aurora boreal en el ecuador, magnetosfera colorida, espacio"
+    },
+    {
+      "key": "bacterias_silicio",
+      "titulo": "¿Qué pasaría si la vida en la Tierra se basara en silicio en lugar de carbono?",
+      "hook": "La tabla periódica permite otros bloques de construcción, pero el silicio crearía formas de vida con huesos de roca.",
+      "angle": "La química del silicio frente al carbono, limitaciones en la formación de enlaces moleculares estables según astrobiología.",
+      "visual": "Cristales minerales vivos, cristales bioluminiscentes, paisaje alienígena gris, laboratorio microscópico"
+    },
+    {
+      "key": "velocidad_sonido_constante",
+      "titulo": "¿Qué pasaría si el aire de la Tierra fuera reemplazado por dióxido de carbono puro?",
+      "hook": "Si respiraras dióxido de carbono puro, tu voz cambiaría drásticamente y tu cuerpo colapsaría por falta de oxígeno.",
+      "angle": "La densidad molar de los gases, la velocidad de propagación de las ondas acústicas y la fisiología respiratoria humana.",
+      "visual": "Moluscos de gas pesado, onda sonora visible, pulmones humanos sintiendo presión, atmósfera densa"
+    },
+    {
+      "key": "estrellas_en_dia",
+      "titulo": "¿Qué pasaría si la capa de ozono bloqueara toda la luz visible excepto el azul profundo?",
+      "hook": "Veríamos las estrellas parpadear a pleno mediodía si la dispersión de Rayleigh cambiara radicalmente de espectro.",
+      "angle": "Óptica atmosférica, dispersión de longitudes de onda de Rayleigh y la visibilidad de astros estelares diurnos.",
+      "visual": "Cielo azul oscuro, estrellas brillantes de día, sol tenue filtrado, atmósfera brillante"
+    },
+    {
+      "key": "friccion_cero_parcial",
+      "titulo": "¿Qué pasaría si el hielo fuera el material más resbaladizo del universo conocido?",
+      "hook": "El hielo no es naturalmente resbaladizo por sí solo; una capa microscópica de agua líquida es la verdadera culpable.",
+      "angle": "Tribología, la física de la presión y el calor de fricción que genera una película líquida sobre superficies congeladas.",
+      "visual": "Microscopio molecular, moléculas de agua deslizándose, patinador sobre hielo, fricción cero"
+    },
+    {
+      "key": "nucleo_plutonio_natural",
+      "titulo": "¿Qué pasaría si el centro de la Tierra fuera una esfera maciza de oro puro?",
+      "hook": "Si el núcleo fuera de oro en vez de hierro, perderíamos el campo magnético y la atmósfera terrestre en pocos años.",
+      "angle": "Geofísica, densidad de los metales pesados, dinamo terrestre y generación de magnetismo por convección de hierro líquido.",
+      "visual": "Núcleo de oro brillante, campo magnético invisible colapsando, planetas sin atmósfera, magma dorado"
+    },
+    {
+      "key": "gravedad_cero_mareas",
+      "titulo": "¿Qué pasaría si la Luna se detuviera completamente en su órbita actual?",
+      "hook": "Si la Luna frenara en seco, dejaría de orbitar y caería en picada hacia la superficie terrestre por la gravedad.",
+      "angle": "Mecánica orbital, leyes de Kepler, velocidad tangencial y el punto crítico de colisión gravitacional planetaria.",
+      "visual": "Luna gigante acercándose, océanos levantándose, impacto catastrófico imminente, órbitas espaciales"
+    },
+    {
+      "key": "oceano_acido_sulfurico",
+      "titulo": "¿Qué pasaría si los océanos de la Tierra tuvieran la acidez del planeta Venus?",
+      "hook": "Los mares ácidos disolverían cualquier estructura metálica o calcárea en segundos, borrando los arrecifes de coral.",
+      "angle": "Química de soluciones acuosas, pH extremo, descomposición de carbonato de calcio y ambientes corrosivos.",
+      "visual": "Océano burbujeante ácido, barcos disolviéndose, nubes tóxicas amarillas, paisaje volcánico"
+    },
+    {
+      "key": "presion_mariana_superficie",
+      "titulo": "¿Qué pasaría si la presión de la Fosa de las Marianas existiera en la superficie?",
+      "hook": "A mil atmósferas de presión, el cuerpo humano y cualquier vehículo convencional quedarían reducidos a una hoja de papel.",
+      "angle": "Hidrostática, cálculo de presión por columna de agua, compresión de materiales y límites de resistencia estructural.",
+      "visual": "Fosa marina profunda, submarino aplastándose, presión extrema visualizada, burbujas comprimidas"
+    },
+    {
+      "key": "viento_solar_aurora_global",
+      "titulo": "¿Qué pasaría si una llamarada solar masiva apagara todas las redes eléctricas del planeta?",
+      "hook": "Un pulso electromagnético solar dejaría al mundo sin internet, satélites ni electricidad en cuestión de minutos.",
+      "angle": "Clima espacial, eyección de masa coronal (CME), inducción electromagnética y el fenómeno físico de las auroras boreales.",
+      "visual": "Tormenta solar gigante, auroras boreales en el ecuador, ciudades apagadas, satélites fallando"
+    },
+    {
+      "key": "temperatura_cero_absoluto",
+      "titulo": "¿Qué pasaría si una habitación alcanzara el cero absoluto por un instante?",
+      "hook": "A cero absoluto, los átomos se detienen por completo y la materia adquiere propiedades cuánticas totalmente bizarras.",
+      "angle": "Termodinámica, la tercera ley de la termodinámica, condensados de Bose-Einstein y la inmovilidad atómica absoluta.",
+      "visual": "Habitación congelándose al instante, átomos congelados, cristales de hielo cuánticos, termómetro bajando"
     }
   ]
 }
