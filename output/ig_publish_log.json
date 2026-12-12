@@ -1,21 +1,5 @@
 [
   {
-    "slug": "maldicion-del-conocimiento-camerer-1989",
-    "title": "Maldición del conocimiento: por qué los expertos fallan · #68",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T01:13:55.947179+00:00"
-  },
-  {
-    "slug": "top-5-ai-tools-for-unit-test-generation-1",
-    "title": "Top 5 AI tools for unit test generation · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-26T04:22:34.214928+00:00"
-  },
-  {
     "slug": "padel_tactic_bandeja_20261126_050047",
     "title": "The Bandeja — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2114,5 +2098,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-11T19:34:34.992151+00:00"
+  },
+  {
+    "slug": "padel_tactic_defense_20261212_000658",
+    "title": "Patient Defense — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-12T00:08:32.712135+00:00"
   }
 ]
