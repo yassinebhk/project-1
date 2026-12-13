@@ -1,13 +1,5 @@
 [
   {
-    "slug": "padel_tactic_bandeja_20261127_040703",
-    "title": "The Bandeja — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-27T04:08:40.982453+00:00"
-  },
-  {
     "slug": "sesgo-de-impacto-wilson-gilbert-68",
     "title": "Sesgo de impacto: por qué exageras tu futuro · #68",
     "status": "skip_rate_limit",
@@ -2109,5 +2101,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-13T01:21:06.219625+00:00"
+  },
+  {
+    "slug": "padel_tactic_back_wall_20261213_105047",
+    "title": "Off the Back Wall — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-13T10:52:28.575144+00:00"
   }
 ]
