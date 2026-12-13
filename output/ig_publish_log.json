@@ -2109,5 +2109,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-13T10:52:28.575144+00:00"
+  },
+  {
+    "slug": "musonius-rufus-coworker-cooperation",
+    "title": "When a Teammate Refuses to Help: Musonius Rufus on Integrity",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-13T10:56:51.622159+00:00"
   }
 ]
