@@ -2109,5 +2109,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-12T23:57:38.570345+00:00"
+  },
+  {
+    "slug": "disonancia-cognitiva-leon-festinger",
+    "title": "¿Por qué tu cerebro defiende lo indefendible? · Festinger",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-13T00:08:50.422777+00:00"
   }
 ]
