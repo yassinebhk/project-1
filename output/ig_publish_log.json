@@ -1,14 +1,5 @@
 [
   {
-    "slug": "marcus-aurelius-protect-creative-art-exhaustion",
-    "title": "Marcus Aurelius On Protecting Your Art From Daily Exhaustion",
-    "status": "ok",
-    "media_id": "18119938697037741",
-    "url": "https://instagram.com/reel/18119938697037741",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T00:20:17.564336+00:00"
-  },
-  {
     "slug": "padel_tactic_positioning_20261128_035358",
     "title": "Move as a Pair — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2112,5 +2103,13 @@
     "reason": "cap diario alcanzado (13/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-14T01:02:53.969310+00:00"
+  },
+  {
+    "slug": "padel_tactic_drop_shot_20261214_102900",
+    "title": "The Drop Shot — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (13/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-14T10:30:39.884987+00:00"
   }
 ]
