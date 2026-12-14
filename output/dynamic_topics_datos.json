@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:37:38.053922+00:00",
+  "generated_at": "2026-12-14T09:46:02.971174+00:00",
   "topics": [
     {
       "key": "nubes_peso",
@@ -602,6 +602,83 @@
       "hook": "Imagínate poder saber a qué sabe algo simplemente caminando por encima de la comida.",
       "angle": "Las moscas tienen receptores gustativos en las patas que les permiten saborear los alimentos al tocarlos.",
       "visual": "mosca macro patas superficie detalle"
+    },
+    {
+      "key": "cabeza_oxigeno_cornea",
+      "titulo": "La única parte de tu cuerpo sin una sola gota de sangre",
+      "hook": "¿Sabías que tus ojos tienen una parte transparente que respira aire puro directamente del exterior porque no tiene sangre?",
+      "angle": "La córnea humana es el único tejido vivo del cuerpo humano que carece por completo de vasos sanguíneos; obtiene el oxígeno disuelto directamente de la atmósfera y las lágrimas.",
+      "visual": "Primer plano macro de un iris humano con reflejos de luz, animación 3D de moléculas de oxígeno entrando en la córnea, esquema médico estilizado sin capilares"
+    },
+    {
+      "key": "sonido_chasquido_latigo",
+      "titulo": "El primer invento humano que rompió la barrera del sonido",
+      "hook": "El fuerte chasquido de un látigo no es el cuero golpeando el suelo: es una mini explosión sónica.",
+      "angle": "La punta de un látigo se mueve a más de 1234 km/h superando la velocidad del sonido gracias a la conservación del momento angular a lo largo de su masa decreciente.",
+      "visual": "Látigo moviéndose en cámara ultra lenta a 10000 fps, onda de choque visual expandiéndose en el aire, gráfico aerodinámico de la barrera del sonido"
+    },
+    {
+      "key": "estomago_renovacion_mucosa",
+      "titulo": "Por qué tu estómago no se digiere a sí mismo",
+      "hook": "El ácido de tu estómago puede disolver metal, pero tu propio cuerpo renueva su escudo protector cada tres días para no autodestruirse.",
+      "angle": "El ácido clorhídrico estomacal tiene un pH de 1 a 2, suficiente para fundir zinc; las células epiteliales de la mucosa se regeneran por completo cada 3 a 5 días para evitar la autodigestión.",
+      "visual": "Líquido burbujeante altamente corrosivo, micrografía electrónica del revestimiento gástrico humano, animación médica de división celular acelerada"
+    },
+    {
+      "key": "oro_nucleo_terrestre",
+      "titulo": "El núcleo de la Tierra tiene suficiente oro para cubrir el planeta",
+      "hook": "Si sacáramos todo el oro atrapado en el centro de la Tierra, podríamos cubrir cada continente con una capa dorada hasta las rodillas.",
+      "angle": "Durante la diferenciación planetaria, más del 99% del oro terrestre se hundió hacia el núcleo junto al hierro y níquel; según geólogos hay 1.6 cuatrillones de toneladas métricas.",
+      "visual": "Corte transversal 3D del planeta mostrando un núcleo resplandeciente, océano de metal fundido dorado, mapa global cubierto por una capa brillante de oro"
+    },
+    {
+      "key": "camaron_pistola_burbuja",
+      "titulo": "El camarón que calienta el agua casi como la superficie del sol",
+      "hook": "Este diminuto camarón dispara una burbuja que colapsa generando una temperatura superior a los 4000 grados Celsius.",
+      "angle": "El camarón pistola (Alpheus heterochaelis) cierra su pinza a 100 km/h creando una burbuja de cavitación que emite luz (sonoluminiscencia) y calor extremo al implosionar.",
+      "visual": "Camarón pistola bajo el agua apuntando su tenaza gigante, cámara lenta extrema de una burbuja de cavitación colapsando, destello de luz submarina destellante"
+    },
+    {
+      "key": "oxigeno_tierra_diatomeas",
+      "titulo": "Una de cada cinco respiraciones tuyas viene de algas microscópicas",
+      "hook": "No le debes la mayor parte de tu oxígeno a los bosques, sino a millones de algas invisibles con caparazón de cristal.",
+      "angle": "Las diatomeas marinas, algas unicelulares protegidas por paredes de sílice, generan más del 20% del oxígeno del planeta mediante fotosíntesis oceánica, superando a las selvas tropicales.",
+      "visual": "Fotomicrografía con luz polarizada de diatomeas geométricas simétricas, superficie del océano vista desde un satélite con floraciones de fitoplancton, pulmones humanos fusionados con olas marinas"
+    },
+    {
+      "key": "gravedad_espacio_estacion",
+      "titulo": "En la Estación Espacial Internacional SÍ hay casi un 90% de gravedad",
+      "hook": "Los astronautas no flotan porque no haya gravedad en el espacio, sino porque están en una caída libre interminable.",
+      "angle": "A 400 km de altura la gravedad de la Tierra es el 90% de la superficie; la sensación de ingravidez se debe a que la estación orbita a 28000 km/h cayendo perpetuamente alrededor del planeta.",
+      "visual": "Estación Espacial Internacional orbitando la Tierra sobre fondo negro, astronauta flotando dentro de la cúpula, diagrama orbital mostrando la curvatura de la caída libre"
+    },
+    {
+      "key": "vidrio_arena_rayo_fulgurita",
+      "titulo": "Lo que pasa cuando un rayo golpea arena de playa",
+      "hook": "Cuando un rayo cae directamente en la arena, no deja un cráter: crea una escultura de vidrio fósil subterránea.",
+      "angle": "El impacto instantáneo de millones de voltios derrite los granos de sílice a más de 1800 °C, fusionándolos en estructuras huecas petrificadas llamadas fulguritas.",
+      "visual": "Rayo impactando en una duna de arena en una noche oscura, excavación arqueológica revelando un tubo de fulgurita rugoso, luz atravesando la estructura de cuarzo vitrificado"
+    },
+    {
+      "key": "arbol_madera_dioxido_carbono",
+      "titulo": "¿De qué está hecha la madera sólida de un árbol?",
+      "hook": "La enorme madera pesada de un árbol gigante no viene de los nutrientes del suelo, sino del aire invisible que respira.",
+      "angle": "La masa sólida seca de los árboles proviene principalmente del carbono capturado del dióxido de carbono atmosférico durante la fotosíntesis, no de la tierra ni minerales.",
+      "visual": "Secuoya milenaria gigante filmada desde su base hacia las copas, animación molecular mostrando la fijación del CO2 en celulosa, atmósfera brumosa con partículas de luz"
+    },
+    {
+      "key": "corazon_presion_bombeo",
+      "titulo": "La increíble presión con la que late tu corazón humano",
+      "hook": "Tu corazón bombea con tanta fuerza hidráulica que podría disparar un chorro de sangre a nueve metros de distancia.",
+      "angle": "La contracción del ventrículo izquierdo genera suficiente presión sistólica arterial (unos 120 mmHg) para elevar una columna de líquido a casi 9 metros si la arteria aorta se seccionara libremente.",
+      "visual": "Render 3D de un corazón humano latiendo anatómicamente perfecto, flujo laminar rojo bombeando a través de arterias principales, manómetro de presión médica marcando niveles altos"
+    },
+    {
+      "key": "diente_esmalte_dureza",
+      "titulo": "La sustancia más dura producida por un cuerpo vivo",
+      "hook": "En tu boca tienes un material biológico tan resistente que casi rivaliza con la dureza de los minerales de roca.",
+      "angle": "El esmalte dental humano está compuesto en un 96% por hidroxiapatita cristalizada, convirtiéndolo en el tejido biológico más duro conocido, capaz de soportar hasta 5 en la escala de Mohs.",
+      "visual": "Estructura microscópica de prismas de esmalte de hidroxiapatita, macro brillante de una dentadura sana, comparativa gráfica mineral con escala de Mohs"
     }
   ]
 }
