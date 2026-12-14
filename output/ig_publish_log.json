@@ -1,75 +1,5 @@
 [
   {
-    "slug": "padel_tactic_positioning_20261127_185515",
-    "title": "Move as a Pair — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "espaciado: último reel hace 14min < 240min mínimo (5/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-27T19:04:32.623049+00:00"
-  },
-  {
-    "slug": "top-5-ai-tools-for-scientific-paper-summaries",
-    "title": "Top 5 AI tools for scientific paper summaries · #1",
-    "status": "skip_rate_limit",
-    "reason": "espaciado: último reel hace 227min < 240min mínimo (4/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-27T22:49:58.419509+00:00"
-  },
-  {
-    "slug": "top-3-exigencias-banco-tjue-fraude",
-    "title": "TOP 3 exigencias al banco · 100 devolución fraude · #1",
-    "status": "ok",
-    "media_id": "18118538047843833",
-    "url": "https://instagram.com/reel/18118538047843833",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-27T23:18:50.633891+00:00"
-  },
-  {
-    "slug": "enisa-jovenes-emprendedores-75k-loan",
-    "title": "TOP 1 crédito ENISA emprendedores 2026 · hasta €75.000 · #1",
-    "status": "ok",
-    "media_id": "18081374960425604",
-    "url": "https://instagram.com/reel/18081374960425604",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-27T23:26:04.157091+00:00"
-  },
-  {
-    "slug": "zarzuela-1856-secretos-teatro",
-    "title": "3 Secretos del Teatro de la Zarzuela · 4 de octubre de 1856 · #1",
-    "status": "ok",
-    "media_id": "18121765172090867",
-    "url": "https://instagram.com/reel/18121765172090867",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-27T23:33:20.895375+00:00"
-  },
-  {
-    "slug": "top-5-ai-tools-for-loop-transformers",
-    "title": "Top 5 AI tools for loop transformer runs · #1",
-    "status": "ok",
-    "media_id": "18108826163255590",
-    "url": "https://instagram.com/reel/18108826163255590",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-27T23:51:08.114164+00:00"
-  },
-  {
-    "slug": "oposicion-bachillerato-2027",
-    "title": "TOP 1 Oposición Bachillerato · según último BOE · #1",
-    "status": "ok",
-    "media_id": "17880324705573387",
-    "url": "https://instagram.com/reel/17880324705573387",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T00:01:22.219450+00:00"
-  },
-  {
-    "slug": "padel_tactic_smash_20261128_001149",
-    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "18137057899874838",
-    "url": "https://instagram.com/reel/18137057899874838",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T00:14:11.584929+00:00"
-  },
-  {
     "slug": "marcus-aurelius-protect-creative-art-exhaustion",
     "title": "Marcus Aurelius On Protecting Your Art From Daily Exhaustion",
     "status": "ok",
@@ -2174,5 +2104,13 @@
     "url": "https://instagram.com/reel/18037114448752349",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-14T00:23:58.548786+00:00"
+  },
+  {
+    "slug": "padel_tactic_back_wall_20261214_004923",
+    "title": "Off the Back Wall — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (13/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-14T01:02:53.969310+00:00"
   }
 ]
