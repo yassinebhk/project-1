@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:31:59.480216+00:00",
+  "generated_at": "2026-12-14T00:33:46.475168+00:00",
   "topics": [
     {
       "key": "diamantes_en_neptuno",
@@ -665,6 +665,90 @@
       "hook": "Las lluvias de meteoros en el planeta rojo producen destellos de un tono verdoso completamente diferente al de la Tierra.",
       "angle": "Describir el impacto de meteoroides y la composición atmosférica marciana en las estelas meteóricas según datos del rover Curiosity.",
       "visual": "Mars night sky, green meteor shower, thin atmosphere, Curiosity rover"
+    },
+    {
+      "key": "halley_retrograde_orbit",
+      "titulo": "El cometa rebelde que viaja al revés en el sistema solar",
+      "hook": "¿Sabías que el cometa más famoso de la historia viaja en dirección totalmente contraria al resto de los planetas?",
+      "angle": "El cometa Halley tiene una órbita retrógrada debido a su origen en la nube de Oort y su captura gravitacional.",
+      "visual": "cometa brillante, órbita inversa, sistema solar, espacio profundo"
+    },
+    {
+      "key": "sn1987a_light_echo",
+      "titulo": "El impresionante eco de luz que revive una estrella muerta",
+      "hook": "La luz de una explosión estelar ocurrida en 1987 sigue rebotando contra el gas cósmico creando ilusiones ópticas.",
+      "angle": "El fenómeno del eco de luz de la supernova 1987A permite a los astrónomos ver la explosión desde diferentes ángulos años después.",
+      "visual": "anillos de gas, supernova, destello brillante, telescopio espacial"
+    },
+    {
+      "key": "magnetar_starquakes",
+      "titulo": "Cuando las estrellas de neutrones sufren terremotos cósmicos",
+      "hook": "Un temblor en la superficie de esta estrella muerta liberó en una fracción de segundo más energía que nuestro Sol en todo un año.",
+      "angle": "Los estallidos de rayos gamma suaves provienen de terremotos estelares en magnetares que rompen su corteza ultra densa.",
+      "visual": "estrella de neutrones, campo magnético, destello de rayos gamma, espacio"
+    },
+    {
+      "key": "solar_wind_bow_shock",
+      "titulo": "El gigantesco escudo invisible que protege a todo el sistema solar",
+      "hook": "Nuestro sistema solar choca constantemente contra el medio interestelar creando una gigantesca onda de choque en el frente.",
+      "angle": "La heliosfera genera un arco de choque al avanzar por la Vía Láctea, frenando el gas y polvo interestelar.",
+      "visual": "burbuja solar, viento estelar, ondas de choque, plasma cósmico"
+    },
+    {
+      "key": "hypervelocity_stars_gc",
+      "titulo": "Estrellas expulsadas del centro galáctico a velocidades extremas",
+      "hook": "Imagina una estrella disparada como una bala de cañón desde el corazón mismo de nuestra galaxia.",
+      "angle": "El agujero negro supermasivo Sagitario A* puede expulsar estrellas a velocidades hipervelócias tras interacciones gravitacionales múltiples.",
+      "visual": "centro galáctico, agujero negro, estrella veloz, estela de luz"
+    },
+    {
+      "key": "lunar_dust_levitation",
+      "titulo": "El extraño fenómeno del polvo lunar que flota en el aire",
+      "hook": "En la Luna no hay atmósfera, pero el polvo fino levita misteriosamente sobre la superficie gracias a la electricidad estática.",
+      "angle": "La interacción entre el viento solar y el regolito lunar crea un campo eléctrico que hace levitar partículas de polvo al atardecer.",
+      "visual": "polvo lunar, horizonte de la Luna, carga eléctrica, traje espacial"
+    },
+    {
+      "key": "fast_radio_bursts_repeating",
+      "titulo": "Los misteriosos destellos de radio que se repiten desde otra galaxia",
+      "hook": "Cada pocos milisegundos, una señal de radio extremadamente potente llega desde los confines del universo con un ritmo constante.",
+      "angle": "Los estallidos rápidos de radio repetitivos provienen de fuentes lejanas, posiblemente magnetares jóvenes en galaxias en formación.",
+      "visual": "ondas de radio, telescopio gigante, galaxia lejana, gráficos de pulso"
+    },
+    {
+      "key": "uranus_extreme_tilt_seasons",
+      "titulo": "El planeta donde cada polo pasa 42 años de oscuridad total",
+      "hook": "Debido a su inclinación extrema de noventa y ocho grados, las estaciones en este gigante helado duran décadas enteras.",
+      "angle": "Urano gira prácticamente de lado, lo que provoca inviernos y veranos polares prolongados únicos en el sistema solar.",
+      "visual": "planeta Urano, inclinación axial, anillos sutiles, sistema solar"
+    },
+    {
+      "key": "mars_recurring_slope_lineae",
+      "titulo": "Las oscuras rayas estacionales que descienden por los cráteres marcianos",
+      "hook": "Durante el verano marciano, misteriosas líneas oscuras aparecen y crecen lentamente en las laderas de los acantilados.",
+      "angle": "Las líneas de pendiente recurrentes en Marte se investigan como posibles flujos de salmuera o deslizamientos secos de arena.",
+      "visual": "cráter de Marte, dunas rojas, laderas empinadas, superficie marciana"
+    },
+    {
+      "key": "interstellar_dust_solar_system",
+      "titulo": "Polvo de estrellas alienígenas cruza constantemente la Tierra",
+      "hook": "En este preciso instante, diminutas partículas procedentes de otras estrellas están atravesando tu cuerpo sin que lo notes.",
+      "angle": "La misión Cassini y otros observatorios detectaron corrientes de polvo interestelar que fluyen a través de nuestro sistema solar.",
+      "visual": "partículas de polvo, espacio interestelar, atmósfera terrestre, microscópico"
+    },
+    {
+      "key": "jovian_auroras_xray",
+      "titulo": "Las titánicas auroras de Júpiter que brillan en rayos X",
+      "hook": "Júpiter tiene las auroras más potentes del sistema solar, tan grandes que la Tierra cabría entera dentro de ellas.",
+      "angle": "Las auroras polares de Júpiter son alimentadas por partículas de su luna volcánica Ío y emiten radiación en rayos X.",
+      "visual": "aurora boreal, planeta Júpiter, tormenta magnética, espacio"
+    },
+    {
+      "key": "cosmic_web_filaments",
+      "titulo": "La gigantesca red invisible que conecta a todas las galaxias",
+      "hook": "El universo no es un cúmulo aleatorio de estrellas, sino una enorme red de filamentos de materia oscura parecida a una telaraña.",
+      "angle": "La red cósmica es la estructura a gran escala del universo, compuesta por filamentos de materia oscura y gas que conectan galaxias.",
+      "visual": "red cósmica, filamentos de galaxias, materia oscura, universo observable"
     }
   ]
 }
