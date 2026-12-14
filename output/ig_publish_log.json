@@ -1,21 +1,5 @@
 [
   {
-    "slug": "padel_tactic_positioning_20261128_035358",
-    "title": "Move as a Pair — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (11/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T03:55:36.706697+00:00"
-  },
-  {
-    "slug": "hipotesis-mundo-justo-melvin-lerner",
-    "title": "Por qué culpas a las víctimas (Lerner 1980) · #68",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (11/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T04:04:37.119769+00:00"
-  },
-  {
     "slug": "padel_tactic_smash_20261128_111158",
     "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2119,5 +2103,13 @@
     "reason": "cap diario alcanzado (13/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-14T12:20:59.963347+00:00"
+  },
+  {
+    "slug": "padel_tactic_defense_20261214_154531",
+    "title": "Patient Defense — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (13/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-14T15:47:13.200878+00:00"
   }
 ]
