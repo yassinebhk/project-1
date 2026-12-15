@@ -1,13 +1,5 @@
 [
   {
-    "slug": "top-5-ai-user-onboarding-tools",
-    "title": "Top 5 AI tools for user onboarding · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T21:50:14.310500+00:00"
-  },
-  {
     "slug": "top-3-hallazgos-kanal-bruselas",
     "title": "TOP 3 Joyas del Kanal · 40.000 m2 · #1",
     "status": "ok",
@@ -2116,5 +2108,14 @@
     "url": "https://instagram.com/reel/18362173969175837",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-15T06:47:12.643188+00:00"
+  },
+  {
+    "slug": "top-4-ayudas-adaptar-coche-movilidad-reducida-2026",
+    "title": "TOP 4 ayudas adaptar coche · hasta 6.000€ · #1",
+    "status": "ok",
+    "media_id": "17918628723286388",
+    "url": "https://instagram.com/reel/17918628723286388",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-15T11:13:21.455813+00:00"
   }
 ]
