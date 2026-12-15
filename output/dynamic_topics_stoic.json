@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:08:53.697056+00:00",
+  "generated_at": "2026-12-15T00:09:05.892117+00:00",
   "topics": [
     {
       "key": "inbox_zero_anxiety",
@@ -711,6 +711,105 @@
       "hook": "You take the blame for a missed milestone while your teammate avoids all accountability.",
       "titulo": "Dealing with Difficult Coworkers: Musonius Rufus on Integrity",
       "visual": "dark office, dramatic side lighting, concrete pillars, serious marble statue"
+    },
+    {
+      "key": "bad_neighborhood_noise",
+      "stoic": "Marcus Aurelius",
+      "principle": "internal citadel",
+      "stressor": "losing sleep to non-stop construction noise outside your apartment window",
+      "hook": "It is 2 AM and jackhammers from the street below are vibrating through your mattress.",
+      "titulo": "Noisy Neighbors and Construction: Marcus Aurelius on Inner Quiet",
+      "visual": "dark cinematic, neon city window, dark room, single candle flame"
+    },
+    {
+      "key": "subscription_price_hike",
+      "stoic": "Seneca",
+      "principle": "voluntary hardship",
+      "stressor": "waking up to email notices that all your software subscriptions just doubled in price",
+      "hook": "You open your inbox to find yet another monthly service has quietly raised its subscription fee.",
+      "titulo": "Subscription Price Hikes: Seneca on Fighting Modern Extortion",
+      "visual": "dark cinematic, glowing monitor, dark shadows, solitary marble bust"
+    },
+    {
+      "key": "unsupportive_relatives",
+      "stoic": "Musonius Rufus",
+      "principle": "opinion of others",
+      "stressor": "holiday dinner table interrogation about why you quit a stable career path",
+      "hook": "Your relatives shake their heads across the dinner table, mocking your decision to leave the corporate ladder.",
+      "titulo": "Family Mocking Your Career? Musonius Rufus on Unsolicited Opinions",
+      "visual": "dark cinematic, dimly lit wooden table, dramatic shadows, antique goblet"
+    },
+    {
+      "key": "sudden_cancellation",
+      "stoic": "Zeno",
+      "principle": "radical acceptance",
+      "stressor": "having your long-awaited vacation flight canceled at the boarding gate",
+      "hook": "The gate agent announces your flight is canceled just as you reach the front of the line.",
+      "titulo": "Flight Canceled at the Gate? Zeno's Guide to Radical Acceptance",
+      "visual": "dark cinematic, empty airport terminal, foggy window, midnight reflection"
+    },
+    {
+      "key": "inbox_zero_trap",
+      "stoic": "Seneca",
+      "principle": "mastery of time",
+      "stressor": "watching your unread email count hit three hundred before you've even finished your coffee",
+      "hook": "You open your laptop at 8 AM and watch unread emails pile up faster than you can delete them.",
+      "titulo": "Drowning in Email? Seneca on Reclaiming Stolen Hours",
+      "visual": "dark cinematic, dark home office, laptop glow, hourglass running low"
+    },
+    {
+      "key": "errand_line_rage",
+      "stoic": "Epictetus",
+      "principle": "objective perception",
+      "stressor": "standing in a twenty-person pharmacy line because the insurance system crashed",
+      "hook": "You are trapped behind an unmoving register while the pharmacy computer system reboots for the third time.",
+      "titulo": "Stuck in Endless Lines? Epictetus on Stopping Frustration",
+      "visual": "dark cinematic, sterile fluorescent lights, shadows, weathered stone floor"
+    },
+    {
+      "key": "forgotten_password_lockout",
+      "stoic": "Marcus Aurelius",
+      "principle": "focus on the present",
+      "stressor": "being completely locked out of your banking app due to an authentication loop failure",
+      "hook": "The security lockout screen flashes red, freezing you out of your own financial accounts.",
+      "titulo": "Locked Out of Your Accounts? Marcus Aurelius on Instant Calm",
+      "visual": "dark cinematic, dark screen reflection, stone pillar, flickering lantern"
+    },
+    {
+      "key": "broken_appliance_crisis",
+      "stoic": "Zeno",
+      "principle": "nature of change",
+      "stressor": "your refrigerator breaking down on a Friday night, ruining all your groceries",
+      "hook": "You open the fridge door to a puddle of water and the sickening silence of a dead motor.",
+      "titulo": "Major Appliance Breaks Down? Zeno on Unexpected Disruptions",
+      "visual": "dark cinematic, dark kitchen, dramatic side lighting, stainless steel reflections"
+    },
+    {
+      "key": "lost_luggage_transit",
+      "stoic": "Seneca",
+      "principle": "poverty practice",
+      "stressor": "arriving in a foreign country to find your suitcase is missing on the baggage carousel",
+      "hook": "The baggage carousel stops spinning, and your only suitcase is nowhere to be found in a strange city.",
+      "titulo": "Lost Luggage Abroad? Seneca on Traveling Light and Free",
+      "visual": "dark cinematic, empty carousel, dim lighting, rainy airport glass"
+    },
+    {
+      "key": "broken_smart_home",
+      "stoic": "Epictetus",
+      "principle": "external indifference",
+      "stressor": "your smart home Wi-Fi crashing, locking every door and light in your house",
+      "hook": "Your smart home hub dies, plunging your entire house into darkness and locking the smart locks.",
+      "titulo": "Smart Home Tech Failure? Epictetus on Detaching from Gadgets",
+      "visual": "dark cinematic, dark hallway, single glowing status light, deep shadows"
+    },
+    {
+      "key": "errrand_traffic_gridlock",
+      "stoic": "Marcus Aurelius",
+      "principle": "universal reason",
+      "stressor": "sitting motionless on a highway overpass because a truck spilled its cargo ahead",
+      "hook": "Your car sits idle on the concrete overpass while tailights stretch out infinitely into the dark.",
+      "titulo": "Highway Gridlock and Traffic: Marcus Aurelius on Wasted Time",
+      "visual": "dark cinematic, endless red taillights, night rain, dark dashboard glow"
     }
   ]
 }
