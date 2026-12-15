@@ -1,59 +1,5 @@
 [
   {
-    "slug": "top-3-hallazgos-kanal-bruselas",
-    "title": "TOP 3 Joyas del Kanal · 40.000 m2 · #1",
-    "status": "ok",
-    "media_id": "18347469166257177",
-    "url": "https://instagram.com/reel/18347469166257177",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T23:28:44.153115+00:00"
-  },
-  {
-    "slug": "trabajos-mas-buscados-menores-25",
-    "title": "TOP 5 trabajos más buscados · +150k ofertas · #1",
-    "status": "ok",
-    "media_id": "18026948924717903",
-    "url": "https://instagram.com/reel/18026948924717903",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-29T00:07:50.166916+00:00"
-  },
-  {
-    "slug": "top-13-balistica-y-peritaje-canovelles",
-    "title": "TOP 13 Pruebas de balística judicial · 1 error clave · #1",
-    "status": "ok",
-    "media_id": "18115463075232332",
-    "url": "https://instagram.com/reel/18115463075232332",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-29T00:14:38.079076+00:00"
-  },
-  {
-    "slug": "padel_tactic_bandeja_20261129_001649",
-    "title": "The Bandeja — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "17976386187185035",
-    "url": "https://instagram.com/reel/17976386187185035",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-29T00:19:04.805212+00:00"
-  },
-  {
-    "slug": "marcus-aurelius-on-beating-procrastination",
-    "title": "Marcus Aurelius on beating procrastination",
-    "status": "ok",
-    "media_id": "17982855708172384",
-    "url": "https://instagram.com/reel/17982855708172384",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-29T00:25:16.276224+00:00"
-  },
-  {
-    "slug": "ceguera-por-inatencion-simons-chabris",
-    "title": "Ceguera por inatención: el gorila invisible · #68",
-    "status": "ok",
-    "media_id": "17994773457107893",
-    "url": "https://instagram.com/reel/17994773457107893",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-29T00:36:41.251377+00:00"
-  },
-  {
     "slug": "padel_tactic_drop_shot_20261129_023234",
     "title": "The Drop Shot — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2162,5 +2108,13 @@
     "url": "https://instagram.com/reel/18478408165141127",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-15T12:42:13.548670+00:00"
+  },
+  {
+    "slug": "padel_tactic_smash_20261215_153259",
+    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (11/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-15T15:34:35.283771+00:00"
   }
 ]
