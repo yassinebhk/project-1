@@ -1,37 +1,5 @@
 [
   {
-    "slug": "padel_tactic_lob_20261128_152357",
-    "title": "The Deep Lob — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (11/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T15:25:41.568509+00:00"
-  },
-  {
-    "slug": "padel_tactic_back_wall_20261128_173133",
-    "title": "Off the Back Wall — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (11/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T17:41:45.621663+00:00"
-  },
-  {
-    "slug": "top-5-free-ai-tools-no-credit-card",
-    "title": "Top 5 free AI tools without credit card · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (10/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T18:44:32.513009+00:00"
-  },
-  {
-    "slug": "padel_tactic_defense_20261128_190152",
-    "title": "Patient Defense — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (7/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-28T19:03:32.950950+00:00"
-  },
-  {
     "slug": "top-5-ai-user-onboarding-tools",
     "title": "Top 5 AI tools for user onboarding · #1",
     "status": "skip_rate_limit",
@@ -2139,5 +2107,14 @@
     "url": "https://instagram.com/reel/17875855617646491",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-15T00:13:42.783309+00:00"
+  },
+  {
+    "slug": "padel_tactic_drop_shot_20261215_063357",
+    "title": "The Drop Shot — Padel Tactics #padel #shorts",
+    "status": "ok",
+    "media_id": "18362173969175837",
+    "url": "https://instagram.com/reel/18362173969175837",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-15T06:47:12.643188+00:00"
   }
 ]
