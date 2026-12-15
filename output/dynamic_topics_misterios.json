@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:15:02.575226+00:00",
+  "generated_at": "2026-12-15T00:15:31.643144+00:00",
   "topics": [
     {
       "key": "el_tesoro_de_oak_island",
@@ -609,6 +609,90 @@
       "hook": "Un galeón español cargado de oro resistió durante días el ataque coordinado de la flota inglesa en una travesía épica.",
       "angle": "Registros de la Royal Navy y archivos de Indias sobre el combate del navío San Fructuoso en 1747.",
       "visual": "galeón español, cañones disparando, mar abierto, batalla naval nocturna"
+    },
+    {
+      "key": "barco_fantasma_magellan_trinidad",
+      "titulo": "El misterioso regreso del Trinidad: el barco de Magallanes que cruzó el Pacífico solo",
+      "hook": "Un galeón abandonado en medio del Pacífico logró regresar solo a territorio español desafiando toda lógica náutica.",
+      "angle": "La nave de la expedición de Magallanes que intentó volver por el Pacífico, fue capturada por portugueses y su tripulación diezmada.",
+      "visual": "barco siglo XVI tormenta océano noche olas gigantes"
+    },
+    {
+      "key": "los_restos_del_blutarch_en_la_antartida",
+      "titulo": "La base secreta alemana en la Antártida que desató mitos y documentos desclasificados",
+      "hook": "La expedición alemana de 1938 a la Antártida dejó mapas detallados y un misterio geográfico documentado.",
+      "angle": "Operación Highjump y los registros oficiales de la cartografía alemana en la Reina Maud.",
+      "visual": "expedición polar barcos hielo continente blanco archivo"
+    },
+    {
+      "key": "las_ruinas_ciclopeas_de_l'anse_aux_meadows",
+      "titulo": "El asentamiento vikingo en América que los registros islandeses ya describían",
+      "hook": "No fue Colón: la arqueología moderna confirmó que los nórdicos vivieron en Canadá siglos antes.",
+      "angle": "Excavaciones oficiales en Terranova y los relatos de las sagas nórdicas sobre Vinland.",
+      "visual": "restos arqueológicos vikingos Canadá costa atlántica niebla"
+    },
+    {
+      "key": "el_misterio_del_fuerte_de_sacsayhuaman",
+      "titulo": "Cómo encajaron piedras de 128 toneladas sin cemento en Sacsayhuamán",
+      "hook": "Un bloque de piedra en los Andes fue tallado con tanta precisión que una hoja de afeitar no cabe entre sus grietas.",
+      "angle": "Técnicas de cantería inca documentadas por cronistas y análisis estructurales modernos.",
+      "visual": "muro megalítico inca Perú piedras gigantes monolito"
+    },
+    {
+      "key": "el_tesoro_perdido_del_san_miguel",
+      "titulo": "El naufragio de 1659 en la costa atlántica y el cargamento que jamás apareció",
+      "hook": "Toneladas de oro de la Corona española se hundieron frente a las costas y los archivos guardan la ubicación exacta.",
+      "angle": "Documentos del Archivo de Indias sobre el galeón San Miguel y los rescates fallidos.",
+      "visual": "cofre tesoro oro antiguo fondo marino naufragio"
+    },
+    {
+      "key": "las_momias_del_pantano_de_tollund",
+      "titulo": "El hombre de Tollund: el rostro intacto de hace 2400 años en Dinamarca",
+      "hook": "Fue hallado en una turbera con una soga al cuello y su expresión sigue intacta tras milenios.",
+      "angle": "Análisis forense documentado del cuerpo preservado por las condiciones químicas del pantano.",
+      "visual": "momia del pantano rostro arqueología Dinamarca turba"
+    },
+    {
+      "key": "la_desaparicion_de_la_expedicion_beazley",
+      "titulo": "Exploradores que entraron a la selva amazónica en 1925 y jamás volvieron",
+      "hook": "Una expedición entera se esfumó en la espesura del Amazonas dejando atrás solo un diario incompleto.",
+      "angle": "Informes gubernamentales y expediciones de rescate en la frontera entre Brasil y Bolivia.",
+      "visual": "selva amazónica espesa exploradores mapa antiguo linterna"
+    },
+    {
+      "key": "la_ciudad_subterranea_de_naours",
+      "titulo": "Las 300 galerías secretas excavadas bajo la campiña francesa",
+      "hook": "Un laberinto kilométrico oculto bajo tierra que sirvió de refugio a comunidades enteras durante la Edad Media.",
+      "angle": "Registros históricos y arquitectónicos de las cuevas de Naours en el norte de Francia.",
+      "visual": "túnel subterráneo piedra antorcha medieval Francia"
+    },
+    {
+      "key": "el_enigma_del_monolito_de_goecke",
+      "titulo": "El bloque de piedra de 400 toneladas tallado y abandonado en una cantera romana",
+      "hook": "Los romanos cortaron un monolito colosal pero lo dejaron abandonado por razones que nadie logra explicar.",
+      "angle": "Cantera de Cava di Baraccone, registros de ingeniería civil del Imperio Romano.",
+      "visual": "cantera romana piedra gigante monolito abandonado"
+    },
+    {
+      "key": "la_fortaleza_vitrificada_de_tap_o_noth",
+      "titulo": "Castillos derretidos por fuego inexplicable en la cima de Escocia",
+      "hook": "Murallas de piedra entera que se fundieron por completo debido a temperaturas imposibles para la tecnología antigua.",
+      "angle": "Análisis geológico de las fortalezas vitrificadas de la Edad de Hierro en Escocia.",
+      "visual": "fortaleza escocesa ruinas colina atardecer fuego"
+    },
+    {
+      "key": "el_misterio_del_codice_galdiano",
+      "titulo": "El documento medieval con ilustraciones de fauna que no existe en la Tierra",
+      "hook": "Un monje medieval dibujó criaturas imposibles en sus márgenes y los historiadores aún debaten su origen.",
+      "angle": "Manuscrito conservado en bibliotecas europeas analizado por paleógrafos.",
+      "visual": "manuscrito antiguo pergamino ilustraciones misteriosas"
+    },
+    {
+      "key": "la_isla_fantasma_de_bermin",
+      "titulo": "La isla del Atlántico que apareció en mapas oficiales durante 300 años y luego borraron",
+      "hook": "Marinos de toda Europa la dibujaron en sus cartas náuticas hasta que un día simplemente desapareció.",
+      "angle": "Cartografía histórica del Atlántico norte y los errores de marcación documentados.",
+      "visual": "mapa antiguo mar cartografía brújula pergamino"
     }
   ]
 }
