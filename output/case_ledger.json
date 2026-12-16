@@ -67,7 +67,7 @@
       ]
     },
     "grand_tibidabo": {
-      "count": 6,
+      "count": 7,
       "history": [
         {
           "ts": "2026-08-24T07:57:23.246473+00:00",
@@ -92,6 +92,10 @@
         {
           "ts": "2026-11-22T20:23:23.020133+00:00",
           "topic": "[CRIMEN] Caso Gran Tibidabo: cómo Javier de la Rosa desfalcó más de 40 millones de euros en una de las mayores estafas bursátiles de la Cataluña de los 90."
+        },
+        {
+          "ts": "2026-12-16T15:43:48.764824+00:00",
+          "topic": "[CRIMEN] Grand Tibidabo: cómo Javier de la Rosa estafó 40 millones de euros usando el emblemático parque de atracciones"
         }
       ]
     },
