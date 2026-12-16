@@ -2124,5 +2124,13 @@
     "reason": "cap diario alcanzado (8/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-16T00:09:26.455285+00:00"
+  },
+  {
+    "slug": "sesgo-retrospectivo-fischhoff-1975",
+    "title": "Por qué tu cerebro te miente diciendo 'ya lo sabía' · #68",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-16T00:19:24.447662+00:00"
   }
 ]
