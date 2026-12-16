@@ -2162,5 +2162,13 @@
     "url": "https://instagram.com/reel/17960158257294839",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-16T14:53:21.966198+00:00"
+  },
+  {
+    "slug": "padel_tactic_bandeja_20261216_163557",
+    "title": "The Bandeja — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 239min < 240min mínimo (4/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-16T16:37:36.137024+00:00"
   }
 ]
