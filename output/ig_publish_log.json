@@ -1,14 +1,5 @@
 [
   {
-    "slug": "musonius-rufus-on-friend-group-ghosting",
-    "title": "Musonius Rufus on Being Left Out of Friend Group Chats",
-    "status": "ok",
-    "media_id": "18129572233892308",
-    "url": "https://instagram.com/reel/18129572233892308",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-11-30T00:24:21.047132+00:00"
-  },
-  {
     "slug": "experimento-milgram-obediencia-1961",
     "title": "Por qué obedeces sin cuestionar · Milgram 1961 · #68",
     "status": "ok",
@@ -2117,5 +2108,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-16T19:09:12.017184+00:00"
+  },
+  {
+    "slug": "padel_tactic_bandeja_20261216_192700",
+    "title": "The Bandeja — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-16T19:42:55.866361+00:00"
   }
 ]
