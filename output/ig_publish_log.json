@@ -2115,5 +2115,13 @@
     "reason": "espaciado: último reel hace 156min < 240min mínimo (4/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-17T19:03:25.832050+00:00"
+  },
+  {
+    "slug": "top-5-ai-design-tools-for-non-designers",
+    "title": "Top 5 AI design tools for non-designers · #1",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 168min < 240min mínimo (4/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-17T19:15:03.983838+00:00"
   }
 ]
