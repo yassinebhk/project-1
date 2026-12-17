@@ -25,6 +25,46 @@ import os
 # Cada entrada: (texto_display, asin_o_slug, categoría_amazon)
 # Los ASIN/slugs se convierten a URL amazon.es con el tag del user.
 AFFILIATE_CATALOG: dict[str, list[tuple[str, str]]] = {
+    # ── Canales CON TRÁFICO REAL (prioridad de monetización) ──────────────
+    # Enlaces de BÚSQUEDA por categoría (no ASIN fijos) → nunca caducan ni se
+    # agotan, y son más honestos: apuntan a una categoría, no "este producto es
+    # el mejor". Amazon paga comisión por cualquier compra de la sesión (24h),
+    # así que incluso un encaje imperfecto convierte.
+    "YT_ESPACIO": [  # Cosmos — astronomía (mejor encaje comercial del farm)
+        ("🔭 Telescopio para principiantes", "telescopio astronomico principiantes"),
+        ("🌌 Proyector de estrellas / planetario", "proyector estrellas galaxia dormitorio"),
+        ("📘 Cosmos — Carl Sagan (libro)", "Cosmos Carl Sagan libro"),
+    ],
+    "YT_SESGOS": [  # Mente Racional — psicología/sesgos (libros icónicos reales)
+        ("📘 Pensar rápido, pensar despacio — Kahneman", "Pensar rapido pensar despacio Kahneman"),
+        ("📕 Las trampas del deseo — Dan Ariely", "trampas del deseo Dan Ariely"),
+        ("📗 Sesgos cognitivos (libro divulgación)", "sesgos cognitivos libro"),
+    ],
+    "YT_CURIOSIDADES": [  # ¿Qué Pasaría Si? — ciencia divulgativa
+        ("📘 What If? — Randall Munroe (libro)", "What If Randall Munroe libro español"),
+        ("🧪 Kit de experimentos de ciencia", "kit experimentos ciencia divulgacion"),
+        ("📗 Libro de curiosidades científicas", "libro curiosidades ciencia divulgacion"),
+    ],
+    "YT_MISTERIOS": [  # Enigmas sin Resolver — misterios
+        ("📕 Grandes enigmas de la historia (libro)", "grandes enigmas historia libro"),
+        ("🔦 Linterna LED potente recargable", "linterna led potente recargable"),
+        ("🧩 Juego de escape / enigmas para casa", "juego escape room casa"),
+    ],
+    "YT_GEOGRAPHY": [  # Reino Salvaje — animales / naturaleza
+        ("🔭 Prismáticos para observar fauna", "prismaticos observacion aves fauna"),
+        ("📘 Enciclopedia animal ilustrada", "enciclopedia animales ilustrada"),
+        ("🎥 Cámara de fototrampeo (naturaleza)", "camara fototrampeo naturaleza"),
+    ],
+    "YT_BUSINESS": [  # Historia Oscura — historia curiosa/brutal
+        ("📕 El lado oscuro de la historia (libro)", "lado oscuro historia libro"),
+        ("📗 Breve historia del mundo (libro)", "breve historia del mundo libro"),
+        ("🕯️ Juego de mesa de historia / estrategia", "juego mesa historia estrategia"),
+    ],
+    "YT_AINEWS": [  # Tu Cuerpo Increíble — cuerpo humano (SIN productos de salud/YMYL)
+        ("📘 El cuerpo humano (libro divulgación)", "cuerpo humano libro divulgacion"),
+        ("🧠 Modelo anatómico educativo", "modelo anatomico educativo cuerpo humano"),
+        ("📗 Anatomía para curiosos (libro)", "anatomia libro divulgacion"),
+    ],
     "YT_TAX": [
         ("📕 Guía práctica IRPF autónomos 2026", "8419341088"),
         ("💻 Software contabilidad autónomos (Contasol)", "B08X2K7YFG"),
@@ -56,10 +96,10 @@ AFFILIATE_CATALOG: dict[str, list[tuple[str, str]]] = {
         ("🎧 Auriculares Bluetooth calidad-precio (dormir/relax)", "B08MVGF24M"),
         ("📚 Kindle Unlimited (audiolibros incluidos)", "kindle-unlimited"),
     ],
-    "YT_IA": [
-        ("📕 Prompts profesionales para IA (guía práctica)", "8419341827"),
-        ("📗 IA aplicada a autónomos y pymes", "8419341959"),
-        ("💻 Suscripción Notion AI (herramienta productividad)", "notion-ai"),
+    "YT_IA": [  # OJO: YT_IA = "Datos Increíbles" (curiosidades), NO un canal de IA
+        ("📘 El gran libro de los datos increíbles", "libro datos curiosos sorprendentes"),
+        ("🧠 Juego de preguntas y cultura general", "juego trivial preguntas cultura general"),
+        ("📗 1000 datos que no sabías (libro)", "libro curiosidades datos asombrosos"),
     ],
     # WaitWhy (true crime, sin prefijo — default) — pocos productos afiliados
     # naturales; mejor no forzar. Se podrían sugerir libros del caso concreto.
