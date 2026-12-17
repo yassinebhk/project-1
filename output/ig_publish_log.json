@@ -2131,5 +2131,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-17T00:10:56.300187+00:00"
+  },
+  {
+    "slug": "paradoja-recopilar-datos-jonathan-baron",
+    "title": "Por qué buscar más datos arruina tus decisiones · Baron 1988",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-17T00:23:21.270169+00:00"
   }
 ]
