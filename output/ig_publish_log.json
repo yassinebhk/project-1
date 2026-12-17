@@ -1,23 +1,5 @@
 [
   {
-    "slug": "padel_tactic_positioning_20261201_001621",
-    "title": "Move as a Pair — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "17920235343506516",
-    "url": "https://instagram.com/reel/17920235343506516",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-01T00:18:39.487454+00:00"
-  },
-  {
-    "slug": "seneca-travel-exhaustion-hotel-room-stress",
-    "title": "Seneca's Cure for Constant Business Travel Exhaustion",
-    "status": "ok",
-    "media_id": "18125009360283554",
-    "url": "https://instagram.com/reel/18125009360283554",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-01T00:24:55.704660+00:00"
-  },
-  {
     "slug": "top-5-beach-boys-hits-85-anos",
     "title": "TOP 5 Hits Inmortales de los Beach Boys · 85 años · #1",
     "status": "ok",
@@ -2125,5 +2107,13 @@
     "url": "https://instagram.com/reel/18480997747187265",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-17T16:26:57.402590+00:00"
+  },
+  {
+    "slug": "top-5-ai-tools-customer-support",
+    "title": "Top 5 AI tools for customer support · #1",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 156min < 240min mínimo (4/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-17T19:03:25.832050+00:00"
   }
 ]
