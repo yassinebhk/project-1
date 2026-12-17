@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:26:37.804773+00:00",
+  "generated_at": "2026-12-17T00:26:45.424303+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -917,6 +917,34 @@
       "hook": "A cero absoluto, los átomos se detienen por completo y la materia adquiere propiedades cuánticas totalmente bizarras.",
       "angle": "Termodinámica, la tercera ley de la termodinámica, condensados de Bose-Einstein y la inmovilidad atómica absoluta.",
       "visual": "Habitación congelándose al instante, átomos congelados, cristales de hielo cuánticos, termómetro bajando"
+    },
+    {
+      "key": "gravedad_cero_punto_cinco",
+      "titulo": "¿Qué pasaría si la gravedad terrestre cayera un 50% hoy?",
+      "hook": "¿Podrías saltar por encima de una casa si la Tierra perdiera la mitad de su gravedad?",
+      "angle": "Física newtoniana, masa y aceleración gravitacional, impacto en la atmósfera y en la estructura ósea humana.",
+      "visual": "salto gigante, astronauta flotando, ciudad futurista, física cuántica"
+    },
+    {
+      "key": "oceano_viscoso",
+      "titulo": "¿Qué pasaría si el agua del océano tuviera la consistencia del aceite?",
+      "hook": "¿Podrías caminar sobre el mar si el agua fuera tan espesa como la miel?",
+      "angle": "Dinámica de fluidos, viscosidad, tensión superficial y el impacto catastrófico en las corrientes marinas y el clima global.",
+      "visual": "ola gigante espesa, biología marina, física de fluidos, puesta de sol"
+    },
+    {
+      "key": "dias_18_horas",
+      "titulo": "¿Qué pasaría si la Tierra girara más rápido y los días duraran 18 horas?",
+      "hook": "¿Tendrías menos tiempo para vivir si el día tuviera solo 18 horas?",
+      "angle": "Momento angular, fuerza centrífuga ecuatorial, patrones climáticos acelerados y biología circadiana.",
+      "visual": "reloj girando rápido, lapso de tiempo, planeta tierra, rotación espacial"
+    },
+    {
+      "key": "mar_sin_sal",
+      "titulo": "¿Qué pasaría si todo el agua de los océanos perdiera la sal?",
+      "hook": "¿Morirían todos los peces del mundo si el mar se volviera agua dulce?",
+      "angle": "Oceanografía química, salinidad, densidad del agua marina, presión osmótica y colapso de ecosistemas.",
+      "visual": "océano azul profundo, vida marina, biología, corrientes oceánicas"
     }
   ]
 }
