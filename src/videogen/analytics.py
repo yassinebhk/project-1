@@ -52,9 +52,51 @@ def _ensure_paths() -> None:
     CHARTS_DIR.mkdir(parents=True, exist_ok=True)
 
 
+# GitHub rechaza cualquier fichero >100MB (pre-receive hook declined) → el push del
+# snapshot se bloquea y el analytics se CONGELA sin ruido (incidente 23/11→17/12: el
+# fichero llegó a 99.9MB y nadie subía stats desde hacía ~3 semanas; el healthcheck no
+# lo cazaba porque solo mira tokens). Guard: antes de cada append, si el histórico supera
+# _ROTATE_BYTES, conserva los últimos _ROTATE_KEEP_DAYS días y descarta lo más viejo
+# (baja-valor: time-series de views de vídeos antiguos). Mantiene el fichero << 100MB.
+_ROTATE_BYTES = 85 * 1024 * 1024
+_ROTATE_KEEP_DAYS = 30
+
+
+def _rotate_history_if_big() -> None:
+    try:
+        if not HISTORY_PATH.exists() or HISTORY_PATH.stat().st_size < _ROTATE_BYTES:
+            return
+        rows = []
+        maxts = 0
+        with open(HISTORY_PATH, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    ts = json.loads(line).get("ts", 0) or 0
+                except json.JSONDecodeError:
+                    continue
+                rows.append((ts, line))
+                if ts > maxts:
+                    maxts = ts
+        cutoff = maxts - _ROTATE_KEEP_DAYS * 86400
+        keep = [l for ts, l in rows if ts >= cutoff]
+        dropped = len(rows) - len(keep)
+        if not dropped:
+            return
+        with open(HISTORY_PATH, "w", encoding="utf-8") as f:
+            f.write("\n".join(keep) + ("\n" if keep else ""))
+        print(f"[analytics] histórico rotado: -{dropped} filas viejas (>{_ROTATE_KEEP_DAYS}d); "
+              f"fichero ahora {HISTORY_PATH.stat().st_size/1048576:.0f}MB (límite GitHub=100MB)")
+    except Exception as e:
+        print(f"[analytics] rotación de histórico falló (no crítico): {e}")
+
+
 def record_snapshot(rows: Iterable[dict]) -> int:
     """Añade filas al histórico. Devuelve nº de filas escritas."""
     _ensure_paths()
+    _rotate_history_if_big()
     n = 0
     with open(HISTORY_PATH, "a", encoding="utf-8") as f:
         for row in rows:

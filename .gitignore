@@ -4,6 +4,9 @@ secrets/
 # el snapshot analytics como append-only para tener historial en Actions.
 output/**
 !output/stats_history.jsonl
+# Archivo gzip (histórico viejo recortado el 17/12 cuando stats_history llegó a 99.9MB y
+# bloqueaba el push >100MB). Estático; el guard de analytics mantiene el .jsonl activo <85MB.
+!output/stats_history_archive.jsonl.gz
 !output/reddit_history.json
 !output/pinned_summary_id.txt
 !output/case_ledger.json
