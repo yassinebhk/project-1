@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:23:12.401609+00:00",
+  "generated_at": "2026-12-19T13:34:56.810839+00:00",
   "topics": [
     {
       "key": "efecto_arrastre",
@@ -462,6 +462,41 @@
       "hook": "Recompensar un pasatiempo con dinero puede matar las ganas de volver a hacerlo.",
       "angle": "Experimento de Edward Deci (1971): la introducción de premios económicos extrínsecos reduce la motivación intrínseca original al alterar la percepción de autonomía personal.",
       "visual": "Rompecabezas completado con entusiasmo, billete cayendo sobre las piezas, manos soltando pincel de pintura, cronómetro"
+    },
+    {
+      "key": "efecto_ilusion_de_verdad",
+      "titulo": "El efecto ilusión de verdad: por qué crees lo que escuchas dos veces",
+      "hook": "Una mentira repetida tres veces se convierte en tu verdad absoluta, y la ciencia explica exactamente por qué.",
+      "angle": "Basado en la investigación de Lynn Hasher y David Goldstein, muestra cómo la mera repetición de una afirmación aumenta la fluidez perceptiva, haciendo que nuestro cerebro la acepte como cierta sin evaluar la evidencia.",
+      "visual": "cerebro brillando, eco repetitivo, archivo mental, estudio de psicologia"
+    },
+    {
+      "key": "sesgo_atribucion_fundamental",
+      "titulo": "Error fundamental de atribución: por qué juzgas al otro y te perdonas a ti",
+      "hook": "Cuando tú llegas tarde es por el tráfico, pero si llega tarde otro es porque es una mala persona.",
+      "angle": "Extraído de la investigación clásica en psicología social de Lee Ross, explicando la tendencia sistemática a sobreestimar los factores disposicionales frente a los situacionales en ajenos.",
+      "visual": "lupa apuntando, dos siluetas opuestas, juicio social, calle urbana"
+    },
+    {
+      "key": "efecto_primacia_atencional",
+      "titulo": "Efecto de primacía: por qué la primera palabra arruina todo lo demás",
+      "hook": "Los primeros cinco segundos de una discusión deciden el ganador antes de que abras la boca.",
+      "angle": "Basado en los estudios de Solomon Asch sobre la formación de impresiones, demostrando cómo los rasgos presentados al principio pesan desproporcionadamente más en la memoria.",
+      "visual": "linea de tiempo inicial, semaforo verde, primer plano de reloj, memoria activa"
+    },
+    {
+      "key": "efecto_spotlight",
+      "titulo": "El efecto foco: por qué crees que todo el mundo mira tus errores",
+      "hook": "Nadie notó ese desastre en tu ropa, porque están demasiado ocupados pensando en sus propios defectos.",
+      "angle": "Basado en los experimentos de Thomas Gilovich y Kenneth Savitsky sobre la sobreestimación de cuánto notan los demás nuestros actos y apariencia.",
+      "visual": "foco de teatro, multitud observando, persona nerviosa, calle concurrida"
+    },
+    {
+      "key": "efecto_ben_franklin",
+      "titulo": "El efecto Benjamin Franklin: por qué ayudar a alguien hace que le caigas bien",
+      "hook": "Hacerle un favor a tu peor enemigo es la forma más rápida de obligarle a que empiece a apreciarte.",
+      "angle": "Basado en el experimento clásico de 1969 de Jecker y Landy, analizando cómo la disonancia entre hacer un favor y el afecto previo resuelve el conflicto haciendo crecer el agrado.",
+      "visual": "ajuste de manos, libreta de notas antigua, interaccion social, cambio de actitud"
     }
   ]
 }
