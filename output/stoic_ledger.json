@@ -59,5 +59,6 @@
   "constant_status_pings": "2026-12-15T00:12:28.268844+00:00",
   "lost_luggage_transit": "2026-12-16T00:09:26.445305+00:00",
   "broken_commute_transit": "2026-12-17T00:10:56.288858+00:00",
-  "algorithm_shadowban": "2026-12-18T01:05:00.196524+00:00"
+  "algorithm_shadowban": "2026-12-18T01:05:00.196524+00:00",
+  "anger_traffic": "2026-12-19T01:02:59.228150+00:00"
 }
