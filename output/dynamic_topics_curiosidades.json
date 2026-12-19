@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:26:45.424303+00:00",
+  "generated_at": "2026-12-19T01:28:34.266612+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -945,6 +945,20 @@
       "hook": "¿Morirían todos los peces del mundo si el mar se volviera agua dulce?",
       "angle": "Oceanografía química, salinidad, densidad del agua marina, presión osmótica y colapso de ecosistemas.",
       "visual": "océano azul profundo, vida marina, biología, corrientes oceánicas"
+    },
+    {
+      "key": "velocidad_sonido_acero",
+      "titulo": "¿Qué pasaría si el aire condujera el sonido como el acero?",
+      "hook": "Si el aire transmitiera las ondas sonoras a la velocidad del acero, un aplauso sonaría como una explosión militar.",
+      "angle": "Explicación física de la densidad y elasticidad del medio en la propagación acústica.",
+      "visual": "onda sonora impactando, ondas de choque en el aire, paisaje sonoro distorsionado"
+    },
+    {
+      "key": "desierto_albedo_maximo",
+      "titulo": "¿Qué pasaría si la arena del desierto fuera un espejo perfecto?",
+      "hook": "Si la arena reflejara el cien por cien de la luz solar, el Sahara freiría la atmósfera terrestre en minutos.",
+      "angle": "Ciencia del albedo terrestre, radiación solar y equilibrio térmico del planeta.",
+      "visual": "desierto cegador, rayos solares rebotando, termómetro subiendo rápidamente"
     }
   ]
 }
