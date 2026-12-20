@@ -2117,5 +2117,13 @@
     "reason": "cap diario alcanzado (13/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-20T00:16:18.602563+00:00"
+  },
+  {
+    "slug": "padel_tactic_drop_shot_20261220_004625",
+    "title": "The Drop Shot — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-20T00:48:01.100841+00:00"
   }
 ]
