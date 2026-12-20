@@ -2125,5 +2125,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-20T00:48:01.100841+00:00"
+  },
+  {
+    "slug": "seneca-forced-bedrest-flu-stoic-mind",
+    "title": "Forced Bedrest By Illness? Seneca's Guide to Slowing Down",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (9/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-20T00:59:15.931418+00:00"
   }
 ]
