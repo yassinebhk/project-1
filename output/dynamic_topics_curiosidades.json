@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:28:34.266612+00:00",
+  "generated_at": "2026-12-20T12:07:55.704516+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -959,6 +959,34 @@
       "hook": "Si la arena reflejara el cien por cien de la luz solar, el Sahara freiría la atmósfera terrestre en minutos.",
       "angle": "Ciencia del albedo terrestre, radiación solar y equilibrio térmico del planeta.",
       "visual": "desierto cegador, rayos solares rebotando, termómetro subiendo rápidamente"
+    },
+    {
+      "key": "truenos_silenciosos_fisica",
+      "titulo": "¿Qué pasaría si los truenos de las tormentas fueran totalmente silenciosos?",
+      "hook": "Imagina ver un rayo colosal atravesar el cielo sin escuchar absolutamente nada de trueno.",
+      "angle": "Explore wave mechanics: sound travels slower than light, but if lightning produced no shockwave, it would mean air molecules didn't instantly superheat to 30,000 Kelvin.",
+      "visual": "silent lightning strike, dark purple storm clouds, glowing plasma bolt, slow motion physics"
+    },
+    {
+      "key": "oceanos_miel_viscosidad",
+      "titulo": "¿Qué pasaría si el agua de todos los océanos tuviera la viscosidad de la miel?",
+      "hook": "Si intentaras nadar en el mar y el agua fuera tan espesa como la miel, quedarías atrapado al instante.",
+      "angle": "Fluid dynamics and biology: marine life would suffocate due to lack of efficient gill circulation, and ocean currents would completely halt worldwide.",
+      "visual": "thick blue ocean wave, viscous liquid texture, struggling marine animals, slow motion water"
+    },
+    {
+      "key": "campo_magnetico_parpadeo",
+      "titulo": "¿Qué pasaría si el campo magnético de la Tierra se apagara durante un segundo?",
+      "hook": "Por un brevísimo segundo, el escudo invisible que nos protege del espacio se apagaría por completo.",
+      "angle": "Space weather physics: magnetosphere dynamics show that a momentary collapse would flood the upper atmosphere with solar wind protons, triggering instant glowing auroras worldwide.",
+      "visual": "earth magnetic field shield, solar wind collision, glowing auroras, space plasma storm"
+    },
+    {
+      "key": "nevar_cristales_grafito",
+      "titulo": "¿Qué pasaría si en lugar de nieve blanca cayera grafito negro del cielo?",
+      "hook": "Imagina despertar una mañana de invierno y ver todo el paisaje cubierto de un polvo negro y brillante.",
+      "angle": "Meteorology and albedo effect: falling carbon crystals would absorb sunlight instead of reflecting it, causing rapid localized surface warming despite freezing temperatures.",
+      "visual": "black snowstorm, dark graphite crystals, winter landscape in black, gloomy carbonflakes"
     }
   ]
 }
