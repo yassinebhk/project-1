@@ -251,7 +251,7 @@
       ]
     },
     "blesa": {
-      "count": 6,
+      "count": 7,
       "history": [
         {
           "ts": "2026-08-26T11:19:22.718794+00:00",
@@ -276,6 +276,10 @@
         {
           "ts": "2026-11-25T18:51:52.631658+00:00",
           "topic": "[CRIMEN] Caso Blesa y las Tarjetas Black: 64 millones de euros gastados en compras privadas por directivos de Bankia mientras rescataban el banco."
+        },
+        {
+          "ts": "2026-12-20T14:53:55.966733+00:00",
+          "topic": "[CRIMEN] Tarjetas Black de Bankia: 60 millones de euros gastados en 86 consejeros con condena firme del Tribunal Supremo"
         }
       ]
     },
