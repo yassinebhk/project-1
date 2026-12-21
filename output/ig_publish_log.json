@@ -1,41 +1,5 @@
 [
   {
-    "slug": "tesoro-guarrazar-711",
-    "title": "POV Tesoro Visigodo: 1 Oro Puro Oculto · Año 711 · #1",
-    "status": "ok",
-    "media_id": "17962549809307092",
-    "url": "https://instagram.com/reel/17962549809307092",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-06T02:19:06.688991+00:00"
-  },
-  {
-    "slug": "top-5-ai-tools-for-ui-wireframes-1",
-    "title": "Top 5 AI tools for UI wireframes · #1",
-    "status": "ok",
-    "media_id": "18114607661630079",
-    "url": "https://instagram.com/reel/18114607661630079",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-06T02:45:28.848136+00:00"
-  },
-  {
-    "slug": "alerta-banco-de-espana-crash-ia",
-    "title": "TOP 5 empleos en riesgo por la IA · Alerta Banco de España · #1",
-    "status": "ok",
-    "media_id": "17970548214212067",
-    "url": "https://instagram.com/reel/17970548214212067",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-06T02:59:24.098003+00:00"
-  },
-  {
-    "slug": "5-casos-resueltos-por-insectos-entomologia-forense",
-    "title": "5 casos resueltos por insectos · entomología forense · #1",
-    "status": "ok",
-    "media_id": "18114352535189721",
-    "url": "https://instagram.com/reel/18114352535189721",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-06T03:06:03.984608+00:00"
-  },
-  {
     "slug": "padel_tactic_serve_20261206_030822",
     "title": "The Smart Serve — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2146,5 +2110,13 @@
     "url": "https://instagram.com/reel/17995611966090136",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-21T11:58:22.027876+00:00"
+  },
+  {
+    "slug": "padel_tactic_drop_shot_20261221_154217",
+    "title": "The Drop Shot — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 226min < 240min mínimo (4/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-21T15:43:52.246243+00:00"
   }
 ]
