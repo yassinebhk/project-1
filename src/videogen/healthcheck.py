@@ -268,7 +268,12 @@ YT_CHANNELS = [
     ("YT_POV", "TiempoAtrás ES"),
     ("YT_RANKING", "TopRanking ES"),
     ("YT_AMBIENT", "MenteEnCalma"),
-    ("YT_IA", "IA Autónomos ES"),
+    ("YT_IA", "Datos Increíbles ES"),
+    ("YT_MISTERIOS", "Enigmas ES"),
+    ("YT_SESGOS", "Mente Racional"),
+    ("YT_CURIOSIDADES", "¿Qué Pasaría Si?"),
+    ("YT_ESPACIO", "Cosmos Videos ES"),
+    ("YT_STOIC", "Stoic Mind"),
     ("YT_AITOOLS", "AI Tools Weekly"),
     ("YT_PADEL", "Pádel Pro ES"),
     ("YT_SCAMS", "Alerta Estafas"),
@@ -280,6 +285,70 @@ YT_CHANNELS = [
     ("YT_HOWMADE", "Factory Decoded"),
     ("YT_PERSUASION", "Mind Signals"),
 ]
+
+
+# Identidad real (channel id/título/handle) a la que apunta el token de cada
+# prefijo, rellenada por _check_youtube_channel en cada run.
+_YT_IDENTITY: dict[str, dict] = {}
+
+# Vídeos de referencia: subidos por cada canal ANTES del reauth masivo del
+# 24/11/2026 y exclusivos de su platform key en stats_history. El canal dueño de
+# ese vídeo es el canal CORRECTO del prefijo, aunque hoy su token apunte a otro.
+_REF_VIDEOS: dict[str, str] = {
+    "YT_BUSINESS": "G4GytWJ2fRY",
+    "YT_GEOGRAPHY": "FKCkbQa7Gro",
+    "YT_CURIOSIDADES": "i9W2wTNRu9s",
+    "YT_ESPACIO": "dF11svZ0Ygg",
+    "YT_RANKING": "zipgNFVR5xk",
+    "YT_LEGAL": "pnkPiGdixmQ",
+    "YT_STOIC": "FC7PDcrpaTQ",
+    "YT_AYUDAS": "AodmIv2_ooc",
+    "YT_SESGOS": "P_FlJdsC1PQ",
+}
+
+
+def _crossed_tokens() -> dict[str, list[str]]:
+    """channel_id -> [nombres] cuando ≥2 prefijos apuntan al MISMO canal físico."""
+    names = {prefix: name for prefix, name in YT_CHANNELS}
+    by_id: dict[str, list[str]] = {}
+    for prefix, ident in _YT_IDENTITY.items():
+        by_id.setdefault(ident["id"], []).append(names.get(prefix, prefix))
+    return {cid: ns for cid, ns in by_id.items() if len(ns) > 1}
+
+
+def _print_reference_owners() -> None:
+    """Diagnóstico: a qué canal pertenece el vídeo de referencia de cada prefijo."""
+    if not _YT_IDENTITY:
+        return
+    prev = os.environ.get("YT_CHANNEL_PREFIX", "")
+    try:
+        prefix = next(iter(_YT_IDENTITY))
+        if prefix:
+            os.environ["YT_CHANNEL_PREFIX"] = prefix
+        else:
+            os.environ.pop("YT_CHANNEL_PREFIX", None)
+        from .upload_youtube import _get_credentials
+        import googleapiclient.discovery
+        yt = googleapiclient.discovery.build("youtube", "v3", credentials=_get_credentials())
+        r = yt.videos().list(part="snippet", id=",".join(_REF_VIDEOS.values())).execute()
+        owner = {it["id"]: it.get("snippet", {}) for it in r.get("items", [])}
+        for pfx, vid in _REF_VIDEOS.items():
+            sn = owner.get(vid)
+            cur = _YT_IDENTITY.get(pfx, {})
+            if not sn:
+                print(f"  YT-REF {pfx}: vídeo {vid} no encontrado (¿borrado/privado?)")
+                continue
+            ok = "OK" if cur.get("id") == sn.get("channelId") else "CRUZADO"
+            print(f"  YT-REF {pfx}: canal correcto «{sn.get('channelTitle')}» "
+                  f"{sn.get('channelId')} | token actual «{cur.get('title')}» "
+                  f"{cur.get('id')} -> {ok}")
+    except Exception as e:
+        print(f"  YT-REF diagnóstico falló (no crítico): {e}")
+    finally:
+        if prev:
+            os.environ["YT_CHANNEL_PREFIX"] = prev
+        else:
+            os.environ.pop("YT_CHANNEL_PREFIX", None)
 
 
 def send_reauth_all(only: list[str] | None = None) -> int:
@@ -303,10 +372,18 @@ def _check_youtube_channel(prefix: str, name: str) -> tuple[bool, str]:
         import googleapiclient.discovery
         creds = _get_credentials()
         yt = googleapiclient.discovery.build("youtube", "v3", credentials=creds)
-        r = yt.channels().list(part="id", mine=True).execute()
+        r = yt.channels().list(part="id,snippet", mine=True).execute()
         items = r.get("items", [])
         if items:
-            return True, f"channel_id={items[0]['id'][:12]}"
+            sn = items[0].get("snippet", {}) or {}
+            ident = {"id": items[0]["id"], "title": sn.get("title", ""),
+                     "handle": sn.get("customUrl", "")}
+            _YT_IDENTITY[prefix] = ident
+            # Nombre REAL en YouTube (el que Google enseña al autorizar): puede no
+            # coincidir con nuestra etiqueta interna si el canal se renombró o no.
+            print(f"  YT-IDENT {prefix or 'YT(principal)'} [{name}] -> "
+                  f"«{ident['title']}» {ident['handle']} {ident['id']}")
+            return True, f"«{ident['title']}» {ident['handle']}"
         return False, "channels.list vacío"
     finally:
         if prev:
@@ -442,6 +519,16 @@ def check_all() -> dict[str, Any]:
     lines += _fmt_group("Social", social) + [""]
     lines += _fmt_group("Ops", ops) + [""]
     lines += _fmt_group("YouTube canales", yt) + [""]
+
+    # Tokens cruzados: dos prefijos autorizados sobre el MISMO canal físico → los
+    # vídeos de varios nichos acaban en un solo canal y las stats se duplican.
+    crossed = _crossed_tokens()
+    if crossed:
+        lines.append("🚨 <b>Tokens cruzados (mismo canal físico)</b>")
+        for cid, ns in crossed.items():
+            lines.append(f"  • {' = '.join(ns)}")
+        lines.append("")
+    _print_reference_owners()
 
     # Alertas urgentes agrupadas — para que el user vea de un vistazo
     # qué necesita acción MANUAL YA
