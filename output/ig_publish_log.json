@@ -2136,5 +2136,13 @@
     "reason": "cap diario alcanzado (11/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-21T01:01:44.454866+00:00"
+  },
+  {
+    "slug": "error-fundamental-de-atribucion-lee-ross-1977",
+    "title": "El sesgo mental que te hace juzgar mal a todo el mundo · Lee Ross 1977",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (11/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-21T01:23:56.198815+00:00"
   }
 ]
