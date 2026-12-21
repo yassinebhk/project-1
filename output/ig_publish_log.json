@@ -2128,5 +2128,13 @@
     "reason": "cap diario alcanzado (11/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-21T00:50:59.773469+00:00"
+  },
+  {
+    "slug": "zeno-peer-success-comparison-trap",
+    "title": "Zeno's Antidote to Watching Younger Peers Win Online",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (11/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-21T01:01:44.454866+00:00"
   }
 ]
