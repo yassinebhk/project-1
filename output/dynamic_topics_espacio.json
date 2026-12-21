@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:33:46.475168+00:00",
+  "generated_at": "2026-12-21T01:38:06.078372+00:00",
   "topics": [
     {
       "key": "diamantes_en_neptuno",
@@ -749,6 +749,55 @@
       "hook": "El universo no es un cúmulo aleatorio de estrellas, sino una enorme red de filamentos de materia oscura parecida a una telaraña.",
       "angle": "La red cósmica es la estructura a gran escala del universo, compuesta por filamentos de materia oscura y gas que conectan galaxias.",
       "visual": "red cósmica, filamentos de galaxias, materia oscura, universo observable"
+    },
+    {
+      "key": "viento_solar_parker",
+      "titulo": "La hazaña de la sonda que tocó la corona solar",
+      "hook": "Esta nave espacial soportó temperaturas infernales para tocar la atmósfera del Sol.",
+      "angle": "La sonda Parker Solar Probe de la NASA cruzó la corona solar utilizando datos oficiales de aproximación y escudos térmicos avanzados.",
+      "visual": "sonda espacial escudo brillante plasma solar corona"
+    },
+    {
+      "key": "corriente_magallanes",
+      "titulo": "El puente invisible de gas que une nuestra galaxia con sus vecinas",
+      "hook": "Un río invisible de hidrógeno conecta la Vía Láctea con las Nubes de Magallanes.",
+      "angle": "La Corriente Magallánica es una gigantesca cauda de gas descubierta por radiotelescopios que une la Vía Láctea con sus galaxias enanas satélites.",
+      "visual": "corriente gas hidrogeno galaxias satelite radioastronomia"
+    },
+    {
+      "key": "trigo_de_hielo_encelado",
+      "titulo": "Géiseres activos disparando agua al espacio profundo",
+      "hook": "Una luna lejana dispara géiseres gigantescos directamente hacia el vacío del espacio.",
+      "angle": "Encélado eyecta vapor de agua y sales minerales desde su océano subterráneo a través de fracturas llamadas rayas de tigre.",
+      "visual": "luna helada geiseres erupcion agua espacio profundo"
+    },
+    {
+      "key": "atardeceres_azules_marte",
+      "titulo": "Por qué el ocaso marciano tiñe el cielo de un azul fantasmal",
+      "hook": "Mientras la Tierra tiene atardeceres rojos, Marte sorprende con un cielo azul inquietante.",
+      "angle": "La dispersión de Mie en el polvo fino de la atmósfera de Marte permite que la luz azul penetre mejor durante la puesta del Sol.",
+      "visual": "atardecer marte cielo azul rover horizonte"
+    },
+    {
+      "key": "planeta_helado_orbita_inversa",
+      "titulo": "El exoplaneta rebelde que orbita al revés de su estrella",
+      "hook": "Todo en su sistema gira en una dirección, excepto este extraño mundo que va contracorriente.",
+      "angle": "Exoplanetas retrógrados como WASP-17b orbitan en dirección opuesta a la rotación de su estrella anfitriona debido a interacciones gravitacionales.",
+      "visual": "exoplaneta orbita inversa estrella brillante atmosfera"
+    },
+    {
+      "key": "anomalia_gran_atractor",
+      "titulo": "La fuerza invisible que arrastra a nuestra galaxia hacia un destino desconocido",
+      "hook": "Algo gigante y totalmente invisible está arrastrando a la Vía Láctea a gran velocidad.",
+      "angle": "El Gran Atractor es una concentración masiva de galaxias que ejerce una fuerza gravitacional masiva sobre nuestro supercúmulo local.",
+      "visual": "galaxias agrupadas fuerza gravitacional oscura flujo cosmico"
+    },
+    {
+      "key": "huracan_hexagonal_saturno",
+      "titulo": "La tormenta geométrica perfecta que flota en el norte de Saturno",
+      "hook": "Una tormenta con una forma geométrica imposible desafía las leyes de la meteorología.",
+      "angle": "El hexágono de Saturno es un patrón de ondas estables en la corriente en chorro polar norte, fotografiado detalladamente por Cassini.",
+      "visual": "saturno polo norte patron hexagonal nubes tormenta"
     }
   ]
 }
