@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:46:02.971174+00:00",
+  "generated_at": "2026-12-21T23:47:20.507919+00:00",
   "topics": [
     {
       "key": "nubes_peso",
@@ -679,6 +679,20 @@
       "hook": "En tu boca tienes un material biológico tan resistente que casi rivaliza con la dureza de los minerales de roca.",
       "angle": "El esmalte dental humano está compuesto en un 96% por hidroxiapatita cristalizada, convirtiéndolo en el tejido biológico más duro conocido, capaz de soportar hasta 5 en la escala de Mohs.",
       "visual": "Estructura microscópica de prismas de esmalte de hidroxiapatita, macro brillante de una dentadura sana, comparativa gráfica mineral con escala de Mohs"
+    },
+    {
+      "key": "huella_koala_humana",
+      "titulo": "El animal con huellas dactilares idénticas a las humanas",
+      "hook": "Podrías ser acusado de un crimen por culpa de un koala.",
+      "angle": "Los koalas tienen crestas epidérmicas en los dedos tan similares a las de los humanos que incluso los expertos en escena del crimen pueden confundirlas.",
+      "visual": "huellas dactilares microscopicas, primer plano mano humano, koala agarrando eucalipto, laboratorio forense"
+    },
+    {
+      "key": "hongo_control_mental",
+      "titulo": "El hongo real que toma el control absoluto de los insectos",
+      "hook": "Este parásito convierte a las hormigas en zombies reales contra su voluntad.",
+      "angle": "El hongo Ophiocordyceps unilateralis infecta hormigas carpinteras, controla su sistema nervioso para obligarlas a trepar y matarlas desde dentro.",
+      "visual": "hormiga en tallo de planta, hongo creciendo en la cabeza de un insecto, macrofotografia de selva tropical, esporas flotando"
     }
   ]
 }
