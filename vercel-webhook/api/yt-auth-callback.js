@@ -4,6 +4,7 @@
 
 import crypto from "node:crypto";
 import { updateRepoSecret } from "../lib/github-secret.js";
+import { checkChannel, escapeHtml } from "../lib/expected-channels.js";
 
 function verifyState(state, secret) {
   const [body, sig] = String(state || "").split(".");
@@ -137,6 +138,40 @@ export default async function handler(req, res) {
     ));
   }
 
+  // 🛑 Antes de guardar NADA: ¿el canal elegido en Google es el de este prefijo?
+  // Sin esto, elegir el canal equivocado guardaba un token válido que subía los
+  // vídeos de un nicho al canal de otro (pasó con 10 canales el 24/11/2026).
+  // Si la consulta falla (red/cuota) no bloqueamos: el pipeline tiene su propio
+  // guardarraíl y rechaza subir a un canal ajeno.
+  let chosenTitle = "";
+  try {
+    const chResp = await fetch(
+      "https://www.googleapis.com/youtube/v3/channels?part=id,snippet&mine=true",
+      { headers: { Authorization: `Bearer ${tokenBody.access_token}` } },
+    );
+    const chBody = await chResp.json();
+    const item = chResp.ok && Array.isArray(chBody.items) ? chBody.items[0] : null;
+    if (item) {
+      chosenTitle = (item.snippet && item.snippet.title) || "";
+      const problem = checkChannel(channel, item.id, chosenTitle);
+      if (problem) {
+        const remaining = [channel, ...(Array.isArray(stateData.queue) ? stateData.queue : [])]
+          .filter(Boolean);
+        const retryUrl = `${proto}://${host}/api/yt-auth?t=${encodeURIComponent(stateData.chat_id)}` +
+          (remaining.length ? `&channels=${encodeURIComponent(remaining.join(","))}` : "");
+        await tgSend(stateData.chat_id,
+          `❌ <b>Canal equivocado, no he guardado nada</b>\n${escapeHtml(problem)}`);
+        return res.status(200).send(renderResult(
+          "Canal equivocado",
+          `${escapeHtml(problem)} No se ha guardado nada.<br><br>` +
+          `<a href="${escapeHtml(retryUrl)}" style="display:inline-block;background:#2563eb;` +
+          `color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none">Reintentar</a>`,
+          false,
+        ));
+      }
+    }
+  } catch {}
+
   // Actualizar YT_REFRESH_TOKEN en GitHub Secrets
   try {
     await updateRepoSecret({
@@ -172,14 +207,15 @@ export default async function handler(req, res) {
     }
   }
 
-  const chLabel = channel || "WaitWhy (principal)";
+  const chLabel = (channel || "WaitWhy (principal)") +
+    (chosenTitle ? ` → ${escapeHtml(chosenTitle)}` : "");
   const queue = Array.isArray(stateData.queue) ? stateData.queue.filter(Boolean) : [];
 
   // Flujo "Renovar TODOS": si quedan canales, encadena al siguiente sin volver a
   // Telegram (redirige a la consent de Google del próximo).
   if (queue.length > 0) {
     await tgSend(stateData.chat_id,
-      `✅ <b>${chLabel}</b> renovado. Siguiente: <b>${queue[0]}</b> — elige ese canal en Google…`);
+      `✅ <b>${chLabel}</b> renovado. Quedan ${queue.length}.`);
     const nextUrl = `${proto}://${host}/api/yt-auth?t=${encodeURIComponent(stateData.chat_id)}` +
       `&channels=${encodeURIComponent(queue.join(","))}`;
     return res.redirect(302, nextUrl);

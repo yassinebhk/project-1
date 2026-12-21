@@ -41,33 +41,34 @@ class DedupSkip(RuntimeError):
     Los pipelines lo distinguen de un fallo real → devuelven status 'skip_dedup' y el
     comando CLI sale 0 (el job NO debe ponerse en rojo por honrar la premisa)."""
 
-# Canal PRINCIPAL WaitWhy. Cualquier prefijo SECUNDARIO (YT_TAX, YT_MOTOR…) cuyo
-# token resuelva a ESTE id está mal reautorizado (minteado contra la cuenta de
-# WaitWhy) → NO subimos, para no contaminar el canal insignia (true crime ES) con
-# otro nicho → hunde su Originality Score / alcance (ver memoria contaminación).
-# Los canales que hospedan en WaitWhy A PROPÓSITO (criminopatía) lo hacen con
-# prefijo VACÍO (token principal) → NO pasan por la rama de prefijo → no se ven
-# afectados. Override del id vía env YT_MAIN_CHANNEL_ID. Bug 22/09 (reauth TaxHack
-# en cuenta equivocada → subs 3 pasaron a mostrar los 116 de WaitWhy).
-_WAITWHY_CHANNEL_ID = __import__("os").environ.get("YT_MAIN_CHANNEL_ID", "").strip() or "UC5iNCdnJRkJ"
+def _assert_expected_channel(creds: "Credentials", prefix: str) -> None:
+    """Aborta si el token de `prefix` resuelve a un canal que no es el suyo
+    (ver channel_ids.EXPECTED_CHANNELS). Evita que un canal mal reautorizado suba
+    los vídeos de un nicho al canal de otro. Cubre también el caso histórico del
+    22/09 (un secundario minteado contra la cuenta principal WaitWhy).
 
-
-def _assert_not_waitwhy(creds: "Credentials", prefix: str) -> None:
-    """Aborta la subida si el token de un canal secundario resuelve al canal
-    PRINCIPAL WaitWhy. FAIL-OPEN: si la comprobación falla (red/cuota), NO bloquea
-    (mejor subir que romper por un fallo transitorio del chequeo)."""
+    FAIL-OPEN solo si la comprobación en sí falla (red/cuota): mejor subir que
+    romper por un fallo transitorio. Un cruce CONFIRMADO siempre bloquea.
+    Toggle de emergencia: YT_CHANNEL_GUARD=0."""
+    import os
+    if os.environ.get("YT_CHANNEL_GUARD", "").strip() == "0":
+        return
     try:
         yt = googleapiclient.discovery.build(
             "youtube", "v3", credentials=creds, cache_discovery=False)
-        items = yt.channels().list(part="id", mine=True).execute().get("items", [])
+        items = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
         cid = items[0]["id"] if items else ""
+        title = (items[0].get("snippet", {}) or {}).get("title", "") if items else ""
     except Exception:
         return
-    if cid and cid.startswith(_WAITWHY_CHANNEL_ID):
+    if not cid:
+        return
+    from .channel_ids import check_channel
+    problem = check_channel(prefix, cid, title)
+    if problem:
         raise RuntimeError(
-            f"YT upload OMITIDO: el token de '{prefix}' resuelve al canal PRINCIPAL "
-            f"WaitWhy ({cid[:12]}…) — está reautorizado en la cuenta equivocada. NO subo "
-            f"para no contaminar WaitWhy. Reautoriza '{prefix}' en SU propia cuenta de YouTube."
+            f"{problem}. YT upload OMITIDO para '{prefix}': no subo a un canal ajeno. "
+            f"Reautoriza '{prefix}' eligiendo el canal correcto en Google."
         )
 
 
@@ -114,7 +115,7 @@ def _get_credentials() -> Credentials:
                 scopes=None,
             )
             creds.refresh(Request())
-            _assert_not_waitwhy(creds, prefix)
+            _assert_expected_channel(creds, prefix)
             return creds
         print(f"  YT: prefix={prefix} sin creds completas, fallback a token file")
     creds: Credentials | None = None
