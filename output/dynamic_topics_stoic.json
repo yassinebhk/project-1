@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:09:05.892117+00:00",
+  "generated_at": "2026-12-22T01:02:26.208569+00:00",
   "topics": [
     {
       "key": "inbox_zero_anxiety",
@@ -810,6 +810,78 @@
       "hook": "Your car sits idle on the concrete overpass while tailights stretch out infinitely into the dark.",
       "titulo": "Highway Gridlock and Traffic: Marcus Aurelius on Wasted Time",
       "visual": "dark cinematic, endless red taillights, night rain, dark dashboard glow"
+    },
+    {
+      "key": "ignored_emails",
+      "stoic": "Marcus Aurelius",
+      "principle": "focusing only on the present action",
+      "stressor": "waiting days for an important client or partner to reply",
+      "hook": "You stare at the sent folder for the fourth hour today, watching the unread icon mock your patience.",
+      "titulo": "Left On Delivered For Days? Marcus Aurelius on Waiting",
+      "visual": "ancient stone table, ticking hourglass, dark shadows, solitary candle"
+    },
+    {
+      "key": "overfilled_calendar",
+      "stoic": "Seneca",
+      "principle": "the brevity of life",
+      "stressor": "back-to-back virtual meetings spanning an entire twelve-hour day",
+      "hook": "You close your fourth video call of the afternoon, only to realize you forgot to eat lunch entirely.",
+      "titulo": "Back-to-Back Meetings Destroying Your Day? Seneca on Time",
+      "visual": "dark office, ticking clock face, brooding statue, cold blue lighting"
+    },
+    {
+      "key": "broken_equipment",
+      "stoic": "Epictetus",
+      "principle": "acceptance of externals",
+      "stressor": "sudden laptop motherboard failure right before payday",
+      "hook": "Your screen goes completely black mid-sentence, taking your primary source of income with it.",
+      "titulo": "Laptop Died Out of Nowhere? The Epictetus Approach to Loss",
+      "visual": "dark workspace, broken circuit board, single flame, heavy shadows"
+    },
+    {
+      "key": "delayed_flights",
+      "stoic": "Zeno",
+      "principle": "amor fati",
+      "stressor": "stuck at an airport gate after a delayed international flight",
+      "hook": "The departure board flips to delayed for the third time, ruining your carefully laid plans.",
+      "titulo": "Flight Delayed for Hours? Zeno's Guide to Radical Acceptance",
+      "visual": "dark airport terminal, neon reflections, brooding statue, empty chairs"
+    },
+    {
+      "key": "forgotten_passwords",
+      "stoic": "Musonius Rufus",
+      "principle": "enduring minor inconveniences",
+      "stressor": "getting locked out of a vital account due to endless security updates",
+      "hook": "You spend twenty frustrating minutes resetting a password just to check a single document.",
+      "titulo": "Locked Out of Your Account? Musonius Rufus on Petty Anxieties",
+      "visual": "dark room, glowing smartphone light, ancient stone carving, smoke"
+    },
+    {
+      "key": "public_transit_delays",
+      "stoic": "Epictetus",
+      "principle": "distinguishing what is up to us",
+      "stressor": "subway train stuck in a dark tunnel during morning rush hour",
+      "hook": "The subway lights flicker and die inside a pitch-black tunnel twenty minutes before your meeting.",
+      "titulo": "Trapped on a Stuck Train? The Epictetus Commuter Reset",
+      "visual": "dark subway car, tunnel shadows, flickering emergency light, rain streaks"
+    },
+    {
+      "key": "food_delivery_mixup",
+      "stoic": "Seneca",
+      "principle": "mastery over small irritations",
+      "stressor": "receiving the completely wrong takeout order after a grueling shift",
+      "hook": "You open your dinner delivery bag to find someone else's meal after working fourteen hours.",
+      "titulo": "Wrong Food Delivery Order? Seneca on Everyday Frustration",
+      "visual": "dark kitchen, single overhead bulb, cold steam, brooding marble head"
+    },
+    {
+      "key": "noisy_apartment_neighbors",
+      "stoic": "Marcus Aurelius",
+      "principle": "inner citadel",
+      "stressor": "loud construction noise echoing through thin walls during focus time",
+      "hook": "A pneumatic drill starts pounding against your adjoining wall right as you try to think.",
+      "titulo": "Loud Neighbors Ruining Your Focus? Marcus Aurelius on Quiet Mind",
+      "visual": "dark bedroom, cracked plaster, heavy velvet curtains, candlelight"
     }
   ]
 }
