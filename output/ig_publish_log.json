@@ -2131,5 +2131,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-22T01:10:58.013276+00:00"
+  },
+  {
+    "slug": "efecto-arrastre-asch-1951",
+    "title": "Efecto arrastre: por qué compras solo porque otros lo hacen",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-22T01:31:07.615105+00:00"
   }
 ]
