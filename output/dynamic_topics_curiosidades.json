@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:35:05.347656+00:00",
+  "generated_at": "2026-12-22T04:15:32.127353+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -994,6 +994,69 @@
       "hook": "Una sintonía invisible en la atmósfera cambiaría la forma en que las ondas de radio y la ionosfera interactúan.",
       "angle": "Describir las resonancias de Schumann y su relación física con la cavidad electromagnética entre la superficie y la ionosfera.",
       "visual": "earth electromagnetic wave grid"
+    },
+    {
+      "key": "inversion_campo_magnetico",
+      "titulo": "¿Qué pasaría si los polos magnéticos de la Tierra se invirtieran este mismo año?",
+      "hook": "Tu brújula marcaría hacia el sur y las auroras boreales se verían desde el ecuador.",
+      "angle": "Dinámica del núcleo externo de hierro fundido y la paleomagnetismo real.",
+      "visual": "brújula enloquecida, núcleo terrestre fundido, líneas de campo magnético, cielo nocturno auroras"
+    },
+    {
+      "key": "fusion_nucleo_cometa",
+      "titulo": "¿Qué pasaría si un cometa hecho de alcohol y metano chocara contra la atmósfera?",
+      "hook": "El cielo nocturno estallaría en una gigantesca bola de fuego azul inofensiva.",
+      "angle": "Composición química de los cometas helados y su interacción térmica con la termosfera.",
+      "visual": "cometa brillante, atmósfera terrestre, explosión azul, cielo nocturno cósmico"
+    },
+    {
+      "key": "aumento_viscosidad_atm",
+      "titulo": "¿Qué pasaría si la atmósfera terrestre se volviera tan densa que pudiéramos nadar en el aire?",
+      "hook": "Caminar por la calle se sentiría exactamente igual que sumergirse en una piscina.",
+      "angle": "Leyes de la hidrodinámica aplicada a gases pesados como el hexafluoruro de azufre.",
+      "visual": "persona nadando en aire, burbujas de aire denso, ciudad futurista submarina, física de fluidos"
+    },
+    {
+      "key": "desaparicion_capa_ozono_breve",
+      "titulo": "¿Qué pasaría si la capa de ozono desapareciera durante exactamente una hora?",
+      "hook": "Salir a la calle sin protección en sesenta segundos te causaría quemaduras graves.",
+      "angle": "Absorción de radiación UV-B por la molécula de O3 y efectos biológicos celulares inmediatos.",
+      "visual": "rayos ultravioleta invisibles, piel humana quemada, sol intenso, atmósfera filtrando luz"
+    },
+    {
+      "key": "gravedad_cero_estelar",
+      "titulo": "¿Qué pasaría si el Sistema Solar entrara en una zona de materia oscura ultradensa?",
+      "hook": "Los planetas comenzarían a tambalearse en órbitas caóticas y el cielo nocturno cambiaría de forma.",
+      "angle": "Efectos gravitacionales de la materia oscura hipotética y perturbaciones orbitales celestes.",
+      "visual": "materia oscura invisible, planetas orbitando caóticamente, galaxia lejana, deformación espacio-tiempo"
+    },
+    {
+      "key": "impacto_micrometeorito_supersonico",
+      "titulo": "¿Qué pasaría si un micrometeorito invisible cruzara tu habitación a 70 kilómetros por segundo?",
+      "hook": "Atravesaría la pared y tu cuerpo antes de que tu cerebro pudiera procesar el sonido.",
+      "angle": "Energía cinética de alta velocidad y física de impactos hiperveloces en aerodinámica.",
+      "visual": "estela hipersónica, pared perforada, partícula microscópica brillante, física de impacto"
+    },
+    {
+      "key": "super_aurora_global",
+      "titulo": "¿Qué pasaría si la atmósfera brillara con luz propia todas las noches del año?",
+      "hook": "Nunca más volvería a existir la oscuridad total en ningún rincón del planeta.",
+      "angle": "Quimioluminiscencia atmosférica natural y reacciones de átomos de oxígeno a gran altitud.",
+      "visual": "cielo nocturno verde brillante, bosque iluminado sin luna, atmósfera superior, química estelar"
+    },
+    {
+      "key": "atmósfera_vapor_sodio",
+      "titulo": "¿Qué pasaría si el cielo nocturno se encendiera de color amarillo brillante por vapor de sodio?",
+      "hook": "Las estrellas desaparecerían detrás de una neblina dorada idéntica a la luz de una farola.",
+      "angle": "Líneas espectrales de emisión del sodio atómico y contaminación lumínica atmosférica natural.",
+      "visual": "cielo amarillo dorado, farolas urbanas, espectro de emisión atómica, estrellas ocultas"
+    },
+    {
+      "key": "expansion_termica_oceanos",
+      "titulo": "¿Qué pasaría si la temperatura de todo el océano subiera un solo grado centígrado?",
+      "hook": "El agua del mar se expandiría tanto que miles de ciudades costeras quedarían bajo el agua.",
+      "angle": "Dilatación térmica volumétrica del agua salada y termodinámica de los océanos globales.",
+      "visual": "olas gigantes costeras, mapa mundi inundado, termómetro gigante en el mar, corrientes oceánicas"
     }
   ]
 }
