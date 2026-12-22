@@ -1,30 +1,5 @@
 [
   {
-    "slug": "padel_tactic_back_wall_20261207_000627",
-    "title": "Off the Back Wall — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-07T00:08:02.218936+00:00"
-  },
-  {
-    "slug": "zeno-laptop-crash-deadline",
-    "title": "Zeno on Total Laptop Failure Before a Deadline",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-07T00:12:59.293685+00:00"
-  },
-  {
-    "slug": "cuidado-hijo-enfermo-grave-prestacion-100",
-    "title": "TOP 2 Prestaciones por cuidado de hijo enfermo · 100% base · #1",
-    "status": "ok",
-    "media_id": "18118155941597139",
-    "url": "https://instagram.com/reel/18118155941597139",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-07T02:17:51.664966+00:00"
-  },
-  {
     "slug": "telefonista-telefonica-madrid-1930",
     "title": "TOP 1 Centralita Telefónica · Gran Vía 1930 · #1",
     "status": "ok",
@@ -2139,5 +2114,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-22T01:31:07.615105+00:00"
+  },
+  {
+    "slug": "padel_tactic_smash_20261222_040349",
+    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-22T04:05:23.610988+00:00"
   }
 ]
