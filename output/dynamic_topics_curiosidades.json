@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:07:55.704516+00:00",
+  "generated_at": "2026-12-22T01:35:05.347656+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -987,6 +987,13 @@
       "hook": "Imagina despertar una mañana de invierno y ver todo el paisaje cubierto de un polvo negro y brillante.",
       "angle": "Meteorology and albedo effect: falling carbon crystals would absorb sunlight instead of reflecting it, causing rapid localized surface warming despite freezing temperatures.",
       "visual": "black snowstorm, dark graphite crystals, winter landscape in black, gloomy carbonflakes"
+    },
+    {
+      "key": "frecuencia_electromagnetica_doble",
+      "titulo": "¿Qué pasaría si la frecuencia electromagnética de la cavidad terrestre duplicara su valor?",
+      "hook": "Una sintonía invisible en la atmósfera cambiaría la forma en que las ondas de radio y la ionosfera interactúan.",
+      "angle": "Describir las resonancias de Schumann y su relación física con la cavidad electromagnética entre la superficie y la ionosfera.",
+      "visual": "earth electromagnetic wave grid"
     }
   ]
 }
