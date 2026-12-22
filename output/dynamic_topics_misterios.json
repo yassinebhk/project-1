@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:15:31.643144+00:00",
+  "generated_at": "2026-12-22T01:13:16.102695+00:00",
   "topics": [
     {
       "key": "el_tesoro_de_oak_island",
@@ -693,6 +693,90 @@
       "hook": "Marinos de toda Europa la dibujaron en sus cartas náuticas hasta que un día simplemente desapareció.",
       "angle": "Cartografía histórica del Atlántico norte y los errores de marcación documentados.",
       "visual": "mapa antiguo mar cartografía brújula pergamino"
+    },
+    {
+      "key": "barcos_piedra_islas_canarias",
+      "titulo": "El misterio de las construcciones ciclópeas de los aborígenes canarios",
+      "hook": "¿Cómo levantaron estructuras de piedra colosales pueblos sin rueda ni metal?",
+      "angle": "Investigación arqueológica sobre los enclaves de piedra seca en Canarias y la falta de registros escritos previos a la conquista.",
+      "visual": "ruinas de piedra antigua, acantilados atlánticos, atardecer brumoso, arqueólogo examinando murallas"
+    },
+    {
+      "key": "tuneles_c.is_subterraneos",
+      "titulo": "La red de túneles secretos que cruza toda Europa y desconcierta a la ciencia",
+      "hook": "Miles de kilómetros de pasadizos prehistóricos recorren Europa sin que nadie sepa quién los cavó.",
+      "angle": "El fenómeno de los Erdbeställe o túneles de la Edad de Piedra documentados en Baviera y Austria.",
+      "visual": "túnel subterráneo estrecho, linterna iluminando roca tallada, pasadizo antiguo, mapa arqueológico"
+    },
+    {
+      "key": "caja_fuerte_carmona",
+      "titulo": "El tesoro romano intacto que nadie se atreve a abrir por completo",
+      "hook": "Una tumba romana sellada herméticamente guarda un secreto líquido con dos mil años de antigüedad.",
+      "angle": "El descubrimiento de líquido rojo conservado en una urna funeraria de Carmona, analizado por la Universidad de Córdoba.",
+      "visual": "urna de cristal romana, líquido rojizo antiguo, laboratorio arqueológico, guantes científicos"
+    },
+    {
+      "key": "manuscrito_hoya",
+      "titulo": "El códice medieval con ilustraciones de máquinas que anticiparon el futuro",
+      "hook": "Un monje medieval dibujó tecnología avanzada siglos antes de que fuera inventada.",
+      "angle": "Análisis histórico del Códice Vigilan",
+      "visual": "manuscrito medieval iluminado, pergamino antiguo, pluma escribiendo, símbolos crípticos"
+    },
+    {
+      "key": "monolito_gornung",
+      "titulo": "La roca de 300 toneladas que desafía las leyes de la física y la ingeniería",
+      "hook": "Un bloque de granito gigantesco tallado con precisión milimétrica en medio de un bosque remoto.",
+      "angle": "Estudio geológico e histórico del megalito de piedra en los Cárpatos y la ausencia de herramientas de su época.",
+      "visual": "monolito gigante en bosque, musgo sobre piedra milenaria, escala humana junto a roca, niebla matutina"
+    },
+    {
+      "key": "naufragio_vasa",
+      "titulo": "El coloso naval del siglo XVII que se hundió a los 1300 metros de zarpar",
+      "hook": "El buque de guerra más poderoso del mundo zozobró en su viaje inaugural por un grave error de cálculo.",
+      "angle": "Documentación histórica del naufragio del Vasa en Estocolmo en 1628 y su rescate impecable tres siglos después.",
+      "visual": "barco de guerra de madera del siglo XVII, cañones asomando por bordabordos, aguas oscuras del Báltico, rescate submarino"
+    },
+    {
+      "key": "ciudadelas_chachapoyas",
+      "titulo": "Las tumbas colgadas en acantilados imposibles que la selva intentó borrar",
+      "hook": "Sarcófagos antropomorfos vigilan abismos mortales desde alturas inaccesibles en los Andes peruanos.",
+      "angle": "Exploración documentada de los mausoleos de Karajía y la cultura Chachapoyas inaccesible para los incas.",
+      "visual": "acantilado vertical andino, sarcófagos antiguos de barro, selva nubosa peruana, explorador con cuerda"
+    },
+    {
+      "key": "faridabad_pilar_misterio",
+      "titulo": "Las estructuras megalíticas submarinas del mar Báltico que confunden al sonar",
+      "hook": "Una formación circular perfecta descansa en el fondo del mar sin explicación geológica clara.",
+      "angle": "Revisión científica de la anomalía de la estructura sumergida en el mar Báltico y las expediciones oceanográficas.",
+      "visual": "sonar marino con anomalía circular, buceadores en aguas oscuras, fondo marino arenoso, estructura de piedra sumergida"
+    },
+    {
+      "key": "campana_siux_metal",
+      "titulo": "El artefacto metalúrgico imposible hallado en un estrato geológico inalterado",
+      "hook": "Una aleación metálica avanzada apareció enterrada en carbón de millones de años de antigüedad.",
+      "angle": "El informe histórico documentado sobre el hallazgo de la campana de mineral en 1944 y su análisis físico.",
+      "visual": "campana metálica antigua, carbón fósil, manos con guantes blancos, laboratorio de metalurgia"
+    },
+    {
+      "key": "mapa_orso_misterio",
+      "titulo": "El globo terráqueo de madera de 1510 que cartografió tierras no descubiertas",
+      "hook": "Un globo terráqueo del siglo XVI muestra continentes con detalles que supuestamente nadie conocía.",
+      "angle": "Análisis histórico del globo de Hunt-Lenox y las fuentes cartográficas perdidas de la era de los descubrimientos.",
+      "visual": "globo terráqueo antiguo de madera, mapa grabado a mano, lupa sobre pergamino, biblioteca histórica"
+    },
+    {
+      "key": "monolito_baalbek",
+      "titulo": "La piedra de la mujer embarazada: el bloque tallado más grande del mundo antiguo",
+      "hook": "Un monolito de 1200 toneladas sigue medio unido a la cantera porque nadie pudo moverlo.",
+      "angle": "Registro arqueológico de las ruinas romanas de Baalbek y los bloques colosales de la base del templo.",
+      "visual": "bloque de piedra colosal en cantera, turistas diminutos junto a la roca, templo romano lejano, cielo despejado"
+    },
+    {
+      "key": "tumbas_reales_ur",
+      "titulo": "El cementerio real de Ur y el misterio de los sirvientes que bebieron veneno en calma",
+      "hook": "Setenta personas decidieron morir junto a su rey sin una sola marca de violencia en sus huesos.",
+      "angle": "Excavación arqueológica de Leonard Woolley en Mesopotamia y el ritual documentado de entierro masivo.",
+      "visual": "joyas de oro sumerio, cráneos antiguos en excavación, pincel de arqueólogo, tablilla cuneiforme"
     }
   ]
 }
