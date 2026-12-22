@@ -1,12 +1,8 @@
 {
   "cases": {
     "kio": {
-      "count": 66,
+      "count": 67,
       "history": [
-        {
-          "ts": "2026-10-27T10:02:44.771998+00:00",
-          "topic": "[CRIMEN] Caso KIO (2000): Javier de la Rosa y el desfalco de más de 300 millones de euros en la bolsa española"
-        },
         {
           "ts": "2026-10-27T12:06:33.836274+00:00",
           "topic": "[CRIMEN] Caso KIO: el fraude bursátil de 300 millones de euros que sacudió la economía española en el año 2000"
@@ -42,6 +38,10 @@
         {
           "ts": "2026-12-21T15:04:34.563971+00:00",
           "topic": "[CRIMEN] KIO: el fraude bursátil de 300 millones de euros que culminó con la condena del ex presidente de Torres KIO en 2000."
+        },
+        {
+          "ts": "2026-12-22T14:03:38.993818+00:00",
+          "topic": "[CRIMEN] Las Torres KIO: el fraude bursátil de 300 millones de euros que sacudió la economía española en el año 2000"
         }
       ]
     },
