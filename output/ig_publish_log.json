@@ -2131,5 +2131,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-23T00:54:51.507291+00:00"
+  },
+  {
+    "slug": "error-fundamental-de-atribucion",
+    "title": "Por qué culpas al carácter y olvidas la situación · Lee Ross",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-23T01:15:19.597246+00:00"
   }
 ]
