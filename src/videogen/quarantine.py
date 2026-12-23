@@ -23,7 +23,7 @@ MISPLACED_PATTERNS: dict[str, str] = {
     # Cosmos recibió ASMR/música (MenteEnCalma) y rankings (TopRanking).
     "YT_ESPACIO": (r"(?i)\bTOP\s*\d+\b|\bm[uú]sica\b|\b\d{3}\s*hz\b|\blluvia\b|\bondas\b|"
                    r"\bchimenea\b|\bpiano\b|\bfrecuencia\b|\basmr\b|\bruido\b|\bdormir\b|"
-                   r"\bmeditaci[oó]n\b|\bmeditar\b|\byoga\b|\brelaj|\bcuencos\b|\bsanaci"),
+                   r"\bmeditaci[oó]n\b|\bmeditar\b|\byoga\b|\brelaj|\bcuencos\b|\bsanaci|\bbeats\b|\b14 minutos\b"),
     # Mente Racional recibió ayudas/subvenciones (AyudaGob).
     "YT_SESGOS": (r"(?i)\bTOP\s*\d+\b|\bayudas?\b|subvenci|\baut[oó]nomos?\b|predoctoral|"
                   r"\bbecas?\b|\bbonos?\b|€/mes|\bSEPE\b|· #1$"),
