@@ -1769,6 +1769,17 @@ def healthcheck_cmd():
         raise SystemExit(1)
 
 
+@cli.command(name="quarantine-misplaced")
+@click.option("--apply", is_flag=True, help="Pasa a privado (sin esto solo lista).")
+def quarantine_misplaced_cmd(apply: bool):
+    """Pasa a PRIVADO los vídeos de otro nicho que acabaron en este canal por los
+    tokens cruzados. Canal = YT_CHANNEL_PREFIX. Reversible en YouTube Studio."""
+    from . import quarantine
+    result = quarantine.run(apply=apply)
+    if result["failed"]:
+        raise SystemExit(1)
+
+
 @cli.command(name="ypp-check")
 def ypp_check_cmd():
     """Chequea distancia a monetización YouTube en todos los canales.
