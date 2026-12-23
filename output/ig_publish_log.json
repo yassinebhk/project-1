@@ -2123,5 +2123,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-23T00:45:29.642293+00:00"
+  },
+  {
+    "slug": "seneca-mastery-of-time-email-stress",
+    "title": "Seneca's Antidote to Email Overload and Stolen Hours",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-23T00:54:51.507291+00:00"
   }
 ]
