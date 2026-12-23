@@ -471,7 +471,26 @@ def fetch_clips_for_segments(
     (índice 0), garantizando que la primera imagen del video sea on-topic.
     """
     last_good: VideoClip | None = None
+    # Canales de espacio: imagen REAL de la NASA por segmento. El stock genérico
+    # no tiene "Titán" ni "cuásar" y acaba enseñando paisajes que no vienen a cuento.
+    from . import nasa_media
+    use_nasa = nasa_media.enabled()
+    nasa_used: set[str] = set()
     for seg in segments:
+        if use_nasa:
+            for kw in seg.visual_keywords[:3]:
+                try:
+                    clip = nasa_media.search_clip(kw, dest_dir, nasa_used)
+                except Exception as e:  # noqa: BLE001 — nunca tumbar el vídeo por esto
+                    print(f"  nasa falló para '{kw}': {type(e).__name__}")
+                    clip = None
+                if clip:
+                    seg.clips.append(clip)
+                    last_good = clip
+                if len(seg.clips) >= 2:
+                    break
+            if seg.clips:
+                continue  # segmento cubierto con material real: no mezclar stock
         # Confiamos en las keywords curadas por Gemini (la primera del teaser
         # es la imagen icónica del topic). El scoring + penalización filtran ruido.
         for kw in seg.visual_keywords:

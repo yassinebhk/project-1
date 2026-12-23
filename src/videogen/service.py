@@ -123,6 +123,13 @@ def generate(
             timed, work_dir / "broll" / "vertical", orientation="portrait", topic_anchor=anchor
         )
 
+        # Crédito de las imágenes reales de la NASA usadas como B-roll
+        if any(c.keyword.startswith("nasa:") for s in timed for c in s.clips):
+            from . import nasa_media
+            if nasa_media.CREDIT_LINE not in loc.description:
+                loc.description = (loc.description + "\n\n" + nasa_media.CREDIT_LINE).strip()
+                script.save_scripts(scripts, work_dir)
+
         # Caras del famoso: teaser primero, luego repartidas por el body
         if person_clips and timed:
             timed[0].clips = [person_clips[0]] + timed[0].clips
