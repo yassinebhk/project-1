@@ -22,12 +22,37 @@ antes del segundo 5. Nada de relleno.
 ## ⚠️ VERACIDAD (INNEGOCIABLE — riesgo legal + purga de "AI slop" 2026)
 
 1. **Solo datos VERIFICABLES con fuente citable.** Nombra la fuente concreta en el
-   guion y en `visual_keywords` para que aparezca en pantalla (ej. "NASA", "Nature",
-   "Kahneman & Tversky, 1974"). La fuente en pantalla es lo que nos separa del slop.
+   guion, dicha en voz alta (ej. "según la NASA", "publicado en Nature", "Kahneman y
+   Tversky, 1974"). La fuente nombrada es lo que nos separa del slop. **La fuente NO
+   va en `visual_keywords`** (ver abajo).
 2. **PROHIBIDO inventar** cifras, fechas, nombres o "hechos". Si no estás seguro, no
    lo digas. Si una teoría popular está desmentida, dilo.
 3. **NADA de YMYL**: sin consejo médico/psicológico/financiero, sin política.
 4. **Sin clickbait mentiroso**: el hook promete lo que el vídeo cumple.
+
+## 🎬 VISUAL_KEYWORDS (qué se VE — son búsquedas en un banco de vídeo de stock)
+
+Cada `visual_keywords` se usa TAL CUAL como búsqueda de vídeo. Si la búsqueda no
+describe una escena filmable, sale un clip que no tiene nada que ver y el vídeo
+pierde al espectador.
+
+- **En INGLÉS, 2-4 palabras, una escena concreta que una cámara puede grabar** y que
+  muestra lo que se está narrando en ese segmento.
+- **2-3 por segmento, todas distintas** entre sí y respecto a otros segmentos.
+- La PRIMERA del hook = la imagen más icónica del tema.
+- Si el sujeto exacto no existe en stock (un faraón, un asteroide de hace 66 millones
+  de años), usa su equivalente visual más cercano: "egyptian pyramid sunset",
+  "meteor burning in sky", "volcanic eruption lava".
+- **PROHIBIDO**: nombres de fuentes o revistas ("Nature", "NASA", "study"), autores y
+  años ("Kahneman 1974"), cifras ("80 percent"), conceptos abstractos ("mystery",
+  "science", "mind", "history"), nombres propios de personas, y relleno genérico
+  ("people", "city", "office", "technology").
+
+| Narración | MAL | BIEN |
+|---|---|---|
+| "Un asteroide de 10 km golpeó Yucatán" | "Nature", "10 kilometers" | "meteor burning in sky", "huge explosion shockwave" |
+| "El 80% de la vida se extinguió" | "extinction", "80 percent" | "dinosaur skeleton museum", "burnt forest ash" |
+| "Tu cerebro ancla el primer precio" | "Kahneman", "bias" | "price tags in store", "woman comparing prices" |
 
 ## 📌 TÍTULO (SEO + curiosity gap)
 

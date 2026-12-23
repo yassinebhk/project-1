@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import random
+import re
 import time
 from pathlib import Path
 
@@ -458,6 +459,21 @@ def topic_subject_from_slug(slug: str) -> str:
     return core
 
 
+# Una keyword que es una CITA (fuente, autor, año, cifra) no describe ninguna
+# escena: buscada en stock devuelve un clip al azar ("Nature" → un lago).
+_NOT_A_SCENE = re.compile(
+    r"\b(1[5-9]|20)\d{2}\b|&|\bet al\b|\d+\s*%|\bpercent\b|"
+    r"^(nasa|esa|nature|science|study|studies|estudio|research|source|fuente|"
+    r"journal|data|datos|report|harvard|oxford|mit|boe|oms|who|unesco)$", re.I)
+
+
+def filmable_keywords(keywords: list[str]) -> list[str]:
+    """Quita las keywords que son citas y no escenas. Si no queda ninguna, devuelve
+    las originales (mejor un clip dudoso que ninguno)."""
+    good = [k for k in keywords if k and not _NOT_A_SCENE.search(k.strip())]
+    return good or list(keywords)
+
+
 def fetch_clips_for_segments(
     segments,
     dest_dir: Path,
@@ -493,7 +509,7 @@ def fetch_clips_for_segments(
                 continue  # segmento cubierto con material real: no mezclar stock
         # Confiamos en las keywords curadas por Gemini (la primera del teaser
         # es la imagen icónica del topic). El scoring + penalización filtran ruido.
-        for kw in seg.visual_keywords:
+        for kw in filmable_keywords(seg.visual_keywords):
             try:
                 clip = search_clip(kw, dest_dir, orientation=orientation)
             except Exception as e:

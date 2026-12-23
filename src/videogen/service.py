@@ -16,7 +16,7 @@ Progress = Callable[[str], None]
 # Cuánto dura en pantalla el texto-hook del arranque (segundos)
 HOOK_SECONDS = 2.4
 # Cuánto dura el end-card de suscripción al final (segundos)
-ENDCARD_SECONDS = 2.6
+ENDCARD_SECONDS = 1.8
 
 
 def _noop(msg: str) -> None:

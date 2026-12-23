@@ -55,7 +55,7 @@ def build_caption_ass(track: VoiceTrack, dest: Path, vertical: bool = True) -> P
     # 14 chars * ~55px/char = 770px, cabe con margen holgado en 920px útil.
     MAX_CHARS_CHUNK = 14 if vertical else 22
 
-    chunks: list[tuple[float, float, str]] = []
+    chunks: list[tuple] = []
     i = 0
     words = track.words
     chunk_size = 2 if vertical else 3
@@ -70,7 +70,7 @@ def build_caption_ass(track: VoiceTrack, dest: Path, vertical: bool = True) -> P
             text = chunk_words[0].word.upper()
         start = chunk_words[0].start
         end = chunk_words[-1].end
-        chunks.append((start, end, text))
+        chunks.append((start, end, text, list(chunk_words)))
         i += size
 
     # ASS colors: &HAABBGGRR (alpha + BGR). 00 alpha = opaque.
@@ -98,15 +98,41 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # Prefijo cabe DENTRO del texto, en un bloque {\code}. No usar \\ (raw ok en ASS).
     fx_prefix = r"{\fad(60,60)\t(0,120,\fscx112\fscy112)\t(120,240,\fscx100\fscy100)}" if motion else ""
 
-    lines = [header]
-    for start, end, text in chunks:
+    # Palabra activa resaltada en amarillo (estilo "karaoke"): el ojo sigue la voz
+    # palabra a palabra. CAPTIONS_HIGHLIGHT=0 vuelve al chunk blanco de siempre.
+    highlight = __import__("os").environ.get("CAPTIONS_HIGHLIGHT", "1").strip().lower() not in ("0", "false", "no")
+    HI, WHITE = r"{\c&H00E5FF&}", r"{\c&HFFFFFF&}"
+
+    def _clean(t: str) -> str:
         # En ASS el campo Text es el último: las comas NO se escapan.
-        # Neutralizamos llaves del texto para que no rompan el prefix override.
-        safe = text.replace("{", "(").replace("}", ")")
-        line_text = f"{fx_prefix}{safe}" if motion else safe
-        lines.append(
-            f"Dialogue: 0,{_fmt_time(start)},{_fmt_time(end)},Default,,0,0,0,,{line_text}\n"
-        )
+        # Neutralizamos llaves del texto para que no rompan los overrides.
+        return t.replace("{", "(").replace("}", ")")
+
+    lines = [header]
+    for start, end, text, cwords in chunks:
+        if not highlight or len(cwords) < 2:
+            body = (HI if highlight else "") + _clean(text)
+            lines.append(
+                f"Dialogue: 0,{_fmt_time(start)},{_fmt_time(end)},Default,,0,0,0,,{fx_prefix}{body}\n"
+            )
+            continue
+        for k, w in enumerate(cwords):
+            t0 = w.start
+            t1 = cwords[k + 1].start if k + 1 < len(cwords) else end
+            if t1 <= t0:
+                continue
+            body = " ".join(
+                (HI if j == k else WHITE) + _clean(x.word.upper()) for j, x in enumerate(cwords))
+            # El "pop" solo al entrar el chunk (repetirlo en cada palabra marea) y sin
+            # fundido entre palabras del mismo chunk, que parpadearía.
+            fx = ""
+            if motion and k == 0:
+                fx = r"{\fad(60,0)\t(0,120,\fscx112\fscy112)\t(120,240,\fscx100\fscy100)}"
+            elif motion and k == len(cwords) - 1:
+                fx = r"{\fad(0,60)}"
+            lines.append(
+                f"Dialogue: 0,{_fmt_time(t0)},{_fmt_time(t1)},Default,,0,0,0,,{fx}{body}\n"
+            )
     dest.write_text("".join(lines), encoding="utf-8")
     return dest
 

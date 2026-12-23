@@ -21,10 +21,14 @@ before second 5. No filler.
 
 ## ⚠️ VERACITY (NON-NEGOTIABLE — legal risk + 2026 AI-slop purge)
 
-1. **Only VERIFIABLE facts with a citable source.** Name the concrete source in the
-   script and in `visual_keywords` so it appears on screen (e.g. "World Bank",
-   "SEC 10-K", "Nature", "company annual report"). The on-screen source is what
-   separates us from slop.
+1. **Only VERIFIABLE facts with a citable source.** Name the concrete source out loud
+   in the script (e.g. "according to the World Bank", "per its SEC 10-K", "published
+   in Nature"). The named source is what separates us from slop. **The source does NOT
+   go in `visual_keywords`** — those are stock-footage search queries: 2-4 English
+   words describing a concrete, filmable scene that shows what is being narrated
+   (e.g. "container ship at port", "price tags in store"). Never source names, authors,
+   years, figures, abstract concepts ("growth", "mystery") or generic filler
+   ("people", "city", "office"). 2-3 per segment, all different.
 2. **NEVER invent** figures, dates, names or "facts". If unsure, don't say it. If a
    popular claim is debunked, say so.
 3. **NO YMYL**: no medical/psychological/financial ADVICE, no "buy this stock",
