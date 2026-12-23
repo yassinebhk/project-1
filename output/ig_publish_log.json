@@ -1,14 +1,5 @@
 [
   {
-    "slug": "pov-altamira-1902-reconocimiento",
-    "title": "1 Cueva que la ciencia ignoró · 1902 · #1",
-    "status": "ok",
-    "media_id": "17983109684917319",
-    "url": "https://instagram.com/reel/17983109684917319",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-08T03:38:10.167765+00:00"
-  },
-  {
     "slug": "top-5-ai-tools-for-database-migration",
     "title": "Top 5 AI tools for database migration · #1",
     "status": "ok",
@@ -2123,5 +2114,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-23T11:40:12.839678+00:00"
+  },
+  {
+    "slug": "padel_tactic_serve_20261223_154919",
+    "title": "The Smart Serve — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-23T15:51:03.170003+00:00"
   }
 ]
