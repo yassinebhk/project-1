@@ -194,6 +194,7 @@ def generate(
         # que faltaba). Overlay full-frame opaco con el @handle del PROPIO canal. Graceful
         # + reversible (ENDCARD_DISABLE=1): cualquier fallo aquí NO tumba el vídeo.
         import os as _os_ec
+        _caps_until = None
         if _os_ec.environ.get("ENDCARD_DISABLE", "").lower() not in ("1", "true", "yes"):
             try:
                 _ec_handle, _ec_name, _ = _brand()
@@ -201,13 +202,15 @@ def generate(
                 if _ec_handle and _end_t > 4.0:
                     _ec = graphics.render_endcard_overlay_png(
                         work_dir / "endcard" / f"ec_{lang}.png", _ec_handle, _ec_name, lang=lang)
-                    overlays = list(overlays) + [(_ec, max(0.0, _end_t - ENDCARD_SECONDS), _end_t + 0.5)]
+                    _caps_until = max(0.0, _end_t - ENDCARD_SECONDS)
+                    overlays = list(overlays) + [(_ec, _caps_until, _end_t + 0.5)]
                     progress(f"[{lang}] End-card suscripción · {_ec_handle}")
             except Exception as _ece:
                 progress(f"[{lang}] end-card skip: {type(_ece).__name__}: {str(_ece)[:80]}")
 
         progress(f"[{lang}] Componiendo video YouTube (música: {scripts.music_mood})…")
-        ass = compose.build_caption_ass(track, work_dir / f"captions_{lang}_v.ass", vertical=True)
+        ass = compose.build_caption_ass(track, work_dir / f"captions_{lang}_v.ass", vertical=True,
+                                        hide_after=_caps_until)
         out = work_dir / f"video_{lang}_vertical.mp4"
         compose.compose_from_segments(
             track, timed, ass, out, vertical=True, stat_overlays=overlays,

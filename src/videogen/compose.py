@@ -32,7 +32,8 @@ def _fmt_time(seconds: float) -> str:
     return f"{h:d}:{m:02d}:{s:05.2f}"
 
 
-def build_caption_ass(track: VoiceTrack, dest: Path, vertical: bool = True) -> Path:
+def build_caption_ass(track: VoiceTrack, dest: Path, vertical: bool = True,
+                      hide_after: float | None = None) -> Path:
     """Genera un archivo .ass con captions estilo TikTok (chunks 2 palabras).
 
     Estilo:
@@ -70,8 +71,14 @@ def build_caption_ass(track: VoiceTrack, dest: Path, vertical: bool = True) -> P
             text = chunk_words[0].word.upper()
         start = chunk_words[0].start
         end = chunk_words[-1].end
-        chunks.append((start, end, text, list(chunk_words)))
         i += size
+        # El end-card es opaco y a pantalla completa: los subtítulos que caen dentro
+        # se pintaban ENCIMA del @handle. Se cortan en cuanto entra el end-card.
+        if hide_after is not None:
+            if start >= hide_after:
+                continue
+            end = min(end, hide_after)
+        chunks.append((start, end, text, list(chunk_words)))
 
     # ASS colors: &HAABBGGRR (alpha + BGR). 00 alpha = opaque.
     # Primary = white, Outline = black, BackColour (shadow) = semi-transparent black
@@ -118,7 +125,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             continue
         for k, w in enumerate(cwords):
             t0 = w.start
-            t1 = cwords[k + 1].start if k + 1 < len(cwords) else end
+            t1 = min(cwords[k + 1].start if k + 1 < len(cwords) else end, end)
             if t1 <= t0:
                 continue
             body = " ".join(
