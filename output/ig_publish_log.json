@@ -2166,5 +2166,18 @@
     "url": "https://instagram.com/reel/17983735203148300",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-24T02:37:56.818287+00:00"
+  },
+  {
+    "slug": "ley-pequeños-numeros-kahneman-tversky",
+    "title": "La trampa estadística en la que caen los científicos · #71",
+    "status": "fail_container_ready",
+    "container_id": "18107485127188569",
+    "public_url": "https://pub-55a611cca0fb49d9a3a4b8105d643612.r2.dev/reels/ley-pequeños-numeros-kahneman-tversky.mp4",
+    "attempts": 4,
+    "catbox_status": "",
+    "status_ext": "ERROR",
+    "error_message": "Media download has failed.: The media could not be fetched from the provided URI. Video download failed with: HTTP error code 400. Bad Request",
+    "full": "{'status_code': 'ERROR', 'status': 'ERROR', 'error_message': 'Media download has failed.: The media could not be fetched from the provided URI. Video download failed with: HTTP error code 400. Bad Request', 'id': '18107485127188569'}",
+    "ts": "2026-12-24T03:07:48.617859+00:00"
   }
 ]
