@@ -1,14 +1,5 @@
 [
   {
-    "slug": "kit-digital-autonomos-2026",
-    "title": "TOP 3 claves Kit Digital 2026 · hasta €12.000 · #1",
-    "status": "ok",
-    "media_id": "18135506503697002",
-    "url": "https://instagram.com/reel/18135506503697002",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-10T11:22:49.716197+00:00"
-  },
-  {
     "slug": "top-4-disposiciones-ley-cultura-digital-2026",
     "title": "4 Derechos para Artistas Digitales · BOE 2026 · #1",
     "status": "ok",
@@ -2131,5 +2122,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-25T16:46:16.318302+00:00"
+  },
+  {
+    "slug": "top-5-ai-tools-for-mind-mapping-1",
+    "title": "Top 5 AI tools for mind mapping · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-25T19:01:10.529958+00:00"
   }
 ]
