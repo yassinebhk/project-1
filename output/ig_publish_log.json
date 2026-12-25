@@ -2142,5 +2142,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-25T00:55:29.569416+00:00"
+  },
+  {
+    "slug": "efecto-benjamin-franklin",
+    "title": "Por qué ayudar a tu peor enemigo hace que le caigas bien · #72",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (8/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-25T01:15:23.332438+00:00"
   }
 ]
