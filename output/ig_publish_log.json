@@ -2134,5 +2134,13 @@
     "reason": "cap diario alcanzado (11/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-25T00:45:25.581973+00:00"
+  },
+  {
+    "slug": "epictetus-subway-delay-reset",
+    "title": "Trapped in a Stuck Train? The Epictetus Commuter Reset",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-25T00:55:29.569416+00:00"
   }
 ]
