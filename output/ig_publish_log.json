@@ -2143,5 +2143,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-26T00:58:37.566754+00:00"
+  },
+  {
+    "slug": "por-que-culpamos-a-las-victimas-lerner-1980",
+    "title": "Por qué tu cerebro culpa a las víctimas · Lerner 1980 · #73",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-26T01:20:56.991051+00:00"
   }
 ]
