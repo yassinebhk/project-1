@@ -2135,5 +2135,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-26T00:48:03.745312+00:00"
+  },
+  {
+    "slug": "epictetus-missed-flight-airport-wait",
+    "title": "When You Miss Your Connection: Epictetus on the Art of Waiting",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-26T00:58:37.566754+00:00"
   }
 ]
