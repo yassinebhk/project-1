@@ -1,32 +1,5 @@
 [
   {
-    "slug": "top-4-disposiciones-ley-cultura-digital-2026",
-    "title": "4 Derechos para Artistas Digitales · BOE 2026 · #1",
-    "status": "ok",
-    "media_id": "18224486110343441",
-    "url": "https://instagram.com/reel/18224486110343441",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-10T11:31:49.310051+00:00"
-  },
-  {
-    "slug": "top-5-ai-tools-for-video-hooks-1",
-    "title": "Top 5 AI tools for video hooks · #1",
-    "status": "ok",
-    "media_id": "18115738862619438",
-    "url": "https://instagram.com/reel/18115738862619438",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-10T11:57:28.073537+00:00"
-  },
-  {
-    "slug": "trabajos-desapareceran-2030-wef",
-    "title": "TOP 5 empleos que DESAPARECERÁN · -40% WEF · #1",
-    "status": "ok",
-    "media_id": "18126044311945845",
-    "url": "https://instagram.com/reel/18126044311945845",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-10T12:09:34.819487+00:00"
-  },
-  {
     "slug": "5-veces-perito-resolvio-caso-forense",
     "title": "5 casos resueltos por ciencia forense · Peritaje decisivo · #1",
     "status": "ok",
@@ -2146,5 +2119,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-25T20:05:05.341489+00:00"
+  },
+  {
+    "slug": "top-5-ai-coding-assistants-developers-1",
+    "title": "Top 5 AI coding assistants for developers · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-26T00:14:05.998809+00:00"
   }
 ]
