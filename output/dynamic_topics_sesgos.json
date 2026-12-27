@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:34:56.810839+00:00",
+  "generated_at": "2026-12-27T00:20:09.077015+00:00",
   "topics": [
     {
       "key": "efecto_arrastre",
@@ -497,6 +497,62 @@
       "hook": "Hacerle un favor a tu peor enemigo es la forma más rápida de obligarle a que empiece a apreciarte.",
       "angle": "Basado en el experimento clásico de 1969 de Jecker y Landy, analizando cómo la disonancia entre hacer un favor y el afecto previo resuelve el conflicto haciendo crecer el agrado.",
       "visual": "ajuste de manos, libreta de notas antigua, interaccion social, cambio de actitud"
+    },
+    {
+      "key": "efecto_gatling_informacional",
+      "titulo": "Por qué ignoras datos cruciales cuando tienes demasiadas opciones",
+      "hook": "Tu cerebro deja de procesar información útil en cuanto le das más de cuatro alternativas.",
+      "angle": "Explicación del fenómeno de sobrecarga cognitiva según los estudios de capacidad de procesamiento de George Miller sobre el límite de la memoria de trabajo.",
+      "visual": "cerebro sobrecargado, luces de neón parpadeantes, datos flotando, primer plano de pantalla borrosa"
+    },
+    {
+      "key": "efecto_proeza_imaginaria",
+      "titulo": "Por qué crees que puedes hacer algo solo porque lo has visualizado",
+      "hook": "Imaginar que ganas una discusión te hace sentir tan satisfecho que nunca vas y la tienes.",
+      "angle": "Estudios de psicología motivacional sobre cómo la simulación mental sacia los circuitos de recompensa cerebral antes de la acción real.",
+      "visual": "joven sonriendo en una habitación vacía, ondas cerebrales brillantes, trofeo imaginario, estilo cinematográfico"
+    },
+    {
+      "key": "efecto_identificacion_con_el_grupo",
+      "titulo": "Por qué adoptas opiniones absurdas solo porque tu tribu las repite",
+      "hook": "Tus neuronas prefieren estar equivocadas junto a mil personas que tener razón en absoluta soledad.",
+      "angle": "Análisis de la conformidad social y la presión de grupo documentada en los experimentos clásicos de Solomon Asch adaptados a la cognición moderna.",
+      "visual": "multitud con rostros idénticos, una persona mirando hacia otro lado, siluetas oscuras, luces frías"
+    },
+    {
+      "key": "ley_de_parkinson_cognitiva",
+      "titulo": "Por qué tu cerebro alarga cualquier tarea si le das demasiado tiempo",
+      "hook": "Tu mente estira un trabajo de diez minutos hasta ocupar exactamente ocho horas de tu día.",
+      "angle": "Estudio del comportamiento productivo y la adaptación del esfuerzo al tiempo disponible, formulado originalmente por Cyril Northcote Parkinson.",
+      "visual": "reloj de pared girando lento, escritorio desordenado, hojas volando, iluminación cenital"
+    },
+    {
+      "key": "efecto_retrospectiva_selectiva",
+      "titulo": "Por qué tu memoria reescribe tu pasado para hacerte parecer un profeta",
+      "hook": "Cada vez que ocurre un evento mundial, tu cerebro te convence de que tú ya lo habías predicho.",
+      "angle": "Investigación de Baruch Fischhoff sobre la distorsión retrospectiva y cómo la nueva información borra el estado real de la ignorancia pasada.",
+      "visual": "fotografías antiguas quemándose, humo denso, reloj retrocediendo, primer plano de ojos sorprendidos"
+    },
+    {
+      "key": "efecto_asimetria_atribucional",
+      "titulo": "Por qué tus fallos son mala suerte y los de los demás son su culpa",
+      "hook": "Cuando tú llegas tarde es por el tráfico, pero si llega otro es porque es un irresponsable.",
+      "angle": "Análisis del error de atribución actor-observador documentado por Edward Jones y Richard Nisbett en dinámicas sociales cotidianas.",
+      "visual": "dos personas caminando en direcciones opuestas, sombras proyectadas de forma distinta, división de pantalla"
+    },
+    {
+      "key": "efecto_foco_atencional",
+      "titulo": "Por qué crees que todo el mundo está analizando cada error que cometes",
+      "hook": "Te da pánico salir a la calle con una mancha en la camisa porque crees que el universo te observa.",
+      "angle": "Estudios empíricos de Thomas Gilovich sobre la sobreestimación de la atención que los demás prestan a nuestra apariencia y conducta.",
+      "visual": "persona en el centro de un estadio oscuro, un foco gigante apuntándole, rostros borrosos alrededor"
+    },
+    {
+      "key": "efecto_justificacion_del_esfuerzo",
+      "titulo": "Por qué te encantas con proyectos desastrosos solo porque te costaron mucho",
+      "hook": "Cuanto peor te trata un objetivo para conseguirse, más convencido estás de que vale la pena.",
+      "angle": "Experimento clásico de Elliot Aronson y Judson Mills sobre cómo el sufrimiento severo para entrar a un grupo aumenta artificialmente su valor.",
+      "visual": "escalera empinada de piedra, caminante agotado, cumbre brillante, atardecer dramático"
     }
   ]
 }

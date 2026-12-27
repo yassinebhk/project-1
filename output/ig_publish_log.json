@@ -2144,5 +2144,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-27T00:11:53.856394+00:00"
+  },
+  {
+    "slug": "por-que-crees-que-tus-talentos-normales-son-superpoderes",
+    "title": "Por qué crees que tus talentos son superpoderes · Kahneman",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-27T00:22:53.577940+00:00"
   }
 ]
