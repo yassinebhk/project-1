@@ -302,12 +302,8 @@
       ]
     },
     "millet": {
-      "count": 11,
+      "count": 12,
       "history": [
-        {
-          "ts": "2026-09-29T13:09:01.226726+00:00",
-          "topic": "Félix Millet y el saqueo del Palau de la Música: 26 millones de euros desviados y 9 años de cárcel"
-        },
         {
           "ts": "2026-09-30T15:19:31.233892+00:00",
           "topic": "Félix Millet y el saqueo del Palau de la Música: 26 millones de euros desviados en Cataluña"
@@ -343,6 +339,10 @@
         {
           "ts": "2026-12-16T19:09:38.741573+00:00",
           "topic": "[CRIMEN] El Palau de la Música: cómo Fèlix Millet y Jordi Montull saquearon 26 millones de euros de subvenciones públicas en Cataluña."
+        },
+        {
+          "ts": "2026-12-27T15:42:20.758443+00:00",
+          "topic": "[CRIMEN] Fèlix Millet y el saqueo del Palau de la Música: 26 millones de euros robados a plena luz del día"
         }
       ]
     },
