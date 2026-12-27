@@ -2136,5 +2136,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-27T00:06:45.023504+00:00"
+  },
+  {
+    "slug": "epictetus-pharmacy-line-frustration",
+    "title": "Stuck in Pharmacy Lines? Epictetus on Daily Frustration",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-27T00:11:53.856394+00:00"
   }
 ]
