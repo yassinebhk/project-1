@@ -1,53 +1,5 @@
 [
   {
-    "slug": "padel_tactic_defense_20261211_161125",
-    "title": "Patient Defense — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "espaciado: último reel hace 138min < 240min mínimo (5/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-11T16:13:02.386874+00:00"
-  },
-  {
-    "slug": "padel_tactic_bandeja_20261211_191759",
-    "title": "The Bandeja — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-11T19:19:34.902879+00:00"
-  },
-  {
-    "slug": "falsa-singularidad-talentos",
-    "title": "Efecto de falsa singularidad: Creusere y tus talentos · #68",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-11T19:34:34.992151+00:00"
-  },
-  {
-    "slug": "padel_tactic_defense_20261212_000658",
-    "title": "Patient Defense — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-12T00:08:32.712135+00:00"
-  },
-  {
-    "slug": "zenos-guide-to-waiting-for-replies",
-    "title": "Waiting Days for a Reply? Zeno's Stoic Cure for Inbox Anxiety",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-12T00:13:10.398752+00:00"
-  },
-  {
-    "slug": "padel_tactic_bandeja_20261212_022536",
-    "title": "The Bandeja — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-12T02:35:53.771429+00:00"
-  },
-  {
     "slug": "padel_tactic_smash_20261212_111607",
     "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
     "status": "skip_rate_limit",
@@ -2168,5 +2120,14 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-27T02:11:51.316163+00:00"
+  },
+  {
+    "slug": "top-3-legados-david-manzur-claroscuro",
+    "title": "3 Claves del Maestro del Claroscuro · 97 Años · #1",
+    "status": "ok",
+    "media_id": "17981354724149520",
+    "url": "https://instagram.com/reel/17981354724149520",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-27T10:29:17.668472+00:00"
   }
 ]
