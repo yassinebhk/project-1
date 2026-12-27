@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:15:32.127353+00:00",
+  "generated_at": "2026-12-27T00:27:38.301595+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -1057,6 +1057,76 @@
       "hook": "El agua del mar se expandiría tanto que miles de ciudades costeras quedarían bajo el agua.",
       "angle": "Dilatación térmica volumétrica del agua salada y termodinámica de los océanos globales.",
       "visual": "olas gigantes costeras, mapa mundi inundado, termómetro gigante en el mar, corrientes oceánicas"
+    },
+    {
+      "key": "marea_galactica",
+      "titulo": "Qué pasaría si la marea galáctica atravesara nuestro sistema solar",
+      "hook": "Cada cientos de millones de años, la gravedad de la galaxia estira silenciosamente los cometas más allá de nuestra órbita.",
+      "angle": "Explicación de las fuerzas de marea galácticas y la nube de Oort basada en mecánica orbital real.",
+      "visual": "galaxia espiral, cometas estirados, espacio profundo, fuerza gravitacional"
+    },
+    {
+      "key": "fotones_detenidos",
+      "titulo": "Qué pasaría si pudieras atrapar un fotón en un espejo reflejándolo infinitamente",
+      "hook": "La luz viaja a 300,000 kilómetros por segundo, pero ¿qué ocurre cuando choca contra una cavidad óptica perfecta?",
+      "angle": "Física cuántica de la presión de radiación y el confinamiento de fotones en espejos de alta reflectividad.",
+      "visual": "rayo de luz atrapado, espejos paralelos, fotones rebotando, física cuántica"
+    },
+    {
+      "key": "friccion_viento_solar",
+      "titulo": "Qué pasaría si el viento solar rozara directamente tu piel sin atmósfera",
+      "hook": "Un flujo constante de partículas cargadas a un millón de kilómetros por hora baña la Tierra cada segundo.",
+      "angle": "Interacción de partículas cargadas con el campo magnético y la ionosfera según la física de plasmas.",
+      "visual": "viento solar, partículas cargadas, aurora boreal espacial, plasma brillante"
+    },
+    {
+      "key": "gravedad_superficial_titan",
+      "titulo": "Qué pasaría si pudieras volar batiendo alas falsas en la atmósfera de Titán",
+      "hook": "La baja gravedad y la densa atmósfera de la luna más grande de Saturno permiten algo imposible en la Tierra.",
+      "angle": "Aerodinámica y relación entre densidad atmosférica y gravedad en satélites naturales.",
+      "visual": "luna de saturno, titan atmósfera naranja, humano volando, baja gravedad"
+    },
+    {
+      "key": "cristales_tiempo_cuanticos",
+      "titulo": "Qué pasaría si existieran cristales de tiempo macroscópicos en la Tierra",
+      "hook": "Las leyes de la termodinámica prohíben el movimiento perpetuo, hasta que la física cuántica rompe la simetría temporal.",
+      "angle": "Cristales de tiempo y oscilaciones perpetuas en el estado fundamental según la física de la materia condensada.",
+      "visual": "cristal cuántico brillante, oscilación temporal, materia condensada, laboratorio de física"
+    },
+    {
+      "key": "ondas_gravitacionales_cercanas",
+      "titulo": "Qué pasaría si una onda gravitacional pasara rozando tu cuerpo",
+      "hook": "El espacio mismo se estira y se comprime a tu alrededor cada vez que dos agujeros negros chocan en el cosmos.",
+      "angle": "Deformación del espacio-tiempo a escala humana causada por ondas gravitacionales reales.",
+      "visual": "ondas gravitacionales, espacio tiempo distorsionado, agujeros negros chocando, ondas en el vacio"
+    },
+    {
+      "key": "eco_acustico_estratosfera",
+      "titulo": "Qué pasaría si el sonido rebotara en el límite de la estratosfera",
+      "hook": "A medida que asciendes, la temperatura del aire cambia tanto que las ondas sonoras pueden doblarse de regreso al suelo.",
+      "angle": "Refracción acústica atmosférica y gradientes de temperatura en la troposfera y estratosfera.",
+      "visual": "estratosfera terrestre, ondas de sonido viajando, capa de ozono, atmósfera en capas"
+    },
+    {
+      "key": "radiacion_fondo_cosmico",
+      "titulo": "Qué pasaría si pudieras ver el resplandor del Big Bang con tus propios ojos",
+      "hook": "La radiación más antigua del universo nos rodea constantemente, invisible en el espectro de microondas.",
+      "angle": "Radiación de fondo de microondas (CMB) y cosmología del universo temprano.",
+      "visual": "fondo cosmico de microondas, big bang resplandor, telescopio espacial, universo temprano"
+    },
+    {
+      "key": "presion_vapor_marte",
+      "titulo": "Qué pasaría si el agua líquida se expusiera al vacío de la superficie marciana",
+      "hook": "En un mundo con una atmósfera tan delgada, el agua no puede mantenerse líquida sin hervir y evaporarse al instante.",
+      "angle": "Punto triple del agua y presión de vapor en la termodinámica planetaria de Marte.",
+      "visual": "superficie de marte, agua hirviendo en vacio, planeta rojo, termodinamica planetaria"
+    },
+    {
+      "key": "colision_materia_oscura",
+      "titulo": "Qué pasaría si un halo de materia oscura atravesara tu cuerpo ahora mismo",
+      "hook": "El ochenta por ciento de la masa de nuestra galaxia es invisible y pasa a través de nosotros sin interactuar.",
+      "angle": "Secciones eficaces de interacción y partículas WIMPs en la astrofísica moderna.",
+      "visual": "materia oscura invisible, halo galactico, silueta humana, rayos cosmicos"
     }
   ]
 }
