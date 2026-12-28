@@ -720,12 +720,12 @@
       247.5
     ],
     [
-      3552.31,
+      3552.27,
       1450.94,
       1408.97,
       1186.67,
-      1078.26,
-      741.69,
+      1078.23,
+      741.66,
       622.56,
       340.0,
       283.49,
@@ -736,5 +736,5 @@
   "source_label": "World Bank Open Data",
   "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
   "cierre_dato": "Datos oficiales del World Bank actualizados a 2024",
-  "_fetched_at": "2026-12-14T23:27:13.679535+00:00"
+  "_fetched_at": "2026-12-28T14:47:48.836107+00:00"
 }
