@@ -2132,5 +2132,13 @@
     "reason": "cap diario alcanzado (13/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-28T11:06:15.131246+00:00"
+  },
+  {
+    "slug": "padel_tactic_smash_20261228_114509",
+    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-28T11:46:38.274391+00:00"
   }
 ]
