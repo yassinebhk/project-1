@@ -2125,5 +2125,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-28T23:52:27.998360+00:00"
+  },
+  {
+    "slug": "top-5-ai-tools-long-videos-to-shorts-1",
+    "title": "Top 5 AI tools to turn long videos into shorts · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-28T23:59:06.770681+00:00"
   }
 ]
