@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:47:20.507919+00:00",
+  "generated_at": "2026-12-29T18:42:01.889047+00:00",
   "topics": [
     {
       "key": "nubes_peso",
@@ -693,6 +693,20 @@
       "hook": "Este parásito convierte a las hormigas en zombies reales contra su voluntad.",
       "angle": "El hongo Ophiocordyceps unilateralis infecta hormigas carpinteras, controla su sistema nervioso para obligarlas a trepar y matarlas desde dentro.",
       "visual": "hormiga en tallo de planta, hongo creciendo en la cabeza de un insecto, macrofotografia de selva tropical, esporas flotando"
+    },
+    {
+      "key": "arrecife_luz_propia",
+      "titulo": "Corales que brillan en la oscuridad bajo el mar",
+      "hook": "Algunos arrecifes coralinos emiten su propia luz neón en las profundidades abisales.",
+      "angle": "Fluorescencia natural de los corales para protegerse de la radiación solar en aguas cristalinas.",
+      "visual": "corales fluorescentes, luz neon submarina, peces brillantes, fondo marino"
+    },
+    {
+      "key": "insecto_saborea_con_pies",
+      "titulo": "El insecto que come y saborea con las patas",
+      "hook": "Este insecto no necesita la boca para saber a qué sabe su comida.",
+      "angle": "Quimiorreceptores en las patas de las marposas y moscas para detectar sabores al caminar.",
+      "visual": "mariposa posada, patas detalle, flor colorida, macro insecto"
     }
   ]
 }
