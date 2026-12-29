@@ -1,14 +1,5 @@
 [
   {
-    "slug": "notification-overload-marcus-aurelius-focus",
-    "title": "Constant Notification Overload? Marcus Aurelius on Focus",
-    "status": "ok",
-    "media_id": "17875855617646491",
-    "url": "https://instagram.com/reel/17875855617646491",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-15T00:13:42.783309+00:00"
-  },
-  {
     "slug": "padel_tactic_drop_shot_20261215_063357",
     "title": "The Drop Shot — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2127,5 +2118,13 @@
     "reason": "cap diario alcanzado (11/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-29T15:29:36.195221+00:00"
+  },
+  {
+    "slug": "padel_tactic_lob_20261229_171250",
+    "title": "The Deep Lob — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (11/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-29T17:25:36.402445+00:00"
   }
 ]
