@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:38:06.078372+00:00",
+  "generated_at": "2026-12-29T00:43:45.898452+00:00",
   "topics": [
     {
       "key": "diamantes_en_neptuno",
@@ -798,6 +798,83 @@
       "hook": "Una tormenta con una forma geométrica imposible desafía las leyes de la meteorología.",
       "angle": "El hexágono de Saturno es un patrón de ondas estables en la corriente en chorro polar norte, fotografiado detalladamente por Cassini.",
       "visual": "saturno polo norte patron hexagonal nubes tormenta"
+    },
+    {
+      "key": "cor_de_rayos_gamma",
+      "titulo": "El destello invisible que encendió la atmósfera terrestre",
+      "hook": "Un solo destello cósmico ocurrido a miles de años luz logró alterar la atmósfera de la Tierra en cuestión de segundos.",
+      "angle": "Explicación de un Brote de Rayos Gamma (GRB) histórico y su impacto medible en la ionosfera terrestre según datos de satélites de la NASA.",
+      "visual": "satelite cientifico orbita destello purpura atmosfera terrestre"
+    },
+    {
+      "key": "anomalia_centauro",
+      "titulo": "El monstruo invisible que atrae a nuestra galaxia entera",
+      "hook": "Nuestra galaxia y millones más están siendo arrastradas inexorablemente hacia un punto del espacio que no podemos ver.",
+      "angle": "El Gran Atractor y la supercúmulo de Laniakea, explicando cómo los mapas de rayos X revelan esta masa gravitacional oculta.",
+      "visual": "mapa galaxias hilos cosmicos brillo rayos x"
+    },
+    {
+      "key": "volcanes_helados_pluton",
+      "titulo": "El infierno helado donde los volcanes arrojan hielo en vez de lava",
+      "hook": "En los confines del sistema solar hay volcanes activos, pero en lugar de fuego, vomitan montañas de nitrógeno congelado.",
+      "angle": "Criovolcanismo en Plutón confirmado por la misión New Horizons, detallando la presión interna y los datos de superficie.",
+      "visual": "volcan hielo nitrogeno superficie pluton atmosfera tenue"
+    },
+    {
+      "key": "anillos_gossamer_jupiter",
+      "titulo": "Los sutiles hilos de polvo que forman el anillo fantasma de Júpiter",
+      "hook": "El planeta más grande del sistema solar esconde un sistema de anillos tan translúcidos que son casi invisibles.",
+      "angle": "Composición de los anillos Gossamer de Júpiter formados por el impacto de micrometeoroides en lunas pequeñas, según misiones Galileo y Juno.",
+      "visual": "jupiter anillos tenues polvo iluminados sol oscuro"
+    },
+    {
+      "key": "cuspide_magnetica_sol",
+      "titulo": "La respiración magnética que expulsa la corona solar",
+      "hook": "Cada pocos segundos, el Sol expulsa burbujas de plasma gigantescas que desafían las leyes de la física gravitacional.",
+      "angle": "Dinámica de reconexión magnética en la corona solar registrada por el Solar Dynamics Observatory de la NASA.",
+      "visual": "sol llamarada plasma bucles magneticos naranja intenso"
+    },
+    {
+      "key": "nebulosa_fantasma_eco",
+      "titulo": "El eco luminoso que ilumina los fantasmas del espacio",
+      "hook": "Una estrella explotó hace siglos, pero su luz sigue rebotando en nubes de gas como un proyector cinematográfico cósmico.",
+      "angle": "Ecos de luz en la nebulosa V838 Monocerotis capturados por el telescopio espacial Hubble a lo largo de los años.",
+      "visual": "expansion anillos luz nebulosa gas polvo colores"
+    },
+    {
+      "key": "dinamica_tarantula",
+      "titulo": "La guardería estelar más salvaje y violenta del universo local",
+      "hook": "A poca distancia de nosotros existe una nebulosa tan masiva que si estuviera en nuestra galaxia iluminaría la noche como la Luna.",
+      "angle": "Tasa de formación estelar extrema en la Nebulosa de la Tarantula (30 Doradus) medida por el telescopio James Webb.",
+      "visual": "nebulosa tarantula gigante estallido formacion estelar purpura"
+    },
+    {
+      "key": "coraza_magnetica_ganimedes",
+      "titulo": "La única luna del sistema solar con su propio escudo invisible",
+      "hook": "Esta luna gigante es el único satélite natural conocido que posee un campo magnético propio capaz de generar auroras.",
+      "angle": "El núcleo metálico activo de Ganimedes y sus interacciones con la magnetosfera de Júpiter según datos de la misión Juno.",
+      "visual": "luna ganimedes auroras polo norte campo magnetico"
+    },
+    {
+      "key": "cementerio_asteroides_troyanos",
+      "titulo": "Las flotas ocultas que vigilan el camino de Júpiter",
+      "hook": "Miles de asteroides primitivos viajan atrapados en una trampa gravitacional exacta delante y detrás del planeta gigante.",
+      "angle": "Los asteroides troyanos de Júpiter como reliquias primordiales del sistema solar estudiados por la misión Lucy de la NASA.",
+      "visual": "asteroides troyanos orbita jupiter sol espacio oscuro"
+    },
+    {
+      "key": "nucleo_super_supersonico",
+      "titulo": "El corazón metálico de la Tierra que gira a su propio ritmo",
+      "hook": "En el centro de nuestro planeta hay una esfera de hierro macizo que rota de forma independiente a la superficie.",
+      "angle": "Estudio sismológico de la superrotación del núcleo interno sólido de la Tierra basado en datos de ondas sísmicas.",
+      "visual": "nucleo tierra hierro fundido esfera brillante corte transversal"
+    },
+    {
+      "key": "lluvia_helio_saturno",
+      "titulo": "La tormenta metálica que cae en el interior de los gigantes",
+      "hook": "En las profundidades de Saturno llueve oro líquido y helio puro comprimido por una presión atmosférica inimaginable.",
+      "angle": "Modelos físicos de la separación de hidrógeno y helio en el interior de Saturno confirmados por datos de la sonda Cassini.",
+      "visual": "interior saturno tormenta helio liquido capas presion"
     }
   ]
 }
