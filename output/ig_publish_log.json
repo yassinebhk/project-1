@@ -1,50 +1,5 @@
 [
   {
-    "slug": "bunbury-concierto-2026-9000-fans",
-    "title": "TOP 1 Concierto de Bunbury · 9.000 almas · #1",
-    "status": "ok",
-    "media_id": "17873351220660266",
-    "url": "https://instagram.com/reel/17873351220660266",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-13T23:29:14.432124+00:00"
-  },
-  {
-    "slug": "top-5-sectores-mejor-pagados-espana",
-    "title": "TOP 5 sectores mejor pagados · +54.000€ · #1",
-    "status": "ok",
-    "media_id": "18182861980450413",
-    "url": "https://instagram.com/reel/18182861980450413",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-13T23:53:18.475079+00:00"
-  },
-  {
-    "slug": "5-asesinos-delatados-pequeno-detalle",
-    "title": "5 asesinos delatados por un solo detalle · #1",
-    "status": "ok",
-    "media_id": "18040191599669035",
-    "url": "https://instagram.com/reel/18040191599669035",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-14T00:01:06.792350+00:00"
-  },
-  {
-    "slug": "padel_tactic_bandeja_20261214_000322",
-    "title": "The Bandeja — Padel Tactics #padel #shorts",
-    "status": "ok",
-    "media_id": "18125245412050235",
-    "url": "https://instagram.com/reel/18125245412050235",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-14T00:05:43.895720+00:00"
-  },
-  {
-    "slug": "marcus-aurelius-open-plan-office-noise",
-    "title": "Marcus Aurelius On Surviving Loud Open Plan Offices",
-    "status": "ok",
-    "media_id": "18237324040324792",
-    "url": "https://instagram.com/reel/18237324040324792",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-14T00:11:06.958027+00:00"
-  },
-  {
     "slug": "illusion-of-explanatory-depth",
     "title": "La ilusión de profundidad explicativa · Rozenblit 2002 · #68",
     "status": "ok",
@@ -2160,5 +2115,13 @@
     "url": "https://instagram.com/reel/17916988959669092",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-29T00:23:26.518598+00:00"
+  },
+  {
+    "slug": "top-5-ai-tools-for-language-learners-1",
+    "title": "Top 5 AI tools for language learners · #1",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 207min < 240min mínimo (3/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-29T03:50:41.730650+00:00"
   }
 ]
