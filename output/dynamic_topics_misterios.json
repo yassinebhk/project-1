@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:13:16.102695+00:00",
+  "generated_at": "2026-12-29T04:31:25.530203+00:00",
   "topics": [
     {
       "key": "el_tesoro_de_oak_island",
@@ -777,6 +777,27 @@
       "hook": "Setenta personas decidieron morir junto a su rey sin una sola marca de violencia en sus huesos.",
       "angle": "Excavación arqueológica de Leonard Woolley en Mesopotamia y el ritual documentado de entierro masivo.",
       "visual": "joyas de oro sumerio, cráneos antiguos en excavación, pincel de arqueólogo, tablilla cuneiforme"
+    },
+    {
+      "key": "manuscrito_de_rohonc",
+      "titulo": "El misterioso manuscrito de Rohonc que desconcierta a la criptografía mundial",
+      "hook": "Un libro ilustrado con un alfabeto que duplica en caracteres al español y cuyo significado exacto sigue siendo un misterio total.",
+      "angle": "Analizar las páginas del manuscrito conservado en la Academia Húngara de Ciencias y por qué ningún lingüista ha podido descifrarlo.",
+      "visual": "antiguo libro medieval, páginas ilustradas, símbolos crípticos, biblioteca oscura"
+    },
+    {
+      "key": "carretera_de_bimin",
+      "titulo": "La formación rocosa submarina de las Bahamas que confunde a la ciencia",
+      "hook": "Bloques de piedra rectangulares perfectamente alineados bajo el mar Caribe han desatado décadas de debate científico.",
+      "angle": "La formación geológica conocida como la Carretera de Bimini y el consenso científico sobre su origen natural frente a las especulaciones.",
+      "visual": "formación rocosa bajo el agua, buzo explorando el fondo marino, bloques de piedra geométricos, mar turquesa"
+    },
+    {
+      "key": "isla_de_pascua_moai",
+      "titulo": "Cómo lograron 'caminar' las estatuas gigantes de la Isla de Pascua",
+      "hook": "Las crónicas orales Rapa Nui afirmaban que los moai caminaban solos hasta sus plataformas, y la ciencia experimental moderna lo demostró.",
+      "angle": "Los experimentos arqueológicos de Jared Diamond y Terry Hunt sobre el transporte vertical de los moai mediante cuerdas.",
+      "visual": "estatuas moai en la costa, atardecer en isla remota, cuerdas tirando de una estatua grande, arqueología de campo"
     }
   ]
 }
