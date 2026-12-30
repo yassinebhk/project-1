@@ -407,12 +407,8 @@
       ]
     },
     "naseiro": {
-      "count": 11,
+      "count": 12,
       "history": [
-        {
-          "ts": "2026-09-16T17:03:50.439607+00:00",
-          "topic": "Caso Naseiro (1990): cómo las escuchas telefónicas destaparon la financiación ilegal del Partido Popular y el Supremo archivó el caso"
-        },
         {
           "ts": "2026-09-16T22:11:40.288023+00:00",
           "topic": "Caso Naseiro: las escuchas de 1990 que destaparon la financiación ilegal del Partido Popular y terminaron en los tribunales valencianos."
@@ -448,6 +444,10 @@
         {
           "ts": "2026-12-29T14:58:41.272696+00:00",
           "topic": "[CRIMEN] Caso Naseiro: cómo las escuchas de 1990 destaparon la primera trama de financiación ilegal del PP y el juez archivó el caso por un defecto en las grabaciones"
+        },
+        {
+          "ts": "2026-12-30T16:31:21.322422+00:00",
+          "topic": "[CRIMEN] Caso Naseiro: las escuchas de 1990 que destaparon la primera trama de financiación ilegal del PP y cómo terminó archivada por los tribunales"
         }
       ]
     },
