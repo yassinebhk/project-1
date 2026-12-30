@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:02:26.208569+00:00",
+  "generated_at": "2026-12-30T00:13:09.079608+00:00",
   "topics": [
     {
       "key": "inbox_zero_anxiety",
@@ -882,6 +882,105 @@
       "hook": "A pneumatic drill starts pounding against your adjoining wall right as you try to think.",
       "titulo": "Loud Neighbors Ruining Your Focus? Marcus Aurelius on Quiet Mind",
       "visual": "dark bedroom, cracked plaster, heavy velvet curtains, candlelight"
+    },
+    {
+      "key": "calendar_collapse_seneca",
+      "stoic": "Seneca",
+      "principle": "control of time and attention",
+      "stressor": "back to back virtual meetings",
+      "hook": "Your camera turns on for the fourth consecutive hour while your soul drains into the pixelated void.",
+      "titulo": "How Seneca Protected His Time From Endless Demands",
+      "visual": "dark minimalist desk, flickering candle, glowing screen, marble bust"
+    },
+    {
+      "key": "broken_routine_epictetus",
+      "stoic": "Epictetus",
+      "principle": "dichotomy of control",
+      "stressor": "corrupted files and lost hours of work",
+      "hook": "The render bar hits ninety-nine percent before the entire editing software crashes into a blank desktop.",
+      "titulo": "Epictetus on Handling Sudden Tech Disasters",
+      "visual": "cracked glass, stormy night window, shadows, dark room"
+    },
+    {
+      "key": "broken_promise_zeno",
+      "stoic": "Zeno",
+      "principle": "radical acceptance",
+      "stressor": "sudden freelance contract cancellation",
+      "hook": "The email lands in your inbox stating the project is on indefinite hold after weeks of unpaid overtime.",
+      "titulo": "Zeno's Guide to Surviving Sudden Contract Cancellations",
+      "visual": "empty dark room, single overhead light, dust motes, stone floor"
+    },
+    {
+      "key": "wardrobe_malfunction_musonius",
+      "stoic": "Musonius Rufus",
+      "principle": "simplicity over vanity",
+      "stressor": "stress over what to wear for a high stakes video call",
+      "hook": "You stand frozen in front of a bulging closet convinced everyone is judging your professional image.",
+      "titulo": "Musonius Rufus on Breaking Free From Wardrobe Anxiety",
+      "visual": "dark minimalist closet, hanging shadows, cold blue lighting, silhouette"
+    },
+    {
+      "key": "dietary_chaos_seneca",
+      "stoic": "Seneca",
+      "principle": "temperance in consumption",
+      "stressor": "reliance on takeout due to extreme exhaustion",
+      "hook": "The delivery bag sits on the counter while you stare blankly at yet another processed meal.",
+      "titulo": "Seneca on Mastering Simple Habits Amid Exhaustion",
+      "visual": "dark kitchen, solitary ceramic bowl, candlelight, deep shadows"
+    },
+    {
+      "key": "storage_full_epictetus",
+      "stoic": "Epictetus",
+      "principle": "detachment from external clutter",
+      "stressor": "constant cloud storage full warnings on phone",
+      "hook": "Your phone buzzes with a storage limit notification while you try to capture a fleeting memory.",
+      "titulo": "Epictetus on Letting Go of Digital Hoarding",
+      "visual": "glowing smartphone in pitch darkness, floating dust, cold light"
+    },
+    {
+      "key": "missed_train_marcus",
+      "stoic": "Marcus Aurelius",
+      "principle": "obstacle is the way",
+      "stressor": "missing the last subway train home after a long shift",
+      "hook": "The doors slide shut right in front of your face leaving you stranded on the underground platform.",
+      "titulo": "Marcus Aurelius on Accepting Missed Connections",
+      "visual": "underground subway station, dark tunnel, flickering light, concrete pillars"
+    },
+    {
+      "key": "stalled_project_zeno",
+      "stoic": "Zeno",
+      "principle": "focus on present action",
+      "stressor": "writer block on an important creative brief",
+      "hook": "The cursor blinks mockingly against a blank white document as the deadline ticks closer.",
+      "titulo": "Zeno on Overcoming Creative Paralysis",
+      "visual": "typewriter keys in shadows, dim desk lamp, night atmosphere"
+    },
+    {
+      "key": "unreturned_favor_musonius",
+      "stoic": "Musonius Rufus",
+      "principle": "virtue as its own reward",
+      "stressor": "helping a colleague who takes all the praise",
+      "hook": "You watch someone else accept the applause for the solution you quietly engineered.",
+      "titulo": "Musonius Rufus on Doing Good Without Recognition",
+      "visual": "statue silhouette, low angle, dark theatre, solitary beam of light"
+    },
+    {
+      "key": "broken_appliance_seneca",
+      "stoic": "Seneca",
+      "principle": "preparation for minor hardships",
+      "stressor": "sudden household appliance failure on a weekend",
+      "hook": "Water pools across the kitchen floor because a pipe burst on a Sunday afternoon.",
+      "titulo": "Seneca on Staying Calm When Home Infrastructure Fails",
+      "visual": "dark wet floor, dripping water, single candle reflection, moody tones"
+    },
+    {
+      "key": "forgotten_password_epictetus",
+      "stoic": "Epictetus",
+      "principle": "inner freedom from digital dependency",
+      "stressor": "locked out of essential accounts due to two factor failure",
+      "hook": "The authentication code never arrives and your entire digital life remains locked behind a wall.",
+      "titulo": "Epictetus on Not Letting Passwords Control Your Peace",
+      "visual": "dark room, glowing monitor, reflected code, silhouette profile"
     }
   ]
 }

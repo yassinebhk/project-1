@@ -2121,5 +2121,13 @@
     "reason": "cap diario alcanzado (11/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-30T00:11:29.380087+00:00"
+  },
+  {
+    "slug": "seneca-appliance-failure-pipe-burst",
+    "title": "When a Pipe Bursts: Seneca's Antidote to Weekend Chaos",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (10/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-30T00:15:44.658291+00:00"
   }
 ]
