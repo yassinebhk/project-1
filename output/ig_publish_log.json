@@ -2129,5 +2129,13 @@
     "reason": "cap diario alcanzado (10/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-30T00:15:44.658291+00:00"
+  },
+  {
+    "slug": "sesgo-del-ciego-emily-pronin-2002",
+    "title": "Por qué ves los fallos de todos menos los tuyos · Pronin 2002",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (8/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-30T00:27:59.774281+00:00"
   }
 ]
