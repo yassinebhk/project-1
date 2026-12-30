@@ -1,23 +1,5 @@
 [
   {
-    "slug": "top-5-permisos-retribuidos-espana-boetrabajo",
-    "title": "TOP 5 permisos retribuidos que TODO trabajador tiene · hasta 15 días · #1",
-    "status": "ok",
-    "media_id": "18056970428815936",
-    "url": "https://instagram.com/reel/18056970428815936",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-16T12:38:11.937889+00:00"
-  },
-  {
-    "slug": "veterinaria-360-creditos-espana",
-    "title": "TOP 1 cambio universitario · 360 créditos · #1",
-    "status": "ok",
-    "media_id": "18021618935986287",
-    "url": "https://instagram.com/reel/18021618935986287",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-16T14:35:34.505932+00:00"
-  },
-  {
     "slug": "padel_tactic_smash_20261216_145012",
     "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
     "status": "ok",
@@ -2131,5 +2113,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-30T15:30:40.903626+00:00"
+  },
+  {
+    "slug": "padel_tactic_smash_20261230_165936",
+    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-30T17:13:10.715993+00:00"
   }
 ]
