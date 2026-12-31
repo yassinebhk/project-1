@@ -1,29 +1,5 @@
 [
   {
-    "slug": "paradoja-recopilar-datos-jonathan-baron",
-    "title": "Por qué buscar más datos arruina tus decisiones · Baron 1988",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-17T00:23:21.270169+00:00"
-  },
-  {
-    "slug": "top-5-ai-tools-for-academic-paper-search",
-    "title": "Top 5 AI tools for academic paper search · #1",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-17T02:20:07.358607+00:00"
-  },
-  {
-    "slug": "padel_tactic_smash_20261217_023946",
-    "title": "The 'Por Tres' Smash — Padel Tactics #padel #shorts",
-    "status": "skip_rate_limit",
-    "reason": "cap diario alcanzado (6/6 en 24h)",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-17T02:41:23.484200+00:00"
-  },
-  {
     "slug": "top-5-fraudes-laborales-ue-2026",
     "title": "TOP 5 Fraudes Laborales en España · Sentencia UE 2026 · #1",
     "status": "ok",
@@ -2139,5 +2115,13 @@
     "url": "https://instagram.com/reel/18172536397422807",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-31T11:37:38.307786+00:00"
+  },
+  {
+    "slug": "padel_tactic_defense_20261231_151126",
+    "title": "Patient Defense — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "espaciado: último reel hace 215min < 240min mínimo (3/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-31T15:13:01.047089+00:00"
   }
 ]
