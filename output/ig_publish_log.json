@@ -2128,5 +2128,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-31T00:14:11.549704+00:00"
+  },
+  {
+    "slug": "falacia-coste-hundido-rinde",
+    "title": "Por qué sigues perdiendo dinero y tiempo · Arkes y Blumer 1985 · #74",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-31T00:24:30.250608+00:00"
   }
 ]
