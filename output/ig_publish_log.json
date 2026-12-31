@@ -2120,5 +2120,13 @@
     "reason": "cap diario alcanzado (7/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2026-12-31T00:09:28.869890+00:00"
+  },
+  {
+    "slug": "seneca-twelve-hour-zoom-day-time",
+    "title": "Twelve Hours of Virtual Meetings? Seneca on Wasted Time",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (7/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2026-12-31T00:14:11.549704+00:00"
   }
 ]
