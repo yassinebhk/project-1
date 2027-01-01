@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:27:38.301595+00:00",
+  "generated_at": "2027-01-01T00:34:26.352233+00:00",
   "topics": [
     {
       "key": "oxigeno_doble",
@@ -1127,6 +1127,48 @@
       "hook": "El ochenta por ciento de la masa de nuestra galaxia es invisible y pasa a través de nosotros sin interactuar.",
       "angle": "Secciones eficaces de interacción y partículas WIMPs en la astrofísica moderna.",
       "visual": "materia oscura invisible, halo galactico, silueta humana, rayos cosmicos"
+    },
+    {
+      "key": "sonido_en_marte",
+      "titulo": "¿Qué pasaría si pudieras gritar en la atmósfera de Marte?",
+      "hook": "Si intentaras gritar en Marte, nadie te escucharía porque tu voz sonaría como un susurro fantasmal.",
+      "angle": "Explica la física de la propagación del sonido en el dióxido de carbono a baja presión según las leyes de la termodinámica.",
+      "visual": "astronauta en marte, paisaje rojo desolador, ondas de sonido débiles, atardecer azulado"
+    },
+    {
+      "key": "fuego_en_espacio",
+      "titulo": "¿Qué pasaría si encendieras una vela en una estación espacial?",
+      "hook": "Al encender una cerilla en el espacio, la llama no se alza hacia arriba, sino que forma una esfera perfecta y azul.",
+      "angle": "La ausencia de gravedad elimina la convección térmica, haciendo que el fuego consuma oxígeno en círculo.",
+      "visual": "vela flotando, llama esférica azul, microgravedad, estación espacial interior"
+    },
+    {
+      "key": "diamantes_en_neptuno",
+      "titulo": "¿Qué pasaría si nadaras en los océanos de Neptuno?",
+      "hook": "En los gigantes helados no llueve agua, sino tormentas de diamantes puros aplastados por la presión.",
+      "angle": "La química de alta presión descompone el metano en carbono puro cristalizado en el manto de los planetas exteriores.",
+      "visual": "lluvia de diamantes, planeta azul oscuro, tormenta extrema, núcleo brillante"
+    },
+    {
+      "key": "ojos_gato_oscuridad",
+      "titulo": "¿Qué pasaría si tus ojos tuvieran la visión nocturna de un gato?",
+      "hook": "Si pudieras ver en la oscuridad total como un felino, el mundo de día te cegaría con un brillo insoportable.",
+      "angle": "La biología del tapetum lucidum amplifica la luz disponible sacrificando la agudeza visual y la definición diurna.",
+      "visual": "ojos de gato brillantes, visión nocturna verde, pupila dilatada, bosque oscuro"
+    },
+    {
+      "key": "hielo_caliente",
+      "titulo": "¿Qué pasaría si tocaras hielo que quema a temperatura ambiente?",
+      "hook": "Existe un tipo de hielo tan denso que se mantiene sólido incluso a temperatura ambiente sin derretirse.",
+      "angle": "Los estados extremos del agua bajo presión, como el Hielo VII, que desafían la estructura molecular convencional.",
+      "visual": "hielo brillante, laboratorio de fisica, cristales estables, alta presion"
+    },
+    {
+      "key": "gravedad_lunar_pasos",
+      "titulo": "¿Qué pasaría si saltaras una valla con la gravedad de la Luna?",
+      "hook": "Con la gravedad lunar, podrías saltar por encima de un autobús escolar sin siquiera esforzarte demasiado.",
+      "angle": "La relación matemática entre la masa de un cuerpo celeste, su radio y la aceleración gravitacional resultante.",
+      "visual": "astronauta saltando alto, cráteres lunares, tierra a lo lejos, traje espacial"
     }
   ]
 }
