@@ -1,14 +1,5 @@
 [
   {
-    "slug": "seneca-reset-sudden-view-drop-algorithm",
-    "title": "When Your Views Collapse: Seneca's Algorithm Reset",
-    "status": "ok",
-    "media_id": "18033586298945549",
-    "url": "https://instagram.com/reel/18033586298945549",
-    "ig_bucket": "f8d1626a",
-    "ts": "2026-12-18T01:06:05.565814+00:00"
-  },
-  {
     "slug": "sobreestimar-fuerza-de-voluntad-nordgren",
     "title": "Por qué confías demasiado en tu fuerza de voluntad",
     "status": "ok",
@@ -2122,5 +2113,13 @@
     "reason": "cap diario alcanzado (9/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2027-01-01T17:36:40.489728+00:00"
+  },
+  {
+    "slug": "top-5-ai-pitch-deck-tools",
+    "title": "Top 5 AI tools for persuasive pitch decks · #1",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (8/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2027-01-01T18:41:54.811400+00:00"
   }
 ]
