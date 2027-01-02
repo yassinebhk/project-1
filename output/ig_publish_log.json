@@ -2126,5 +2126,13 @@
     "reason": "cap diario alcanzado (6/6 en 24h)",
     "ig_bucket": "f8d1626a",
     "ts": "2027-01-02T11:22:01.199535+00:00"
+  },
+  {
+    "slug": "padel_tactic_serve_20270102_114629",
+    "title": "The Smart Serve — Padel Tactics #padel #shorts",
+    "status": "skip_rate_limit",
+    "reason": "cap diario alcanzado (6/6 en 24h)",
+    "ig_bucket": "f8d1626a",
+    "ts": "2027-01-02T11:47:58.501680+00:00"
   }
 ]
